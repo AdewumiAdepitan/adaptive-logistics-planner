@@ -1,0 +1,585 @@
+{
+  "status": "PASS",
+  "saved_plans_validated": 96,
+  "main_matrix": 72,
+  "baseline_repeats": 24,
+  "new_optimization_runs": 0,
+  "details": [
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "e",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "d",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "f",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "current",
+      "preference": "l",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "e",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "d",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "f",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site71",
+      "preference": "l",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "e",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "d",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "f",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "repeat",
+      "preference": "l",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "e",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "d",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "f",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Conventional",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Same-pickup consolidation",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Standard reversal",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Adaptive seed 11",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Adaptive seed 29",
+      "status": "PASS"
+    },
+    {
+      "group": "site04",
+      "preference": "l",
+      "method": "Adaptive seed 47",
+      "status": "PASS"
+    }
+  ]
+}

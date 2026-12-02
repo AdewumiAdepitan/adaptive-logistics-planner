@@ -1,0 +1,29 @@
+\section{Solution Methods}
+\label{sec:methods}
+All methods use the same schedule evaluator and physical checks, but different decision rules and search effort. At an eligibility epoch the simulator processes completed events, preserves commitments and identifies pending jobs and available vehicles. Search evaluates complete queues of known jobs on copies of the observed state; no unreleased requests enter the forecast. Recorded past and simulated known-work completion use the same fixed references and full-instance order denominator. Travel, shared dock reservations, unloading completion, breaks and takeovers determine the score.
+
+\paragraph{Plan representation and schedule construction.}
+A candidate is a dictionary of vehicle queues, each containing ordered groups of job identifiers. Queue membership encodes job assignment, group membership encodes consolidation, and the order within a group determines pickups; deliveries follow the nested LIFO construction. The simulator then computes feasible timing under the shared dock and driver rules. Search changes this representation, while the evaluator produces its schedule and score. Thus the mathematical assignment indicators can be recovered from a candidate even though no matrix of solver variables is created. The common constraints do not imply identical decision rules: direct dispatch uses its prescribed assignment rule, reversal refines fixed assignments and groups, and adaptive repair can change both.
+
+\paragraph{Conventional dispatch.}
+Jobs are considered by eligibility time and identifier. The first assignable job uses the capacity-feasible idle vehicle nearest its pickup; ties use vehicle identifiers. Each job forms a separate journey. This deterministic rule does not directly minimize the combined objective.
+
+\paragraph{Same-pickup consolidation.}
+Starting with the conventional assignment, the rule examines eligible partners at the same pickup. It tests both pickup orders for capacity-feasible pairs and rebuilds reverse-order delivery. A partner is accepted only if it gives the largest positive distance saving against serving the two jobs sequentially from the same vehicle location. At most two jobs are combined; deadlines do not guide partner selection.
+
+\paragraph{Standard reversal.}
+Initialization evaluates conventional and consolidation queues plus constructions beginning with feasible singleton or canonical two-job groups on each idle vehicle. Remaining known work is completed by consolidation, and all queues are rescored under the same fixed-queue convention. A feasible continuation of the previous pending queue is also considered after removing committed work and adding newly eligible jobs.
+
+Best-improvement search reverses a contiguous section of a vehicle's journey queue or the pickup-job order within an existing journey; deliveries are rebuilt for LIFO. These moves preserve job-to-vehicle assignments and group membership. A phase stops after no improving reversal or fifty passes. A retained queue can receive a separate refinement phase, so this limit does not imply equal total evaluations at every decision.
+
+\paragraph{Adaptive destroy and repair.}
+Adaptive search starts from standard construction and refinement and can additionally change assignments and grouping. Each iteration removes one or two jobs using random removal, pickup/delivery/deadline-related removal, or a criterion ranking complete single-job relocation scores. Repair tests singleton insertion positions and capacity-feasible insertions into groups of at most three jobs on each vehicle. Greedy repair selects the lowest provisional score; regret-2 repair prioritizes the largest best-versus-second-best insertion difference. Other removed jobs are temporarily restored as singletons on their previous vehicles so that every provisional score covers all known work.
+
+Following adaptive operator selection \citep{RopkePisinger2006}, removal and repair weights start at one and selection is proportional to weight. Rewards are 5 for a new best, 2 for improving the current solution, 0.5 for another accepted candidate and zero otherwise. Every five iterations, a used weight becomes the larger of 0.1 and 80\% of its previous value plus 20\% of its mean reward. Operator state persists within a seeded run. These weights differ from objective preferences.
+
+Improving or tied candidates are accepted; a worse candidate is accepted with probability equal to the exponential of its negative score increase divided by temperature. Temperature starts at 0.002 at each decision and multiplies by 0.95 per iteration. The best candidate is retained separately. Multi-job decisions receive thirty iterations; single-job decisions directly scan insertion alternatives. Complete queue scores are cached within a decision. Seeds 11, 29 and 47 generate three repeatable runs. Expanded pseudocode-level details and parameter definitions are supplied separately.
+
+\paragraph{Execution and checks.}
+The selected next journeys are dispatched jointly in vehicle order, preserving the forecast's waiting convention; remaining queues can be reconsidered later. Continuation replay must reproduce the known-work score within $10^{-7}$. Final checks cover service completeness, loading, travel, docks and drivers. Compatible same-site driver-shift links are matched afterward to minimize people for the fixed generated shifts, not jointly over all routing alternatives.
+
+Adaptive search returns a forecast no worse than its initialization at that state, but separate methods can reach different later states as requests arrive. This local property does not guarantee superior final performance. Reported runtimes and evaluation counts include differing work; unique adaptive forecast counts exclude standard initialization and are not total workflow counts.

@@ -1,0 +1,8 @@
+{
+  "executions": 72,
+  "job_assignments": 3672,
+  "item_deliveries": 6840,
+  "scope": "Equations (5)-(7), (11)-(12), item origin/destination and pickup precedence; saved executions only",
+  "status": "PASS",
+  "new_optimization_runs": 0
+}

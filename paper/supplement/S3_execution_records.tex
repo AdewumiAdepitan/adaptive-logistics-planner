@@ -1,0 +1,190 @@
+\section{Complete Execution Records}
+\label{sec:results}
+These tables retain the individual current-operation and fresh upgraded runs. Scenario A adds one vehicle at Site 71 only; Scenario B separately adds one at Site 04 only. Each starts from the original five vehicles and has six in total; additions are not combined. Distances are kilometres; fulfilment and lateness are minutes. People denotes distinct drivers for generated shifts. Scores are compared within each preference. The accompanying CSVs retain full precision, shift counts and fresh/retained comparisons; rounded table values do not replace those files.
+
+\begingroup
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\caption{Current operation: all 24 executions.}\label{tab:s-current}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{8}{l}{\textit{Equal importance}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.672391 & 18 & 0.92 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.621735 & 16 & 1.49 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.601891 & 16 & 5.43 \\
+Adaptive (11) & 704.4 & 158.28 & 11.791 & 4 & 0.605873 & 16 & 35.10 \\
+Adaptive (29) & 769.1 & 153.16 & 4.730 & 5 & 0.605587 & 14 & 30.83 \\
+Adaptive (47) & 769.1 & 153.16 & 4.730 & 5 & 0.605587 & 14 & 32.26 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Distance focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.803435 & 18 & 1.57 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.736196 & 16 & 1.20 \\
+Standard reversal & 920.4 & 141.01 & 1.231 & 3 & 0.734734 & 15 & 5.35 \\
+Adaptive (11) & 657.9 & 173.92 & 14.782 & 9 & 0.636339 & 15 & 49.69 \\
+Adaptive (29) & 727.4 & 171.48 & 10.920 & 11 & 0.670694 & 13 & 31.99 \\
+Adaptive (47) & 745.9 & 172.83 & 14.326 & 9 & 0.686261 & 15 & 46.05 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.803435 & 18 & 1.39 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.751072 & 16 & 1.10 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.731182 & 16 & 5.37 \\
+Adaptive (11) & 843.3 & 151.07 & 5.182 & 5 & 0.786809 & 17 & 18.96 \\
+Adaptive (29) & 776.7 & 146.90 & 3.729 & 3 & 0.755475 & 16 & 22.20 \\
+Adaptive (47) & 881.3 & 150.54 & 3.371 & 5 & 0.790580 & 16 & 16.02 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Lateness focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.410304 & 18 & 1.31 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.377936 & 16 & 1.15 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.361816 & 16 & 4.82 \\
+Adaptive (11) & 801.2 & 151.27 & 2.955 & 4 & 0.370530 & 15 & 32.52 \\
+Adaptive (29) & 784.3 & 152.10 & 3.213 & 4 & 0.368981 & 15 & 25.45 \\
+Adaptive (47) & 766.8 & 159.23 & 4.954 & 6 & 0.379611 & 14 & 30.59 \\
+\addlinespace[3pt]
+\end{longtable}
+\endgroup
+\begingroup
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\caption{Site 71 addition: all 24 fresh upgraded executions.}\label{tab:s-site71}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{8}{l}{\textit{Equal importance}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.643815 & 19 & 1.00 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.625555 & 18 & 0.89 \\
+Standard reversal & 942.2 & 129.26 & 0.983 & 3 & 0.602770 & 19 & 4.24 \\
+Adaptive (11) & 731.2 & 141.58 & 0.213 & 3 & 0.560652 & 16 & 27.22 \\
+Adaptive (29) & 721.6 & 141.23 & 0.706 & 5 & 0.557408 & 15 & 35.97 \\
+Adaptive (47) & 716.2 & 140.08 & 0.695 & 4 & 0.553004 & 16 & 29.81 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Distance focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.801671 & 19 & 1.20 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.763522 & 18 & 0.86 \\
+Standard reversal & 953.5 & 132.27 & 1.035 & 3 & 0.742159 & 17 & 4.92 \\
+Adaptive (11) & 696.0 & 159.23 & 5.938 & 7 & 0.631391 & 15 & 37.44 \\
+Adaptive (29) & 694.4 & 153.77 & 3.537 & 5 & 0.621015 & 15 & 41.54 \\
+Adaptive (47) & 699.5 & 155.35 & 4.835 & 6 & 0.627243 & 15 & 33.91 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.738670 & 19 & 1.09 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.734892 & 18 & 1.09 \\
+Standard reversal & 949.9 & 126.95 & 0.522 & 2 & 0.705307 & 18 & 4.69 \\
+Adaptive (11) & 747.5 & 134.44 & 0.409 & 2 & 0.696120 & 15 & 25.24 \\
+Adaptive (29) & 804.4 & 135.85 & 0.457 & 3 & 0.713074 & 16 & 18.97 \\
+Adaptive (47) & 804.4 & 135.85 & 0.457 & 3 & 0.713074 & 16 & 23.91 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Lateness focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.391105 & 19 & 1.29 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.378251 & 18 & 1.12 \\
+Standard reversal & 942.2 & 129.26 & 0.983 & 3 & 0.363300 & 19 & 5.57 \\
+Adaptive (11) & 714.8 & 141.64 & 0.698 & 3 & 0.334818 & 16 & 34.61 \\
+Adaptive (29) & 732.7 & 143.19 & 1.276 & 4 & 0.341888 & 16 & 39.46 \\
+Adaptive (47) & 716.9 & 141.13 & 0.898 & 3 & 0.335038 & 15 & 40.57 \\
+\addlinespace[3pt]
+\end{longtable}
+\endgroup
+\begingroup
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\caption{Site 04 addition: all 24 fresh upgraded executions.}\label{tab:s-site04}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Method & $D$ & $\overline W$ & $\overline L$ & Late & $J$ & People & Seconds \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{8}{l}{\textit{Equal importance}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.627319 & 18 & 1.90 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.625650 & 18 & 1.47 \\
+Standard reversal & 919.5 & 128.59 & 1.077 & 4 & 0.593944 & 18 & 7.44 \\
+Adaptive (11) & 732.1 & 141.62 & 0.213 & 3 & 0.561028 & 16 & 54.27 \\
+Adaptive (29) & 722.5 & 141.27 & 0.706 & 5 & 0.557784 & 15 & 59.56 \\
+Adaptive (47) & 717.1 & 140.11 & 0.695 & 4 & 0.553380 & 16 & 61.02 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Distance focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.774273 & 18 & 2.01 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.764521 & 18 & 1.59 \\
+Standard reversal & 918.0 & 128.74 & 1.129 & 4 & 0.716540 & 17 & 7.27 \\
+Adaptive (11) & 694.6 & 157.98 & 5.938 & 7 & 0.628862 & 15 & 62.79 \\
+Adaptive (29) & 680.7 & 156.80 & 4.087 & 6 & 0.617532 & 14 & 95.66 \\
+Adaptive (47) & 700.4 & 155.38 & 4.835 & 6 & 0.627822 & 15 & 65.66 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.728391 & 18 & 1.56 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.734121 & 18 & 1.70 \\
+Standard reversal & 950.8 & 126.98 & 0.522 & 2 & 0.705631 & 18 & 10.06 \\
+Adaptive (11) & 748.4 & 134.48 & 0.409 & 2 & 0.696444 & 15 & 47.16 \\
+Adaptive (29) & 805.3 & 135.89 & 0.457 & 3 & 0.713398 & 16 & 37.74 \\
+Adaptive (47) & 805.3 & 135.89 & 0.457 & 3 & 0.713398 & 16 & 36.31 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Lateness focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.379294 & 18 & 1.44 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.378308 & 18 & 1.26 \\
+Standard reversal & 919.5 & 128.59 & 1.077 & 4 & 0.358162 & 18 & 8.66 \\
+Adaptive (11) & 715.7 & 141.67 & 0.698 & 3 & 0.335043 & 16 & 54.70 \\
+Adaptive (29) & 733.6 & 143.22 & 1.276 & 4 & 0.342114 & 16 & 60.36 \\
+Adaptive (47) & 717.8 & 141.16 & 0.898 & 3 & 0.335264 & 15 & 57.03 \\
+\addlinespace[3pt]
+\end{longtable}
+\endgroup
+\subsection{Method-matched fresh improvements}
+A fresh percentage compares the same method, seed and preference before and after the addition. It differs from the main article's selection across methods. Negative fresh gains select the original plan under the retention rule and give zero retained improvement.
+\begin{table}[H]
+\centering\small
+\caption{Site 71 fresh score improvements (\%) against matched baselines.}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Method & Equal & Distance & Fulfilment & Lateness \\
+\midrule
+Conventional & 4.25 & 0.22 & 8.06 & 4.68 \\
+Same-pickup & -0.61 & -3.71 & 2.15 & -0.08 \\
+Standard reversal & -0.15 & -1.01 & 3.54 & -0.41 \\
+Adaptive (11) & 7.46 & 0.78 & 11.53 & 9.64 \\
+Adaptive (29) & 7.96 & 7.41 & 5.61 & 7.34 \\
+Adaptive (47) & 8.68 & 8.60 & 9.80 & 11.74 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering\small
+\caption{Site 04 fresh score improvements (\%) against matched baselines.}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Method & Equal & Distance & Fulfilment & Lateness \\
+\midrule
+Conventional & 6.70 & 3.63 & 9.34 & 7.56 \\
+Same-pickup & -0.63 & -3.85 & 2.26 & -0.10 \\
+Standard reversal & 1.32 & 2.48 & 3.49 & 1.01 \\
+Adaptive (11) & 7.40 & 1.17 & 11.48 & 9.58 \\
+Adaptive (29) & 7.89 & 7.93 & 5.57 & 7.28 \\
+Adaptive (47) & 8.62 & 8.52 & 9.76 & 11.68 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Execution provenance}
+The original baseline group is \texttt{g\_175107\_470230} and Site 71 upgrade is \texttt{g\_180334\_989917}. The repeated baseline is \texttt{g\_210345\_124343} and Site 04 upgrade is \texttt{g\_212102\_920882}. Source hashes, original inputs, effective settings and the repeated baseline physical measures match. The main performance matrix has 72 executions; counting the 24 baseline repeats gives 96 archived method runs, plus two calibrations. Before rows reused inside upgrade reports are not additional executions.
+
+All score reconstructions and reused baseline metrics were checked against saved records. Runtime is not assumed identical on repetition. The final matched experiments use optional waiting, 50 reversal passes per refinement phase, 30 adaptive iterations per multi-job decision and seeds 11/29/47. Earlier pre-correction, non-idling and budget prototypes are excluded. The two locations are independently entered scenarios, not an exhaustive site search or a statistically replicated investment experiment.

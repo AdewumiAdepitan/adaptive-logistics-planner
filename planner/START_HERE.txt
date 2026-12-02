@@ -1,0 +1,12 @@
+Open Reusable_Logistics_Planner.ipynb in VS Code.
+Select your Python kernel and Run All, or run the cells in order.
+Choose one preference or Compare all four, then choose the folder containing your six company CSV files. See DATA_FORMAT.md and csv_templates.
+The baseline compares conventional, same-pickup consolidation, standard reversal and adaptive.
+All methods enforce the eight-hour shift, break, takeover and driver-rest policy.
+After the baseline, answer Yes or No to infrastructure evaluation.
+Yes opens a site/quantity form; No keeps the saved best current-operation plan.
+No prices or budgets are used. All inputs and results are saved in new runs folders.
+The data subfolder contains the Huawei example only; select it deliberately to test that example.
+Read README.md and VALIDATION.md for assumptions, reproduction and validation scope.
+Keep this entire folder together when sharing.
+One preference runs six baseline executions; all four run 24. Compare scores only within a preference.

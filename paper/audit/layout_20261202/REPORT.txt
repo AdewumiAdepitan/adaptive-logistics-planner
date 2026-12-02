@@ -1,0 +1,33 @@
+FIXED PLACEMENT AND MAIN-PAPER BUDGET FIGURE - 2 DECEMBER 2026
+
+User request: keep tables at their intended position using [H], and incorporate
+the new iteration-budget graph into the main work rather than only the supplement.
+
+Implementation
+- Added float support and converted ordinary table placements to [H] in the main
+  article and supplement. Longtables remain inline multipage environments.
+- Main prose remains two columns using multicol. Full-width tables/figures use
+  genuine [H] blocks between two-column text segments. They do not use unsupported
+  table*[H] placement. When a block cannot fit remaining space it begins on the
+  next page; source order remains fixed.
+- Removed the earlier forced column reset after Results, allowing text to follow
+  the selected-decision table. No numerical result or original table was removed.
+- Added Results subsection7.3 with a compact four-preference budget summary
+  (Table5) and the four-panel budget plot (Figure3). The detailed16-row table and
+  full experimental information remain in Supplement S7.
+- Main paper now has11 tables and4 figures, in numerical/source order,16 pages.
+- START_HERE_LATEX.txt distinguishes the article project (main.tex) from the
+  separate raw-code/data experiment archive. All graph PDFs are included in the
+  article's figures directory and referenced by main.tex.
+
+Verification
+Compiled the main article with no overfull boxes or undefined references. All
+main pages were rendered and reviewed as a contact sheet, and the notation,
+complete-results, new-budget and selected-decision pages were inspected at full
+size. Table/figure label page sequences are nondecreasing; checks.json records
+every label/number/page. The main budget means are rounded from the same verified
+CSV as the detailed supplemental table. No optimizer, data or metric changed.
+
+An initial double-column strip prototype overflowed and was discarded before
+delivery. The shipped source uses the checked multicol/[H] layout. Its temporary
+migration scripts are retained only in writing_history, not the article project.

@@ -1,0 +1,50 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:09:31.554064+00:00",
+  "request": {
+    "run_id": "distance_standard",
+    "preference": "distance",
+    "weights": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30
+  },
+  "summary": {
+    "run_id": "distance_standard",
+    "preference": "distance",
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30,
+    "Total_distance_km": 920.4,
+    "Mean_fulfilment_minutes": 141.00699999999998,
+    "Mean_lateness_minutes": 1.2306666666666684,
+    "Objective_score": 0.7347337114634325,
+    "Late_orders": 3,
+    "Distinct_drivers": 15,
+    "Driver_shifts": 17,
+    "Runtime_seconds": 4.727503500005696,
+    "Outer_seconds": 4.894461899995804,
+    "complete_queue_rollout_calls": 636,
+    "Operator_iteration_records": 0,
+    "Dispatch_consistency_checks": 41,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "bb4808dcc51bcce9eb603052f3d0c8bfe3898ec57012610a7c1044930a14db16",
+    "dispatch_consistency.csv": "c4489ebba19bb5fcdd963df83f8f22ccdf9b94d2282f379f375a649d1f154cc8",
+    "driver_activity.csv": "438548a16c5ec972eb59d3974fd528eab424023f937a703eb21e48a1c69a3e48",
+    "driver_reuse_links.csv": "7554a66778c21315b2eeb1494e8f50d01bcd0ffc72f67278549c95874f73b260",
+    "driver_roster.csv": "afe716eabc29d68d7260496348fdb62a9aa1320de41cd753efe6c878ec090e2a",
+    "item_completions.csv": "fea54be1d6cbe054bcef0bc9a5d5efced2fed4b9672e579552b036907e9b0afd",
+    "journeys.json": "e826d9072d04a0dc32881431fd3b07357bea636113cbfd870f37510460fe9cea",
+    "metrics.json": "097416a866426b6b0c72948c9a75247851cbbaeca6d5955ce7a0d554564006cb",
+    "movements.csv": "6917e20f622983497fcedb6a28d3dc251e5ecf77d0a746a8194ec4dc36a245cf",
+    "order_results.csv": "09c62630a3aa3de5c8ea0119eb52fa22c25da2696055632c3766f4bc6dd81a50",
+    "request.json": "239b121edd8ad02f56cf1243d41096c7e197f56e6ed355948deb6c3ab744de33",
+    "schedule.csv": "5ac7b1591be598c8184da88708360d2a3b69e9c7925c40efabf69c0cb450f130"
+  }
+}

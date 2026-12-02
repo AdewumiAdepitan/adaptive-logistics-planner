@@ -1,0 +1,122 @@
+EXPERIMENTAL-CHOICE REVIEW - 1 December 2026
+
+This is the pre-experiment review snapshot. The subsequent budget experiment
+(protocol Part A) is now completed; see ../phase4/REPORT.txt for current status.
+
+Completed in this step: read-only audit of reported benchmark comparisons,
+reference/weight definitions, and search logs; illustrative fixed-plan rescoring;
+manuscript clarification; and a protocol for additional experiments.
+No routing optimization was run, no historical output was edited, and no stronger
+benchmark, convergence or scale-rerun result is claimed.
+
+1. WHAT THE REFERENCES ACTUALLY ARE
+All twelve resource/preference settings retain the exact scale vector
+  [1019.4, 146.89933333333335, 240].
+The original-fleet conventional execution has D=1019.4 km and mean fulfilment
+146.89933333333335 minutes in every preference. Its simulated output supplies
+Dref and Wref. This is traceable baseline normalization, not assumed company
+history or a quantity directly summed from an orders table without scheduling.
+The calibration manifest records this rule and the calibration effort.
+
+Lref=240 is a chosen positive comparison scale. The records establish no fine
+threshold, customer tolerance, elicitation or theoretical optimality for it.
+Avoiding a zero denominator justifies using a positive scale, not this value.
+It is unrelated to the equally numbered four-hour driver-duty limit.
+
+2. WHAT WEIGHTS MEAN
+Equal weights and the .6/.2/.2 settings are illustrative preferences. Focused
+coefficients have a 3:1 ratio on normalized measures; they are not elicited company
+values. Actual coefficients on D/W/L are wD/Dref, wW/Wref, wL/Lref. At equal weights,
+one minute of mean lateness has the same score effect as 4.2475 km. Baseline
+lateness contributes only about .0057245 to the .6723912 equal-coefficient score,
+whereas distance and fulfilment each contribute one third. Nominal equal weights
+do not mean equal actual contributions or equal business importance.
+
+All 72 stored J values reconstruct within 1.1102230246251565e-16. See
+data/experimental_review/reference_contributions.csv for coefficients/contributions.
+
+3. BENCHMARK CLAIM THAT CAN BE MADE
+The four methods are evaluated in this implementation on one shared prepared
+case and common physical/driver assumptions. Improvements against conventional
+and same-pickup refer to precisely defined internal rules. They do not establish
+how most logistics companies dispatch, superiority over an external published
+algorithm, a published best-known-solution gap, or a global optimality gap.
+
+The pinned Huawei evaluator's calculate_total_score computes total distance per
+vehicle plus a scaled total over-time term. It differs from this study's three
+normalized measures and working-time assumptions; importing its score as a
+numerical benchmark would not be a like-for-like comparison. Data provenance and
+algorithm-performance benchmarking are separate questions.
+
+Adaptive search includes changes of assignment/grouping unavailable to reversal,
+and uses reversal initialization. It also uses three seeded runs compared with
+one run per deterministic rule. Best-of-six decision support is valid as a stated
+selection rule, but is not an equal-effort or single-run method superiority test.
+Seed repeats measure algorithm variability on one stream, not demand uncertainty.
+No ablation isolates adaptive weight learning from the larger move neighborhood.
+
+4. WHAT THE 30-ITERATION LOGS SHOW
+Checked all 36 adaptive executions (3 resource settings x 4 preferences x 3 seeds).
+Their 1,512 multi-job decisions have complete ordered iterations 1-30, totaling
+45,360 records. Recorded best scores are monotone and agree with final decision
+scores. 969 decisions never improve on their standard initialization. Five
+decisions improve after iteration 20 (3 current, 1 Site71, 1 Site04); none improves
+at exactly iteration 30. Single-job decisions have no such iterations.
+
+These facts do not show that iteration 30 is optimal or that 60/120 would be
+unhelpful. Prefixes of a 30-iteration decision are not independent shorter-policy
+runs: altered accepted decisions, later states and persistent operator weights
+can change the whole trajectory. The article now calls 30 and the 50 reversal
+passes preset experimental limits, without inventing a retrospective tuning study.
+The ALNS source paper motivates competing adaptive operators, not this particular
+30-iteration parameter value. See iteration_decision_diagnostics.csv and
+iteration_summary.csv for complete read-only diagnostics.
+
+5. NEW ANALYSIS: FIXED-PLAN LATENESS RESCORING
+For each original resource/preference setting, rescore its six archived plans
+using Lref = 30,60,120,240,480,960, retaining original weights/Dref/Wref. These are
+illustrative values, not validated business choices. There are 72 ranking rows
+(3 resources x 4 preferences x 6 scales), involving no newly generated plan.
+At Lref240 the minimum score reproduces the original selection in every setting.
+
+For the equal-coefficient original-fleet setting, reversal wins at 30/60/120/240,
+but adaptive seed11 wins at 480/960. Thus the ranking is scale-sensitive even
+within the existing six-plan pool. A new search at another scale could generate
+other plans: these results are not a full re-optimized sensitivity study.
+No original performance table or selected schedule was replaced by this analysis.
+
+6. CHANGES AND REMAINING WORK
+Main Section6 explains internal comparator scope, reference origin, best-of-three
+selection and preset search limits. Discussion distinguishes fixed-plan rescoring
+from re-optimization. Supplement S6 adds two concise tables and explicit limits;
+S2 clarifies that the adaptive-search citation does not validate our budget.
+
+NEXT_EXPERIMENT_PROTOCOL.txt specifies fresh current-case budget runs (10/30/60/120,
+three fixed seeds, four preferences: 48 adaptive executions), twelve fresh direct/
+reversal controls, and separate scale, external-benchmark, ablation and multi-stream
+extensions. These experiments are proposed, not completed. They need frozen input/
+source versions and separate manifests. Current documentation can support a
+limited case-study comparison; stronger algorithmic/publication claims require
+additional evidence, not only better wording.
+
+The equation/code audit and 54-test validation remain separate evidence. This
+read-only analysis did not change solver logic, tests, historical source manifests
+or the input data. The final GitHub reproducibility package and reference/appendix
+review are still pending.
+
+Final layout: main article 15 pages; supplement 20 pages including the new S6.
+The reference list uses a local 9-point size to avoid an otherwise nearly empty
+sixteenth article page. Body text and result tables retain their previous sizes.
+Updated experimental-design, discussion, reference and S6 pages were rendered
+and visually inspected. No overfull boxes or undefined references were reported.
+The existing undated Huawei bibliography warning remains for the reference check.
+
+SOURCE CHECKS
+Local pinned primary source: Project Data Verification/huawei_review/original/
+  src/utils/evaluator.py, Evaluator.calculate_total_score.
+Official pinned source directory/readme:
+https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/readme.md
+Adaptive operator framework (primary publication, not numerical budget evidence):
+https://doi.org/10.1287/trsc.1050.0135
+Saved-run/settings/log file hashes are in evidence.json. The analysis script is
+audit/review_experimental_choices.py; it does not import or execute the planner.

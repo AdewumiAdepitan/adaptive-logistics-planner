@@ -1,0 +1,126 @@
+EQUATION-TO-CODE REVIEW - 1 December 2026
+
+Outcome: all 41 distinct labelled relations across the current main formulation
+and expanded supplement have a reviewed implementation entry. The main article
+has 30 numbered relations (29 labelled and one fleet-union row); the supplement
+has 40. Main completion/lateness is combined under one label, whereas the
+supplement separates its components. This explains the count of 41 distinct
+labels; it does not mean 41 independent routing decisions.
+
+Read equation_traceability.csv for equation numbers, source file/line anchors,
+construction versus validation, test evidence and limitations. The index builder
+checks that every formulation label and cited code anchor exists. These source
+checks support a human code review; they are not a formal equivalence proof.
+
+ACTIVE EXECUTION PATH
+Reusable_Logistics_Planner.ipynb -> company_workflow.py -> planner._api().
+planner._api() loads routing_engine.py and wraps make_engine with dispatch_v4.py
+for optional_waiting (the reported research policy), or dispatch_v3.py for the
+separate non_idling policy. routing_engine.make_engine loads helper definitions
+and the driver-aware engine through AST-selected definitions. This imports the
+standard fleet, adaptive operations, driver readiness and refined staffing.
+dispatch_v4.build_engine replaces rollout/selection/joint execution and adaptive
+planning. The legacy experiment blocks below AST stopping points are NOT the
+active notebook workflow and are not rerun by this API.
+
+WHAT THE EQUATIONS REPRESENT
+- Job-to-vehicle assignment, journey groups and pickup/queue order are searched.
+  x/y indicators describe the resulting queues and handling actions; no exact
+  mixed-integer solver independently chooses an x/y matrix in this package.
+- Fixed whole-item partitions are made before routing. Nested journeys pick up
+  their job blocks and deliver in reverse order. General LIFO-feasible route
+  interleavings outside that representation are not searched.
+- Arrival/departure, dock allocation, handling times, loads, completions and
+  driver shifts are constructed/calculated under the candidate queue. A feasible
+  timing relation is not a claim that every permissible timing is searched.
+- Driver matching minimizes people for the generated shifts, not jointly over
+  all routes and possible shifts. Rested prepositioned reserves are assumed.
+- Added docks/vehicles are company inputs. The code evaluates those proposals;
+  it does not choose investment prices, budgets, resource type or best location.
+- The minimum in the objective denotes the problem target. Direct dispatch is
+  rule based; reversal/adaptive return best-found plans within their searches.
+
+FINDINGS AND CORRECTIONS
+U1 - Raw travel units were documented incorrectly.
+The supplied travel.csv retains time in seconds. get_travel divides it by 60.
+The original Explore_Huawei notebook also explicitly converts seconds to minutes.
+DATA_FORMAT.md and the reusable notebook previously described all inputs as
+minutes. Corrected those instructions, README.md, main Section 8 and Supplement
+S4. Example: 1200 raw seconds = 20 model minutes. A new test checks that conversion
+against a specified value rather than against a simulator-generated summary.
+No travel input, conversion logic or historical performance result was changed.
+
+R1 - Order summary rows were not fully bound to recomputed item completion.
+The old validator recomputed aggregate measures but only checked the order table's
+length. Altering its Completion_minutes could pass. It now checks unique/exact
+order IDs and every reported numeric field against independently aggregated item
+records. Before/after probes and a permanent negative test are retained.
+
+R2 - Reported shift end facility was not checked against the last activity.
+Construction populated it correctly, but a changed end-facility label could pass
+validation in an unreused shift. The validator now compares the label to the
+actual activity chain's final location, supporting the same-site reuse condition.
+Before/after probes and a permanent negative test are retained.
+
+W1 - Main resource-objective text said re-optimization "solves" the minimum.
+Reworded it as the planning target and explicitly distinguished a best-found
+feasible plan from an attained global optimum. The supplement now says the same.
+
+VERIFICATION
+- 54 permanent tests passed (53.424 seconds). Full output and command are in
+  permanent_tests.log / permanent_tests.json. This includes 14 new policy/unit
+  tests and two new report-integrity tests in this step.
+- Policy boundary tests include duty exactly 240, a further activity triggering
+  a 30-minute facility break, an uninterrupted segment above 240 being rejected,
+  replacement before exceeding a 480-minute shift, parked idle supplying rest,
+  reuse at exactly 600 versus below 600, and reuse disallowed across sites.
+- Dynamic tests check filtering of unreleased jobs, rounding a fractional release
+  up to a ten-minute epoch, preservation of dispatched journey/events, and current
+  plan invariance when unreleased deadlines change. The last is a targeted
+  non-anticipation test, not an exhaustive proof for every possible future change.
+- All 24 focused service/loading checks pass after these corrections.
+- All 72 archived reported executions pass the latest full validator, including
+  the added order/shift checks. See phase1/current_validator_archive_checks.csv
+  and current_validator_archive_summary.json for per-run results/current hashes.
+  No historical research routing optimization was rerun. Synthetic fixtures are
+  used by the tests. Historical inputs, plans, metrics and manifests are unchanged.
+- Main and supplement compile: 15 and 19 pages respectively. Corrected pages were
+  rendered and visually reviewed; no overfull boxes or undefined references.
+  The pre-existing Huawei bibliography entry's missing-year warning remains for
+  the later reference check; it is unrelated to these formulation corrections.
+
+PROVENANCE
+Current validator source intentionally differs from historical generation source.
+Do not overwrite archived source hashes or describe archive revalidation as a new
+optimization run. The package manifest identifies current source; archived
+manifests identify the original experiments. Reusing an old live baseline across
+a source change is intentionally blocked. The current source has been backed up
+before both validation correction stages under writing_history.
+
+PRACTICAL LIMITS STILL TO ADDRESS
+The traceability review is complete for the current formulations with the scope
+above. It does not establish universal software correctness or publication
+readiness. Independent review should still examine method descriptions and
+experimental evidence. Next: document/assess benchmark strength, fixed reference
+and weight choices (particularly the assumed 240-minute lateness scale), search
+budget/convergence and instance coverage. Then reconcile the appendix and final
+reproduction/dependency/data-distribution package. No new performance experiment
+should be relabelled from these tests, and no global optimality should be claimed.
+
+NUMERICAL CONVENTIONS
+Most feasibility comparisons use about 1e-8 minutes/units, and schedule-integrity
+reconciliation uses 1e-7. Fresh upgrade selection requires improvement above 1e-9;
+smaller differences are treated as ties and the baseline is retained. The
+percentage formula is stated only for positive baseline J. The public four
+preferences have positive fulfilment weight and a positive approach allowance;
+the generic UI zero-score fallback is not evidence of a mathematically defined
+zero-baseline percentage.
+
+PACKAGE SCOPE
+Logistics_Planner_Current.zip contains active source, its six-table example data,
+templates, permanent tests and these audit records. It excludes the large runs
+directory and is not yet the final self-contained research archive for GitHub.
+Permanent tests run from the packaged Logistics Planner folder. Audit scripts
+that replay historical outputs currently resolve the original project directory
+and require its runs folder; their saved evidence is included. Preparing portable
+archive paths and the complete reproducibility dataset remains a later step.

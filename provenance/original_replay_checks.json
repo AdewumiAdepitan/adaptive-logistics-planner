@@ -1,0 +1,59 @@
+[
+  {
+    "group": "current",
+    "preference": "equal",
+    "method": "standard",
+    "seed": 11,
+    "source": "generation",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "elapsed_seconds": 9.662712000019383,
+    "metric_differences": {
+      "Total_distance_km": 2.2737367544323206e-13,
+      "Mean_fulfilment_minutes": -2.842170943040401e-14,
+      "Mean_lateness_minutes": 2.275957200481571e-15,
+      "Objective_score": 0.0
+    },
+    "matches_within_1e_minus_8": true,
+    "corrected_current_validator": "PASS",
+    "role": "Functional replay, not a new research replicate; runtime not pooled with original timings"
+  },
+  {
+    "group": "site71",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 47,
+    "source": "generation",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "elapsed_seconds": 46.55498230000376,
+    "metric_differences": {
+      "Total_distance_km": 3.410605131648481e-13,
+      "Mean_fulfilment_minutes": -2.842170943040401e-14,
+      "Mean_lateness_minutes": 2.220446049250313e-15,
+      "Objective_score": 1.1102230246251565e-16
+    },
+    "matches_within_1e_minus_8": true,
+    "corrected_current_validator": "PASS",
+    "role": "Functional replay, not a new research replicate; runtime not pooled with original timings"
+  },
+  {
+    "group": "site04",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 29,
+    "source": "generation",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "elapsed_seconds": 71.6872519000026,
+    "metric_differences": {
+      "Total_distance_km": 3.410605131648481e-13,
+      "Mean_fulfilment_minutes": 2.842170943040401e-14,
+      "Mean_lateness_minutes": 2.6645352591003757e-15,
+      "Objective_score": 2.220446049250313e-16
+    },
+    "matches_within_1e_minus_8": true,
+    "corrected_current_validator": "PASS",
+    "role": "Functional replay, not a new research replicate; runtime not pooled with original timings"
+  }
+]

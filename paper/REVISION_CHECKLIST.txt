@@ -1,0 +1,75 @@
+INSTRUCTOR REVIEW REVISION - 1 December 2026
+
+Source: layout_fixed_article; user-supplied PDF __7_ (13 pages).
+Original article and experiment outputs remain unchanged. The active code now
+includes validation corrections; its pre-correction backup is under writing_history.
+This local revision does not automatically update Overleaf.
+
+1. Decision/input/output clarity: completed: source revised, main/supplement compiled, changed pages reviewed.
+   Define binary assignment and service indicators, explain queue representation,
+   distinguish calculated schedules from independently searched decisions, and
+   identify fixed data, policy inputs and experiment settings.
+   Professor clarified: report the selected decision combinations alongside scores.
+1a. Selected decision reporting: completed; main/supplement compiled and layout reviewed.
+   Twelve selected cases, 612 nonzero job assignments, 2,280 handling actions and
+   all visit/driver schedules extracted from archived plans. No new optimization.
+   Independent metric recalculation agrees within 3.5e-13.
+2. Equation-to-code audit: current formulation review completed with stated restrictions.
+   Pre-fix evidence: 23/24 tests pass, including one failing job/item binding test.
+   Post-fix assignment/service/capacity/LIFO checks: 24/24 pass.
+   Added input-travel, dock, visit-continuity and driver-record integrity checks.
+   Original findings remain in REPORT.txt; current evidence is in FIX_REPORT.txt.
+   audit/phase2/equation_traceability.csv maps all 41 distinct main/supplement
+   formulation labels, including timing/docks, dynamic information, drivers and
+   resource inputs. REPORT.txt distinguishes construction, checking and search.
+   Corrected raw travel-unit documentation (seconds in travel.csv; model minutes),
+   order-summary reconciliation and shift-end-facility validation.
+   Map every numbered requirement to active code, enforcement mechanism,
+   saved evidence and tests. Record gaps; do not infer correctness from assertions.
+3. Targeted boundary and failure tests: completed for the reviewed gaps/policies.
+   54 permanent tests and 24 focused service checks pass; 72/72 archived reported
+   executions pass the latest full validator. No research optimization rerun.
+   Includes job/item, schedule/report mutations, unit conversion, duty/rest
+   boundaries and dynamic known-work/commitment tests. Not a universal proof.
+   Extend existing tests where the audit finds insufficient coverage. Separate
+   runtime checks from independent negative tests and main-experiment reproduction.
+4. Experimental-choice review: completed for existing evidence; stronger experiments pending.
+   audit/phase3/REPORT.txt verifies reference origin, internal comparator scope,
+   illustrative weights and preset budgets. All 72 J values reconstruct, and
+   45,360 iteration records from 1,512 decisions in 36 adaptive runs were checked.
+   Supplement S6 adds fixed-plan scale rescoring and iteration diagnostics.
+   These are not new optimization runs or convergence/industry-superiority claims.
+   NEXT_EXPERIMENT_PROTOCOL.txt specifies proposed independent budget, scale,
+   benchmark, ablation and demand-stream experiments. Part A budget study is now
+   completed; see audit/phase4/REPORT.txt.
+   48 fresh adaptive plus12 deterministic controls; all60 saved plans revalidated.
+   The24 fresh historical controls reproduce metrics within3.5e-13. Supplement S7
+   adds Table S17/Figure S1; no original result overwritten or default retuned.
+   Parts B/C scale, external benchmark/ablation and demand-stream work remain proposed.
+   New optimization experiments need a concrete protocol and run manifest first.
+   Do not relabel existing runs or invent business reasons for 240 minutes.
+5. Appendix/supplement evidence reconciliation: completed for recorded scope.
+   Added S8, REPRODUCTION_GUIDE.txt and a table/figure evidence index.
+   Exported all72 original result rows and12 case settings with source hashes.
+   Matched72 detailed main and supplement rows to saved outputs; reconstructed
+   scores; checked612 original/204 fresh selected assignments and2280 handling
+   actions. Recovered11 generation-source files matching all three original
+   group manifests. All17 previously audited implementation/test files unchanged.
+   See audit/phase5. The read-only check works after extracting the article ZIP.
+   Full historical-run release packaging, dependency installation reproduction,
+   notebook/path review and data/code distribution terms remain pending.
+6. Final claims, references and layout: pending.
+   Reconcile introduction, methods, results, limitations and abstract with verified
+   evidence; compile main and supplement, inspect layout, and package for Overleaf.
+
+Prior review evidence (not a complete audit): 18 existing tests passed and 11
+source hashes matched one archived experiment manifest. No new performance
+experiments have been run in this revision step.
+
+Build check: latest fixed placement is in audit/layout_20261202/checks.json:
+main16pages; supplement24pages after adding S8. The budget graph and summary are in the main
+Results section; all ordinary tables use [H], with full-width blocks between
+two-column text segments. The phase4 build record preserves the earlier layout.
+No overfull boxes or
+undefined-reference warnings in either compile log. Existing bibliography warning:
+HuaweiBenchmark has no year; resolve source metadata during step 6.

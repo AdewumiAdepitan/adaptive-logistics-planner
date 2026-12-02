@@ -1,0 +1,26 @@
+OPEN THE ARTICLE IN LATEX / OVERLEAF
+
+1. Upload Article_Revision_Current.zip as a complete Overleaf project.
+2. Set main.tex as the Main document and compile. The figures and tables are
+   already linked. This is the main research paper, including the new adaptive
+   budget graph and its summary table in Results.
+3. To compile the separate detailed appendix, select supplement.tex instead.
+
+Budget_Experiment_20261201.zip is NOT the LaTeX project. It contains the frozen
+Python code, data, all60 experiment outputs and verification/replay tools. Keep
+it for code/data review; you do not need to upload it to compile the paper.
+
+TABLE AND FIGURE PLACEMENT
+The paper uses two-column prose with multicol and fixed [H] tables/figures.
+Full-width objects interrupt the two-column text and resume it afterward. This
+keeps them in source order near the associated explanation. A block too large
+for the remaining page space begins on the next page; it is not allowed to drift
+past later content. Longtables in the supplement are already non-floating and
+can split across pages.
+
+Keep the end/begin multicols commands surrounding full-width tables and figures.
+Changing the document class alone to twocolumn would require revising that layout.
+Both float and multicol packages are loaded in main.tex; float is also loaded in
+supplement.tex. The numerical model, experiment outputs and input data are unchanged.
+
+Overleaf is a separate copy: local edits do not synchronize automatically.

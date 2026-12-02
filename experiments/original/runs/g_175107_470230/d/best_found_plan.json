@@ -1,0 +1,16 @@
+{
+  "Method": "Adaptive seed 11",
+  "Baseline_objective": 0.6363389348978047,
+  "Fresh_after_objective": 0.6363389348978047,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 657.9,
+  "Mean_fulfilment_minutes": 173.92333333333332,
+  "Mean_lateness_minutes": 14.782333333333336,
+  "Objective_score": 0.6363389348978047,
+  "Late_orders": 9,
+  "Distinct_drivers": 15,
+  "Driver_shifts": 16,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "a11/k"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+/planner/runs/
+/planner/validation/
+/replay_outputs/
+*.synctex.gz
+.DS_Store
+Thumbs.db

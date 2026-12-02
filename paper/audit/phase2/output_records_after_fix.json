@@ -1,0 +1,12 @@
+[
+  {
+    "case": "altered_order_summary",
+    "rejected": true,
+    "error": "Reported order summary disagrees with item completions: Completion_minutes"
+  },
+  {
+    "case": "altered_shift_end_site",
+    "rejected": true,
+    "error": "Reported shift end facility disagrees with its final activity"
+  }
+]

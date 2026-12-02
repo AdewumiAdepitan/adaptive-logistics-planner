@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "working_directory": "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\Project Data Verification\\huawei_review\\Logistics Planner",
+  "exit_code": 0,
+  "tests": 54,
+  "passed": true,
+  "elapsed_seconds": 53.42399139999179
+}

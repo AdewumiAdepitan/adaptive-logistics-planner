@@ -1,0 +1,5 @@
+Preference,Baseline_method,Upgrade_method,Baseline_objective,Upgrade_objective,Selected_improvement_percent
+Equal importance,Standard reversal,Adaptive seed 47,0.6018910865325213,0.5530036677618707,8.12230316489479
+Distance focused,Adaptive seed 11,Adaptive seed 29,0.6363389348978047,0.6210145734408905,2.4082074216274787
+Fulfilment focused,Standard reversal,Adaptive seed 11,0.7311821674516913,0.6961200720244676,4.795261288909955
+Lateness focused,Standard reversal,Adaptive seed 11,0.36181631858617946,0.3348175438369967,7.46201134727207

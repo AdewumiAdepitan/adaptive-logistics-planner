@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 100.69690139999148,
+  "command": "python -m unittest discover -s planner/tests -v",
+  "scope": "Clean Python3.12 venv, numerical dependencies from root requirements; no system-site-packages"
+}

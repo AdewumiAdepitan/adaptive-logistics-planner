@@ -1,0 +1,10 @@
+[
+  {
+    "case": "altered_order_summary",
+    "rejected": false
+  },
+  {
+    "case": "altered_shift_end_site",
+    "rejected": false
+  }
+]

@@ -1,0 +1,153 @@
+\section{Mathematical Formulation}
+\label{sec:formulation}
+The formulation specifies the delivery plans evaluated by the implementation. Table~\ref{tab:notation} distinguishes inputs, planning quantities, constructed schedules and performance measures. Relations apply to all valid indices; times are nonnegative, action positions and counts are integers, and unused vehicles have zero visits. This is an event-and-sequence specification evaluated by heuristic search, rather than a linearized MILP solved exactly.
+
+\paragraph{Decisions and their implementation.}
+At each decision epoch, a method assigns eligible unstarted jobs to vehicles and constructs ordered journeys and pickup sequences. The available changes depend on the method, as explained in Section~\ref{sec:methods}. These choices determine visit locations and handling indicators; pickup and delivery sites supplied with an order do not change. In particular,
+\[
+x_{gv}=\begin{cases}
+1,&\text{job $g$ is assigned to vehicle $v$,}\\
+0,&\text{otherwise,}
+\end{cases}
+\]
+and $y_{ivh}^{+}$ (respectively $y_{ivh}^{-}$) equals one when item $i$ is loaded (unloaded) at visit $h$ of vehicle $v$. Both indicators are binary. In code, vehicle queues and ordered job groups encode these assignments and sequences; the indicators describe that representation rather than separately instantiated solver variables.
+
+Given a candidate queue, the evaluator constructs travel, dock-service and driver-activity times using the declared scheduling rules. Loads, completion times and objective values follow from that schedule; the search does not choose each of these quantities independently. Generated-shift assignment to people is a separate matching step. Demand, travel and handling inputs, fixed job partitions and driver-policy limits are not routing decisions. Company-entered additions are scenario inputs. Weights, references and search limits are experiment settings. The expanded specification and implementation explanation are retained in the supplement.
+\end{multicols}
+\begin{table}[H]
+\centering
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Notation used in the main formulation. All times are minutes and distances kilometres.}
+\label{tab:notation}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.24\linewidth}>{\raggedright\arraybackslash}p{.16\linewidth}>{\raggedright\arraybackslash}p{.52\linewidth}@{}}
+\toprule Symbol & Role & Definition \\
+\midrule
+$\mathcal F,\mathcal V,\mathcal O,\mathcal G,\mathcal I$ & Sets & Facilities, vehicles, orders, prepared jobs and indivisible items. \\
+$\mathcal I_g,\mathcal I_o;\ o(i),g(i),o(g)$ & Set mappings & Items in a job/order; order and job containing an item; order containing a job. \\
+$f,f';v;o;g;i,j;h;k;e;s,s';\xi$ & Indices & Facility, vehicle, order, job, item, visit, local action, route-wide action, shift and duty-activity indices. \\
+$p_i,d_i;q_i,Q_v$ & Inputs & Item origin/destination and demand; vehicle capacity. \\
+$r_o,\delta_o,\widetilde r_o;\Delta$ & Input/derived & Release, deadline and derived eligibility; eligibility interval (10). \\
+$c_{ff'},\tau_{ff'};f_v^0,a_v^0;f_{v0}$ & Inputs & Directed travel distance/duration; initial vehicle location/availability; $f_{v0}=f_v^0$. \\
+$\ell_i,u_i;\alpha,m_f$ & Inputs & Item loading/unloading durations; approach allowance (30); original dock count. \\
+$x_{gv};y_{ivh}^{+},y_{ivh}^{-}$ & Decision indicators & Binary job assignment and item loading/unloading indicators encoded by the plan. \\
+$H_v,f_{vh};B_{v0}$ & Plan/schedule & Visit count and visit location; constructed initial departure time. \\
+$A_{vh},S_{vh},E_{vh},B_{vh}$ & Constructed times & Arrival, dock start, dock end and departure times. \\
+$n_{vh},T_{vhk},\eta_{vhk}$ & Action schedule & Visit action count; action start and item-dependent duration. \\
+$N_v,z_{ve},\omega_{ve}$ & Derived load & Vehicle action count; load after action; signed load change. \\
+$\rho_i^+,\rho_i^-;F_i,C_o,L_o$ & Derived quantities & Loading/unloading positions; item finish, order completion and lateness. \\
+$\Pi$ & Complete plan & Assignments, ordered journeys and their constructed schedules. \\
+$D,\overline W,\overline L,J$ & Outputs & Total distance, mean fulfilment, mean lateness and weighted score. \\
+$D^{\mathrm{ref}},W^{\mathrm{ref}},L^{\mathrm{ref}};w_D,w_W,w_L$ & Settings & Positive reference scales and nonnegative weights summing to one. \\
+$t,t_g^{\mathrm{dispatch}}$ & Time/dispatch & Decision time and dispatch time of the journey containing job $g$. \\
+$\mathcal S,b_s,e_s,\sigma_s^b,\sigma_s^e$ & Generated schedule & Generated shifts, start/end times and start/end facilities. \\
+$\mathcal A_s,t_\xi^b,t_\xi^e,\theta_{s\xi}$ & Activity schedule & On-duty activities, their start/end and duty-block anchor. \\
+$\beta_{sk},\gamma_{sk};t_s^{\mathrm{take},b},t_s^{\mathrm{take},e}$ & Activity schedule & Off-duty start/end; incoming takeover start/end ($k$ indexes breaks here). \\
+$a_f,b_f;\mathbf a,\mathbf b$ & Scenario inputs & Entered added docks/vehicles and their quantity vectors. \\
+$m_f^{\mathrm{up}};\mathcal V^+,\mathcal V^{\mathrm{up}}$ & Scenario derived & Upgraded dock count and added/upgraded fleets. \\
+$\mathcal P(\mathbf a,\mathbf b)$ & Feasible-plan set & Plans satisfying the stated requirements under the entered resources. \\
+$J_0,J_{\mathrm{new}},J_{\mathrm{selected}}$ & Outputs & Current selected score, fresh upgraded score and retained lower score. \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{multicols}{2}
+
+\subsection{Objectives and operating constraints}
+With $f_{v0}=f_v^0$, the three measures are
+\begin{align}
+D&=\sum_{v\in\mathcal V}\sum_{h=1}^{H_v}c_{f_{v,h-1},f_{vh}},\label{eq:distance}\\
+\overline W&=\frac1{|\mathcal O|}\sum_o(C_o-r_o),\label{eq:fulfilment}\\
+\overline L&=\frac1{|\mathcal O|}\sum_o L_o.\label{eq:lateness}
+\end{align}
+The underlying objective is $\min(D,\overline W,\overline L)$. For a stated preference the search minimizes
+\begin{equation}
+\boxed{\begin{aligned}
+\min J={}&w_DD/D^{\mathrm{ref}}\\
+&+w_W\overline W/W^{\mathrm{ref}}\\
+&+w_L\overline L/L^{\mathrm{ref}}.
+\end{aligned}}\label{eq:objective}
+\end{equation}
+Weights and references remain fixed within each comparison. Their interpretation and calibration are given in Section~\ref{sec:experiments}.
+
+\paragraph{Assignment and restricted splitting.}
+\begin{align}
+\sum_vx_{gv}&=1,\label{eq:assignment}\\
+\sum_hy_{ivh}^{+}=\sum_hy_{ivh}^{-}&=x_{g(i),v},\label{eq:complete-service}\\
+y_{ivh}^{\pm}&=y_{jvh}^{\pm}\quad(i,j\in\mathcal I_g).
+\label{eq:job-together}
+\end{align}
+Thus every job uses one vehicle, every item is loaded and unloaded once, and a job's items share its pickup and delivery visits. Handling indicators imply $f_{vh}=p_i$ for loading and $f_{vh}=d_i$ for unloading. Transfers and rejection are excluded.
+
+\paragraph{Continuity, capacity and LIFO.}
+\begin{align}
+B_{v0}&\geq a_v^0,\label{eq:initial-state}\\
+A_{v,h+1}&=B_{vh}+\tau_{f_{vh},f_{v,h+1}},\label{eq:continuity}\\
+S_{vh}&\geq A_{vh},\quad B_{vh}\geq E_{vh},\label{eq:waiting}\\
+z_{ve}&=z_{v,e-1}+\omega_{ve},\quad0\leq z_{ve}\leq Q_v.
+\label{eq:capacity}
+\end{align}
+The travel equality applies also to $h=0$. Load starts at zero; $\omega_{ve}=q_i$ for loading and $-q_i$ for unloading. Each item satisfies $\rho_i^+<\rho_i^-$. For items on the same vehicle,
+\begin{equation}
+\rho_i^+<\rho_j^+<\rho_i^-\ \Longrightarrow\ \rho_j^-<\rho_i^-.
+\label{eq:lifo}
+\end{equation}
+This forbids removing an item beneath an undelivered load. Deliveries precede pickups within a visit; complete service leaves no residual load.
+
+\paragraph{Releases, handling and docks.}
+\begin{align}
+\widetilde r_o&=\Delta\lceil r_o/\Delta\rceil,\label{eq:eligibility}\\
+T_{vh1}&=S_{vh}+\alpha,\label{eq:approach}\\
+T_{vh,k+1}&=T_{vhk}+\eta_{vhk},\label{eq:handling}\\
+E_{vh}&=T_{vh,n_{vh}}+\eta_{vh,n_{vh}}.\label{eq:service-end}
+\end{align}
+Loading starts no earlier than the item's eligibility, and $t_g^{\mathrm{dispatch}}\geq\widetilde r_{o(g)}$. Each action duration is $\ell_i$ for loading or $u_i$ for unloading. For every facility and time,
+\begin{equation}
+\sum_{(v,h):f_{vh}=f}\mathbf1\{S_{vh}\leq t<E_{vh}\}\leq m_f.
+\label{eq:docks}
+\end{equation}
+The indicator is one during dock occupation, including approach and handling. Chronological reservations and deterministic tie-breaking determine waiting; adjacent half-open intervals can share a dock without overlap.
+
+\paragraph{Completion and dynamic commitments.}
+For the unloading action of item $i$, $F_i=T_{vhk}+u_i$, and
+\begin{equation}
+\begin{gathered}C_o=\max_{i\in\mathcal I_o}F_i,\\ L_o=\max\{0,C_o-\delta_o\}.\end{gathered}
+\label{eq:completion-lateness}
+\end{equation}
+Deadlines are soft; all orders must nevertheless finish. At time $t$, the planner receives only eligible requests and observed states. Completed actions and entire dispatched journeys remain fixed, while unstarted work may be replanned. Knowing the replay dataset does not expose future request details to search.
+
+\paragraph{Driver coverage, breaks and reuse.}
+Every driving and dock-service activity is covered once by a shift on the same vehicle, without overlapping activities or driver assignments. The company policy requires
+\begin{align}
+0\leq e_s-b_s&\leq480,\label{eq:shift-span}\\
+t_s^{\mathrm{take},b}=b_s,\quad t_s^{\mathrm{take},e}&=b_s+10,\label{eq:takeover}\\
+\gamma_{sk}-\beta_{sk}&\geq30,\label{eq:break-duration}\\
+b_s\leq t_\xi^b\leq t_\xi^e&\leq e_s,\label{eq:activity-within-shift}\\
+t_\xi^e-\theta_{s\xi}&\leq240.\label{eq:duty-limit}
+\end{align}
+The anchor $\theta_{s\xi}$ is shift start or the latest qualifying off-duty end. Driving, service, takeover and on-duty waiting count toward duty. Activities and off-duty intervals form a non-overlapping timeline; breaks and changes occur at facilities outside dock service, not mid-leg. Consecutive shifts of one person satisfy
+\begin{equation}
+b_{s'}\geq e_s+600,\qquad \sigma_s^e=\sigma_{s'}^b.
+\label{eq:driver-rest}
+\end{equation}
+These are company-policy assumptions; reserve availability and staffing are interpreted separately from delivery-score optimization.
+
+\subsection{Entered resource proposals}
+For company inputs $a_f,b_f\in\mathbb Z_{\geq0}$,
+\begin{align}
+m_f^{\mathrm{up}}&=m_f+a_f,\label{eq:resource-extension}\\
+\mathcal V^{\mathrm{up}}&=\mathcal V\cup\mathcal V^+,\quad\mathcal V\cap\mathcal V^+=\varnothing,\\
+|\mathcal V^+|&=\sum_fb_f.\label{eq:fleet-extension}
+\end{align}
+The superscript ``up'' labels upgraded resources, and vertical bars denote set size. Added vehicles have the common capacity and specified starting sites and availability. The planning target is
+\begin{equation}
+\min_{\Pi\in\mathcal P(\mathbf a,\mathbf b)}J(\Pi)
+\label{eq:upgrade-objective}
+\end{equation}
+under unchanged orders, weights, references and driver rules. The heuristic returns a feasible plan found in its restricted search space; the minimum denotes the target, not a certified attained optimum. Inputs are proposed quantities, not optimized infrastructure decisions. An original feasible plan may leave additions unused:
+\begin{align}
+J_{\mathrm{selected}}&=\min\{J_0,J_{\mathrm{new}}\},\label{eq:upgrade-retention}\\
+\mathrm{Improvement}\ (\%)&=100\frac{J_0-J_{\mathrm{selected}}}{J_0}.
+\label{eq:upgrade-improvement}
+\end{align}
+The percentage is defined for $J_0>0$. Zero means no better plan was found, not proof that the resource has no value. Fresh and retained outcomes are reported separately. Prices, budgets and new network sites are outside this version.

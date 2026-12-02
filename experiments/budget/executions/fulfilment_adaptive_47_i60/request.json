@@ -1,0 +1,12 @@
+{
+  "run_id": "fulfilment_adaptive_47_i60",
+  "preference": "fulfilment",
+  "weights": [
+    0.2,
+    0.6,
+    0.2
+  ],
+  "method": "adaptive",
+  "seed": 47,
+  "adaptive_iterations": 60
+}

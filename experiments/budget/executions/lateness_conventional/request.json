@@ -1,0 +1,12 @@
+{
+  "run_id": "lateness_conventional",
+  "preference": "lateness",
+  "weights": [
+    0.2,
+    0.2,
+    0.6
+  ],
+  "method": "conventional",
+  "seed": null,
+  "adaptive_iterations": 30
+}

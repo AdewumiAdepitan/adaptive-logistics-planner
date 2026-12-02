@@ -1,0 +1,5 @@
+﻿preference,selected_run,method,seed,adaptive_iterations,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,tied_run_ids,selection_scope
+equal,equal_adaptive_29_i60,adaptive,29,60,706.8,155.8193333333333,8.823000000000002,0.5969444612387228,equal_adaptive_29_i60,Lowest J among all 15 fresh trials for this preference; not an optimal budget or global optimum
+distance,distance_adaptive_11_i30,adaptive,11,30,657.9,173.92333333333332,14.782333333333337,0.6363389348978047,distance_adaptive_11_i30,Lowest J among all 15 fresh trials for this preference; not an optimal budget or global optimum
+fulfilment,fulfilment_standard,standard,,,895.9,135.89933333333332,0.40900000000000775,0.7311821674516913,fulfilment_standard,Lowest J among all 15 fresh trials for this preference; not an optimal budget or global optimum
+lateness,lateness_standard,standard,,,895.9,135.89933333333332,0.40900000000000775,0.3618163185861795,lateness_standard,Lowest J among all 15 fresh trials for this preference; not an optimal budget or global optimum

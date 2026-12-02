@@ -1,0 +1,63 @@
+VALIDATION CORRECTIONS - 1 December 2026
+
+This is the phase-1 snapshot. For the subsequent equation review, 54-test suite,
+unit-documentation correction and added report checks, see ../phase2/REPORT.txt.
+
+Status: targeted correction completed; overall manuscript/code audit ongoing.
+Active package: 1.2.1-service-validation.
+
+FINDING AND CORRECTION
+G1: The old final validator could accept swapped journey job labels even when
+the recorded item service belonged to different jobs. The constructor derived
+visits from jobs, but final validation did not independently enforce that link.
+The corrected validator compares exact item multisets with declared jobs,
+requires each fixed job's common pickup/delivery visits, and enforces complete
+job/item coverage. The original failed test is retained in before_fix_results.json.
+
+ADDITIONAL VALIDATION HARDENING
+- Reconcile movement distance and duration with input travel records.
+- Reconcile movement/visit identities, route continuity, initial vehicle
+  availability and dispatch eligibility.
+- Check finite nonnegative schedule values, visit coverage, approach/handling
+  occupancy, dock numbering within installed capacity and same-dock conflicts.
+- Check actual shift start/end span rather than trusting the elapsed summary;
+  reconcile activity assignments, shift containment and the actual ten-minute
+  incoming takeover interval.
+- Reject Python -O/-OO, which would disable remaining legacy assertions.
+These checks supplement existing loading, precedence, break, rest, coverage and
+objective-recalculation checks. Added checks do not themselves prove that the
+manuscript's entire mathematical representation matches every search restriction.
+
+VERIFICATION
+1. Full permanent suite: 38 tests passed in 48.928 seconds.
+   Command from the Logistics Planner folder:
+     python -m unittest discover -s tests -v
+   Includes 20 new permanent service/schedule/driver tests and 18 existing tests.
+2. Focused service/loading audit: 24/24 passed after the correction.
+   Evidence: after_fix_results.json. The pre-fix 23/24 evidence is retained.
+3. Full current validators applied to every reported archived execution:
+   72/72 passed (24 current-operation, 24 Site 71 additions, 24 Site 04 additions).
+   Evidence: current_validator_archive_checks.csv and
+   current_validator_archive_summary.json, including current source hashes.
+   No research routing optimization was rerun. Archived plans, metrics, input
+   snapshots and their original source manifests were read without modification.
+4. Earlier independent archive checks found no job/item binding mismatch across
+   3,672 assignments and 6,840 item deliveries. Their evidence is retained.
+
+PROVENANCE AND USE
+Historical plans were generated with earlier code. They passed a separate
+revalidation under the new code; they must not be relabelled as new-code runs.
+The active package manifest is regenerated for the new source; historical
+experiment manifests retain their original hashes. The pre-change source is
+backed up in writing_history/code_before_service_validation_20261201.zip.
+The baseline-reuse source guard intentionally rejects reuse across code changes;
+make a fresh baseline for a new live upgrade comparison. Do not alter old hashes.
+
+NEXT AUDIT STEP
+Complete numbered-equation traceability for timing/docks, driver rules, dynamic
+information and infrastructure inputs, including what is enforced by route
+construction versus explicit checks and what the search cannot represent.
+Then review benchmark claims, scale/weight assumptions, search budgets and
+reproduction/dependency instructions. Optimality, industrial representativeness,
+external benchmark superiority and publication readiness are not established
+by these tests. The article's numerical result tables were not changed here.

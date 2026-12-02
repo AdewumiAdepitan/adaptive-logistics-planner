@@ -1,0 +1,50 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:14:49.399764+00:00",
+  "request": {
+    "run_id": "fulfilment_standard",
+    "preference": "fulfilment",
+    "weights": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30
+  },
+  "summary": {
+    "run_id": "fulfilment_standard",
+    "preference": "fulfilment",
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30,
+    "Total_distance_km": 895.9,
+    "Mean_fulfilment_minutes": 135.89933333333332,
+    "Mean_lateness_minutes": 0.40900000000000775,
+    "Objective_score": 0.7311821674516913,
+    "Late_orders": 2,
+    "Distinct_drivers": 16,
+    "Driver_shifts": 18,
+    "Runtime_seconds": 4.852792099991348,
+    "Outer_seconds": 5.030992499989225,
+    "complete_queue_rollout_calls": 652,
+    "Operator_iteration_records": 0,
+    "Dispatch_consistency_checks": 42,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "4f81b1ab480117632f10b19f087e368df5dcc7cf4bd9b0edb50e625743cc01d5",
+    "dispatch_consistency.csv": "021f72f106aafdeaa444fd2d452f018c20f6fce1b4a3753c805ddb0ac9b1065a",
+    "driver_activity.csv": "6a54a0a97b58db91e67a3de3568a9b580813735b2790fef3d25c7f24cfdc3271",
+    "driver_reuse_links.csv": "6f47b5988cf999c62865a65eddcdebf2674daf0f7785a76519cbaff142fbca06",
+    "driver_roster.csv": "54a97fa5d6984776668739cbc79cd9ce38df99240aee19ab39844f5f99357b82",
+    "item_completions.csv": "1668c5d76850f55d0ebc3a40d9a5a7b6d4efe898ad176ca09d3dd9519dd105ed",
+    "journeys.json": "1aa051fe83e65f3b09f135d0313bafcf4bca2a5f792a6e68d6086349561b8bb1",
+    "metrics.json": "0df407a585a816f4b35360cdeb6270e2771eb12966f7cad898775d083a7f68b8",
+    "movements.csv": "2c561887f8127180acc2e9fba4974c9857ad1035ee4f5f478b000dc91bcc4149",
+    "order_results.csv": "a0435bf88e851794056f47713ae755c9ad1269173a196899dbeff82284db1fbf",
+    "request.json": "ee97965fd866e2a0e88e269f2bb81e742dee3932da25777c83e060581b30be49",
+    "schedule.csv": "7381abc48d023c7849818fbc672a4c6a3f25baa0fde62da949bf3fb7db826b54"
+  }
+}

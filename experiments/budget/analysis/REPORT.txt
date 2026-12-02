@@ -1,0 +1,113 @@
+FRESH ITERATION-BUDGET EXPERIMENT - COMPLETED 1 DECEMBER 2026
+
+Main result
+All 60 prespecified research executions completed and passed feasibility checks.
+All saved plans were reloaded and revalidated; source/input and output hashes
+match. This is a new experiment, separate from the prior 72-result performance
+matrix, its repeated baseline session and the earlier read-only diagnostics.
+
+Design frozen before research runs
+- Current resources only: original five vehicles and the exact six-table snapshot
+  from g_175107_470230/e/inputs. No dock/vehicle upgrade was rerun.
+- Optional waiting, fixed whole-item partitions, common driver policy, reversal
+  limit50 and references [1019.4,146.89933333333335,240] remain unchanged.
+- Adaptive limits10/30/60/120 x seeds11/29/47 x four original preferences =48.
+- Fresh conventional/consolidation/reversal once per preference =12 controls.
+- All60 ran sequentially in the prespecified order, with budget order rotated
+  across preference/seed blocks; no outcome-based dropping, stopping or added seeds.
+- Original protocol, immutable source/input copies, run requests, complete plans,
+  logs, timings and checksums are retained in budget_review_20261201.
+
+Environment and effort
+Numerical runs: Python3.12.14, pandas3.0.1, NumPy2.3.5. Intel Core i7-9850H,
+6 physical/12 logical cores; detected physical memory34,074,091,520 bytes.
+Numerical thread settings are1. Background machine load was not controlled.
+These differ from the originally recorded Python3.11.13/pandas3.1.0 settings;
+historical and fresh timings are not pooled.
+
+The frozen package's general requirements.txt is retained unchanged, while
+data/budget_experiment/requirements_experiment.txt records actual numerical
+dependencies. Plotting was performed afterward with an existing separate
+Python3.11.13/Matplotlib3.11.2 environment. It did not change the numerical engine
+or its environment; plot_environment.json records that separation.
+
+A wrapper counts actual complete-queue rollout calls, including standard
+initialization, repair scoring and dispatch-consistency continuations. It does
+not consume randomness or change simulation time. A two-run synthetic check
+compares instrumented/uninstrumented metrics, journeys and schedule tables exactly.
+Those two synthetic checks are not part of the60 research runs. Counts are not
+all CPU operations or equal-effort budgets; direct geometric rule evaluations
+are not complete-queue rollouts. Cached scores need not trigger new rollouts.
+Reported API runtime includes routing, record construction, counting and validation,
+excluding data/engine setup and saving. Outer time is retained separately.
+
+Descriptive findings (lower J is better)
+Preference    Jmean at30   Best tested mean budget   Jmean there   Reduction vs30
+Equal         0.605682150  60                       0.600581097   0.8422%
+Distance      0.664431141  60                       0.644606264   2.9837%
+Fulfilment    0.777621413  60                       0.763755729   1.7831%
+Lateness      0.373040609  120                      0.367942591   1.3666%
+
+Each mean is three seeded complete executions on this same stream. A mean is
+not an executable averaged plan. Full individual values, ranges, sample standard
+deviations, physical measures, runtimes, rollout counts and paired differences
+are in data/budget_experiment. No significance test or population superiority
+claim is made from three seeds. The best tested mean is not a universal optimum
+or an independently validated tuning decision.
+
+Best individual actual plans among the15 fresh trials per preference
+- Equal: adaptive seed29,60 iterations; J=.5969444612, D706.8km,
+  mean fulfilment155.819333min and mean lateness8.823min.
+- Distance: adaptive seed11,30 iterations; J=.6363389349.
+- Fulfilment: standard reversal; J=.7311821675.
+- Lateness: standard reversal; J=.3618163186.
+The equal-setting winner changes relative to the original30-budget study.
+Its lower J does not improve every physical service measure. Individual and mean
+budget winners are different comparisons; both are labelled. All204 nonzero x_gv
+values for the four selected actual plans are in selected_job_assignments.csv;
+their run IDs link to full visits, item service and driver schedules.
+
+What this says about the original30 choice
+30 was a preset budget, not a proven optimum or convergence threshold. The new
+experiment supplies actual independent reruns beyond it and shows sensitivity.
+Longer budgets do not consistently improve completed-operation scores: different
+early decisions, later states and learned operator weights can change trajectories.
+The original method/resource results remain labelled as the original30-budget
+comparison. No original result is silently replaced or pooled with these runs,
+and no active default was silently retuned from this single stream.
+
+Verification
+- All60 source/input/output records pass integrity checks.
+- All60 saved plans pass the frozen source's full validator after CSV/JSON reload.
+- All weighted scores reconstruct from their physical measures and fixed settings.
+- All24 fresh controls (12 adaptive at30 plus12 deterministic) reproduce original
+  metrics within3.410605131648481e-13. Timing reproduction is not claimed.
+- Portable archive verification was tested after extraction to a different folder.
+- A conventional functional replay from that relocated archive reproduces all
+  four physical/objective metrics exactly. An additional same-location replay
+  also passes. These smoke checks are separate from the60 measured trials.
+- Earlier54 permanent tests remain evidence for the unchanged numerical source;
+  the budget study introduces no routing-rule change. The counter is in the
+  frozen experimental driver rather than the active package implementation.
+- Updated article15pages; supplement22pages. Added TableS17 and FigureS1.
+  Changed pages were rendered and visually inspected; no overfull boxes or
+  undefined references. Existing undated Huawei reference warning remains.
+
+Deliverables
+Article_Revision_Current.zip: current LaTeX, compiled article/supplement, tables,
+figure, exact summary/selection CSVs and audit evidence.
+Budget_Experiment_20261201.zip: all60 raw executions, frozen numerical source,
+exact inputs, prospective protocol, manifests and portable verify/replay utilities.
+The archive is about6MB compressed. budget_verify.py is read-only;
+budget_replay_one.py writes into a new separate output directory.
+The original runner is preserved for provenance; replay utility omits forecast
+counting and its runtime is not pooled with measured runs.
+
+Remaining scope
+This completes protocol PartA. Lateness-scale reruns, more independent demand
+streams, external or small-instance exact benchmarks and adaptive-learning
+ablations remain separate proposed work. Reversal50passes and other search
+parameters were held fixed, not tuned by this study. The full project-wide
+GitHub reproducibility and data/reference/appendix review remain pending.
+The prospective phase3 protocol file is retained unchanged; do not read its
+original 'not yet executed' header as current status for the now-completed PartA.

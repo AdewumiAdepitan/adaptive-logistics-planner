@@ -1,0 +1,23 @@
+\begin{thebibliography}{2}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Huawei Noah's Ark Lab}()]{HuaweiBenchmark}
+{Huawei Noah's Ark Lab}.
+\newblock {Xingtian}: Dynamic pickup-and-delivery benchmark and simulator.
+\newblock \url{https://github.com/huawei-noah/xingtian}.
+\newblock Source revision e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04,
+  simulator/dpdp\_competition. Accessed November 8, 2026.
+
+\bibitem[Ropke and Pisinger(2006)]{RopkePisinger2006}
+Stefan Ropke and David Pisinger.
+\newblock An adaptive large neighborhood search heuristic for the pickup and
+  delivery problem with time windows.
+\newblock \emph{Transportation Science}, 40\penalty0 (4):\penalty0 455--472,
+  2006.
+\newblock \doi{10.1287/trsc.1050.0135}.
+
+\end{thebibliography}

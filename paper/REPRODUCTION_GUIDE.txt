@@ -1,0 +1,97 @@
+REVIEWER GUIDE - 2 December 2026
+
+READ THE PAPER
+Upload Article_Revision_Current.zip to Overleaf and build main.tex.
+Build supplement.tex separately for expanded formulation, algorithms, original
+execution tables, selected decisions, scale diagnostics and fresh budget results.
+Section S8 connects implementation evidence with the files below.
+
+VERIFY THE ARTICLE RECORDS WITHOUT RERUNNING OPTIMIZATION
+From the extracted article project, with Python installed:
+    python audit/reconcile_evidence.py --check-only
+This needs only Python's standard library and makes no changes. It checks all
+72 original scores and rounded detailed table rows, 12 selected assignment/action
+sets, their order means, 60 fresh scores, four actual fresh selections and all
+41 distinct labelled formulation relations. See audit/phase5/evidence_checks.json.
+This is not a full schedule-validator rerun, an external benchmark or an optimum.
+
+WHERE THE REPORTED RESULTS COME FROM
+data/evidence_index.csv links every main table/figure label to evidence.
+data/original_experiments/all_72_runs.csv preserves full-precision original rows.
+settings_by_case.csv gives weights, references, budgets and resource proposals.
+source_records_sha256.csv identifies the source result/request/settings/manifests.
+Original groups: g_175107_470230 (current), g_180334_989917 (Site71),
+g_212102_920882 (Site04). g_210345_124343 is a 24-run baseline repeat, not another
+independent demand case. Reused rows inside upgrade reports are not extra runs.
+
+data/selected_decisions/plan_index.csv maps the original 12 selections to exact
+executions. job_key.csv maps 51 fixed jobs to 50 orders/95 items. There are 612
+nonzero assignment rows, 2,280 handling actions, visit times and driver records.
+raw/ preserves selected execution files, including request/settings/manifests.
+Unlisted x/y indicators are zero. Raw visit positions are journey-local;
+the extracted h/e indices are vehicle-wide. Means across seeds are not plans.
+
+data/budget_experiment/all_fresh_runs.csv lists the separate 60-run budget study.
+best_evaluated_trials.csv identifies four actual selected runs; their 204 nonzero
+assignments are in selected_job_assignments.csv. Full plans for every trial are
+in Budget_Experiment_20261201.zip, not the article project.
+
+CHECK THE MATHEMATICS AGAINST THE IMPLEMENTATION
+audit/phase2/equation_traceability.csv maps 41 labelled main/supplement relations
+to code locations, construction/checking, evidence and limitations. The map does
+not mean 41 independently optimized variables or a formal equivalence proof.
+Assignment/group/order choices are searched. Times, loads and shifts are
+constructed. Staff matching minimizes people only for the generated shifts.
+Resource quantities/sites are entered proposals; investment location/cost is
+not optimized. Read the limits column as well as the code anchors.
+audit/phase5/original_generation_source/ preserves the 11 generation files
+recovered from the pre-correction backup; their hashes match all three original
+resource-group manifests. source_recovery.json records the match and confirms
+that the 17 previously audited current implementation/test files are unchanged.
+
+RUN THE PLANNER CHECKS
+Extract Logistics_Planner_Current.zip. From its Logistics Planner folder:
+    python -m pip install -r requirements.txt
+    python -m unittest discover -s tests -v
+The saved audit records 54 permanent tests passing. These are synthetic/boundary
+checks, not 54 independent research cases. Do not use Python -O or -OO.
+The notebook is the interactive company workflow. For headless use, follow its
+README and planner.py examples. Data/schema validation is separate from executing
+and validating a route. The Python package does not require a Gurobi licence.
+
+REPLAY THE FRESH BUDGET STUDY
+Extract Budget_Experiment_20261201.zip and read its included instructions.
+budget_verify.py verifies frozen source/input/output records without optimizing.
+budget_replay_one.py runs one saved request into a NEW output directory.
+Its --help describes the actual arguments; install its recorded dependencies.
+The frozen original runner is preserved for provenance, but the replay utility
+is the portable entry point. Runtime from a replay is not a repeated measurement
+under the original background load/instrumentation.
+
+REFERENCE VALUES AND VERSIONS
+The article's original and fresh experiments use
+    Dref=1019.4 km, Wref=146.89933333333335 min, Lref=240 min.
+D/W come from simulated conventional operation with the article's rules and
+input snapshot. They are not historical company observations. Lref=240 is an
+assumed positive scale, not a fine threshold or driver-policy consequence.
+Earlier development values 986.3/123.68333333333332 in model_settings.json are
+not normalization defaults read by the current workflow. Use explicit saved
+requests or automatic conventional calibration when scales are null.
+The original manifests record Python3.11.13/pandas3.1.0; fresh runs record
+Python3.12.14/pandas3.0.1/NumPy2.3.5. Dependency metadata is reported as recorded;
+an environment lock/fresh installation for original reproduction remains a
+release check. Original timing hardware is not documented; do not infer it
+from the fresh experiment's hardware record.
+
+PUBLIC REPOSITORY STATUS
+No public GitHub URL or release exists in this article yet. Repository preparation
+comes next: consolidate all original execution files and generation source,
+verify a clean extraction/run, inspect notebook outputs and local paths, confirm
+third-party data terms, and choose a code licence with the authors. Add the real
+repository URL and immutable release/commit only after they exist. Never cite a
+placeholder or claim that local packages are already publicly available.
+
+REMAINING RESEARCH SCOPE
+External/small exact comparisons, independent demand streams, lateness-scale
+reruns and adaptive-learning ablation remain proposed. This evidence review
+adds no optimization runs and does not certify publication readiness.

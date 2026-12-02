@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering\small
+\caption{Fresh adaptive budget comparison: three seeds per setting. Runtime includes forecast counting and validation in the new environment.}\label{tab:budget-experiment}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Preference & Iterations & Mean $J$ & Min--max $J$ & Mean seconds & Mean rollouts \\
+\midrule
+Equal & 10 & 0.602408 & 0.598703--0.605587 & 26.0 & 4428 \\
+Equal & 30 & 0.605682 & 0.605587--0.605873 & 37.2 & 5343 \\
+Equal & 60 & 0.600581 & 0.596944--0.605587 & 38.2 & 5589 \\
+Equal & 120 & 0.604798 & 0.602934--0.605873 & 40.6 & 6401 \\
+Distance & 10 & 0.667149 & 0.640598--0.697730 & 32.2 & 4973 \\
+Distance & 30 & 0.664431 & 0.636339--0.686261 & 41.2 & 6398 \\
+Distance & 60 & 0.644606 & 0.638994--0.650343 & 43.4 & 6028 \\
+Distance & 120 & 0.648324 & 0.644241--0.651037 & 37.4 & 5748 \\
+Fulfilment & 10 & 0.773350 & 0.755475--0.790580 & 19.3 & 3136 \\
+Fulfilment & 30 & 0.777621 & 0.755475--0.790580 & 18.8 & 3039 \\
+Fulfilment & 60 & 0.763756 & 0.755475--0.780317 & 19.4 & 3125 \\
+Fulfilment & 120 & 0.788066 & 0.786809--0.790580 & 20.7 & 3078 \\
+Lateness & 10 & 0.368725 & 0.363954--0.376692 & 22.2 & 3553 \\
+Lateness & 30 & 0.373041 & 0.368981--0.379611 & 27.6 & 4441 \\
+Lateness & 60 & 0.372636 & 0.365530--0.379611 & 27.3 & 4409 \\
+Lateness & 120 & 0.367943 & 0.365530--0.372768 & 26.9 & 4145 \\
+\bottomrule\end{tabular}
+\end{table}

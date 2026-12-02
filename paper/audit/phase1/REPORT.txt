@@ -1,0 +1,67 @@
+PHASE 1: ARTICLE-TO-CODE AUDIT - 1 December 2026
+
+Scope
+Main article equations (5)-(7), (11)-(12): unique job assignment, complete item
+service, fixed job partitions/common visits, carrying capacity, pickup precedence
+and LIFO; includes the stated fixed pickup and delivery sites.
+Timing, travel-duration equality, docks, dynamic information and driver rules
+are NOT certified by this phase and remain in the next audit batch.
+
+Active implementation
+planner._api('optional_waiting') -> routing_engine.make_engine with dispatch_v4
+wrappers -> driver-aware V2Fleet -> shared route/handling helpers. The 11 active
+source fingerprints match the original archived experiment manifest. No model,
+search settings or routing source was changed during this audit.
+
+Results
+1. All 18 existing package tests passed (34.385 seconds in this run).
+2. Of 24 new direct/mutation tests, 23 passed and ONE FAILED.
+3. All 72 reported current/upgrade executions passed separate read-only checks
+   of the phase-1 conditions: 3,672 job assignments and 6,840 item deliveries.
+4. All 12 selected plans also passed a focused check binding declared job IDs
+   to actual item visits, with each job's items sharing pickup/delivery visits.
+5. No new research optimization was performed. One tiny synthetic conventional
+   dispatch run supplied a valid result for the mutation tests; it is test data,
+   not a new experiment or replacement for any article result.
+
+Confirmed gap G1 - missing final-validation binding of job IDs to item visits
+The final validator checks that every job ID occurs once and that every item
+is completed, but it does not compare each journey's declared jobs with the
+actual items listed in that journey's visits.
+
+Reproduction: the synthetic result has O1 assigned to V1 and O2 to V2. Swap
+only those journeys' Job_IDs, leaving item visits, movements, completion records
+and timings unchanged. v2_validate accepts the altered result. It should reject
+it because the declared job assignments no longer describe the item transport.
+The failing test is test_swapped_job_metadata_rejected_by_final_validator.
+
+Interpretation
+Normal route construction generates visits directly from job groups, so this
+is currently a missing independent validation check, not evidence that the
+published plans contain the mutation. The separate 72-execution check found
+no such inconsistency. Equation (7)'s common-visit property is guaranteed by
+the constructor but also deserves explicit final validation.
+
+Recommended next correction
+Strengthen final validation to verify, for each journey:
+- Valid vehicle and known, unique job IDs.
+- Actual loaded/unloaded item multisets equal exactly the union of those jobs.
+- Each job's items load at one common visit and unload at one common visit.
+- No duplicate job/item service across journeys.
+Add the discovered mutation as a permanent regression test. A validation-only
+change should preserve generated plans and scores; revalidate archived outputs
+and record the new source version rather than silently relabelling old hashes.
+
+Important implementation detail
+Several existing checks use Python assert. These test results used ordinary
+Python execution. Running with -O disables those assertions and is not covered
+by this evidence. This is a packaging/validation-hardening item for submission.
+
+Evidence files
+checks.py / results.json: 24 active-function and mutation tests, including G1.
+check_all_reported_service.py / reported_service_checks.csv: all 72 executions.
+check_saved_bindings.py / saved_plan_bindings.json: 12 selected plans.
+traceability.csv: equation-to-code locations and enforcement distinctions.
+
+This report records the pre-correction state; the failed check is deliberately
+retained as evidence. It is not a claim that the complete model audit is finished.

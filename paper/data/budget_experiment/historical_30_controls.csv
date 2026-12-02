@@ -1,0 +1,25 @@
+﻿preference,method,Total_distance_km_difference,Mean_fulfilment_minutes_difference,Mean_lateness_minutes_difference,Objective_score_difference,runtime_comparable_to_original,reason
+equal,Conventional,0.0,-2.842170943040401e-14,2.6645352591003757e-15,-1.1102230246251565e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+equal,Adaptive seed 11,2.2737367544323206e-13,-2.842170943040401e-14,7.105427357601002e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+equal,Same-pickup consolidation,-1.1368683772161603e-13,-2.842170943040401e-14,-2.220446049250313e-15,-1.1102230246251565e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+equal,Adaptive seed 29,2.2737367544323206e-13,-2.842170943040401e-14,1.7763568394002505e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+equal,Standard reversal,2.2737367544323206e-13,-2.842170943040401e-14,2.275957200481571e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+equal,Adaptive seed 47,2.2737367544323206e-13,-2.842170943040401e-14,1.7763568394002505e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Conventional,0.0,-2.842170943040401e-14,2.6645352591003757e-15,-1.1102230246251565e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Adaptive seed 11,0.0,0.0,1.7763568394002505e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Same-pickup consolidation,-1.1368683772161603e-13,-2.842170943040401e-14,-2.220446049250313e-15,-2.220446049250313e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Adaptive seed 29,1.1368683772161603e-13,-2.842170943040401e-14,7.105427357601002e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Standard reversal,2.2737367544323206e-13,0.0,-2.220446049250313e-15,1.1102230246251565e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+distance,Adaptive seed 47,0.0,0.0,3.552713678800501e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Conventional,0.0,-2.842170943040401e-14,2.6645352591003757e-15,-2.220446049250313e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Adaptive seed 11,3.410605131648481e-13,-2.842170943040401e-14,1.7763568394002505e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Same-pickup consolidation,-1.1368683772161603e-13,-2.842170943040401e-14,-2.220446049250313e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Adaptive seed 29,3.410605131648481e-13,-2.842170943040401e-14,6.661338147750939e-15,-1.1102230246251565e-16,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Standard reversal,2.2737367544323206e-13,-2.842170943040401e-14,2.275957200481571e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+fulfilment,Adaptive seed 47,1.1368683772161603e-13,-5.684341886080802e-14,-2.220446049250313e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Conventional,0.0,-2.842170943040401e-14,2.6645352591003757e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Adaptive seed 11,2.2737367544323206e-13,2.842170943040401e-14,6.661338147750939e-15,5.551115123125783e-17,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Same-pickup consolidation,-1.1368683772161603e-13,-2.842170943040401e-14,-2.220446049250313e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Adaptive seed 29,2.2737367544323206e-13,-5.684341886080802e-14,2.220446049250313e-15,0.0,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Standard reversal,2.2737367544323206e-13,-2.842170943040401e-14,2.275957200481571e-15,5.551115123125783e-17,False,Fresh corrected source and Python/pandas environment; historical timing not pooled
+lateness,Adaptive seed 47,0.0,-5.684341886080802e-14,2.6645352591003757e-15,-5.551115123125783e-17,False,Fresh corrected source and Python/pandas environment; historical timing not pooled

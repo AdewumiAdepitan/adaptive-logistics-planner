@@ -1,0 +1,65 @@
+\section{Reusable Decision-Support Workflow}
+\label{sec:reuse}
+
+The planning methods are integrated into a notebook workflow that separates current-operation assessment from optional infrastructure evaluation. A company supplies its own prepared data, selects an objective preference and reviews the resulting plans before deciding whether to test an addition. The workflow reuses the model and evaluation rules; it does not assume that the Huawei example represents every company's operation.
+
+\subsection{Company data and validation}
+
+The user selects a folder containing the six CSV files summarized in Table~\ref{tab:company-inputs}. Identifiers must match across files, demand and capacity use a common unit, and distances are kilometres. Releases, deadlines, availability and handling durations use minutes. The raw \texttt{time} column in \texttt{travel.csv} uses seconds; the evaluator divides it by 60 once, so a 20-minute trip is entered as 1200 seconds. Model schedules use minutes from one origin and may extend beyond one day. Example data must be selected deliberately; cancellation does not substitute the benchmark instance.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Prepared data required by the reusable workflow.}
+\label{tab:company-inputs}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}X@{}}
+\toprule
+File & Required information \\
+\midrule
+\texttt{factories.csv} & Existing site identifiers and installed dock counts. \\
+\texttt{orders.csv} & Orders, origins, destinations, quantities, releases and deadlines. \\
+\texttt{items.csv} & Indivisible order items, quantities and handling durations. \\
+\texttt{travel.csv} & Directed distance (km) and raw duration (seconds) for every distinct site pair. \\
+\texttt{vehicles.csv} & Vehicle identifiers and the common carrying capacity. \\
+\texttt{initial\_vehicle\_states.csv} & Starting location and earliest availability of each vehicle. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Validation checks required columns, nonempty tables, unique identifiers, cross-file references, finite numeric values and the consistency of orders with their items. It also checks the travel connections and initial vehicle records. Unequal vehicle capacities are rejected by this version. Missing connections are not inferred from a mapping service. Invalid inputs must be corrected before planning proceeds. Passing these checks establishes input consistency; it does not replace schedule-feasibility checks or establish that the operating assumptions fit the company.
+
+\subsection{Current operation before proposed additions}
+
+The user chooses one objective preference or a comparison of all four. The workflow then follows four stages:
+\begin{enumerate}
+\item \textbf{Fix the comparison inputs.} Preserve a snapshot of the selected data and the operating settings. If explicit reference scales are not supplied, conventional dispatch provides company-specific distance and mean-fulfilment references, each with a positive floor of one. The lateness reference remains the declared 240-minute scale. Calibration is recorded separately.
+\item \textbf{Evaluate current resources.} Execute conventional dispatch, same-pickup consolidation, standard reversal and the three adaptive seeds using the shared data and driver policy. One preference produces six executions; comparing all four produces 24, with the same reference scales throughout.
+\item \textbf{Present the alternatives.} Display the raw performance measures, combined score and staffing requirements. Identify the lowest-scoring feasible plan found within each selected preference and retain its full schedule. In all-preference mode, present one recommendation per preference rather than a single winner across incomparable scores.
+\item \textbf{Save the assessment.} Record inputs, settings, outcomes and available search logs before asking whether the user wishes to test infrastructure additions.
+\end{enumerate}
+
+This sequence allows the user to inspect the existing operation before considering expansion. The displayed plan is the best among evaluated alternatives under the stated preference, not a certificate of global optimality. A company must still consider whether its physical service outcomes are acceptable; the lowest score need not have the fewest late orders or drivers.
+
+\subsection{User-specified infrastructure evaluation}
+
+After the baseline finishes, a prompt asks whether infrastructure additions should be considered. Declining retains the current-operation results without running an upgrade search. Accepting opens a form in which the user selects existing sites and enters additional dock and vehicle quantities. Multiple site entries are supported, and added vehicles have the existing common capacity and specified availability. Cancelling the proposal form also retains the baseline.
+
+The workflow evaluates exactly the entered proposal. It does not generate random infrastructure packages, infer purchase prices, impose a financial budget or automatically search for the best location. The Site 04 and Site 71 tests in Section~\ref{sec:results} are examples of independently entered proposals, not a complete investment-location search.
+
+Re-optimization uses the saved original data snapshot, the corresponding baseline executions and unchanged reference scales, preferences and driver rules. Only the entered additions change. Fresh upgraded outcomes are shown separately from retained choices, and an original feasible schedule remains selectable when fresh search is worse. Additional proposals can be evaluated against the same original baseline; the workflow does not silently accumulate previously tested additions.
+
+This makes the tool useful for comparing operational consequences of alternatives that the company considers affordable. Economic selection remains with the company because financial costs and returns are not established by these data. A proposal can reduce the combined score without improving every delivery measure, as the numerical comparisons demonstrate.
+
+\subsection{Saved outputs and reproducible use}
+
+Each comparison creates a separate output folder containing the request, effective settings, resource changes and original input snapshot; an upgraded snapshot is retained when applicable. Detailed outputs include vehicle movements, visit schedules, item and order completions, driver shifts and activities, and available decision and operator logs. Fresh results, retained-plan measures and selected-plan summaries are stored separately, keeping each score linked to the schedule that produced it.
+
+A completion manifest records implementation and dependency versions, data and source hashes, calibration effort, new and reused execution counts, and applicable dispatch-consistency checks. Saved requests can be replayed using their accompanying input snapshots and settings. When a saved upgrade is replayed without the original live baseline objects, the workflow reconstructs the required baseline before evaluating the proposal; this differs from the reuse of baseline records during a continuous notebook session. Reproduction preserves the input and decision settings, while runtime can change with the computing environment.
+
+The implementation is distributed as a Python/Jupyter notebook package, with desktop dialogs for normal interactive use and documented function calls for non-interactive environments. Keeping the package, templates and dependencies together supports reuse without embedding a company's data paths in the planning logic. Computation operates on the selected local files, and each saved comparison preserves its own input record.
+
+\subsection{Scope of reuse}
+
+The implemented scope remains the one defined by the formulation: a homogeneous fleet, fixed whole-item partitions for oversized orders, LIFO access, nested journey construction, deterministic travel and handling, shared docks, soft deadlines and the stated driver policy. Infrastructure tests add resources at existing sites and do not create a new travel-network node. Driver relocation, weekly histories and financial cost objectives are not included.
+
+Consequently, portability requires both the prescribed data format and agreement with these operating assumptions. A company needing heterogeneous vehicles, different loading access, new depots or other working-time rules would require a model extension, rather than only a change of input files. The reusable workflow makes the existing model accessible and its comparisons traceable; it does not demonstrate universal applicability or performance beyond the tested case.

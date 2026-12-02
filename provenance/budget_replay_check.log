@@ -1,0 +1,20 @@
+{
+  "run_id": "equal_conventional",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26200-SP0",
+  "metrics": {
+    "Total_distance_km": 1019.4,
+    "Mean_fulfilment_minutes": 146.89933333333332,
+    "Mean_lateness_minutes": 4.121666666666672,
+    "Objective_score": 0.6723912037037035
+  },
+  "metric_differences": {
+    "Total_distance_km": 0.0,
+    "Mean_fulfilment_minutes": 0.0,
+    "Mean_lateness_minutes": 0.0,
+    "Objective_score": 0.0
+  },
+  "matches_within_1e_minus_8": true,
+  "role": "Functional replay; separate from the original 60-run research matrix",
+  "timing_note": "No forecast-counter wrapper; do not pool this runtime with measured research runs"
+}

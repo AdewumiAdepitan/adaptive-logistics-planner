@@ -1,0 +1,11 @@
+LICENSING STATUS
+
+No open-source licence has yet been selected for the group's original code.
+Public visibility is not an additional reuse licence. Do not describe this whole
+repository as MIT-licensed until the authors select that licence.
+The article and presentation are separate scholarly works; no additional licence
+for them is granted by this file. Authors should confirm publication terms.
+
+Third-party benchmark material retains the upstream MIT notice verbatim in
+third_party/huawei/LICENSE. This does not assign ownership of the group's code
+to Huawei or extend that notice to original scholarly text.

@@ -1,0 +1,20 @@
+{
+  "selected_plans": 12,
+  "assignment_rows": 612,
+  "handling_rows": 2280,
+  "visit_rows": 1105,
+  "journey_rows": 526,
+  "driver_shift_rows": 209,
+  "max_metric_error": 3.410605131648481e-13,
+  "example": {
+    "Plan_ID": "C-E",
+    "Journey_ID": "journey_0012",
+    "Vehicle_ID": "V_5",
+    "Jobs": "J12,J13",
+    "Route": "S03 > S08 > S03",
+    "Dispatch_minutes": 410.0,
+    "First_departure_minutes": "410.0",
+    "Final_service_end_minutes": 591.2,
+    "Distance_km": 50.6
+  }
+}

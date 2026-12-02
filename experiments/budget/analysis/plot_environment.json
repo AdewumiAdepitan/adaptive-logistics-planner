@@ -1,0 +1,5 @@
+{
+  "python": "3.11.13",
+  "matplotlib": "3.11.2",
+  "role": "Post-processing verified CSVs only; solver environment unchanged"
+}

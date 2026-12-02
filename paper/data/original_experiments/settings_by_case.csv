@@ -1,0 +1,13 @@
+﻿resource,preference,wD,wW,wL,Dref,Wref,Lref,dispatch_policy,standard_passes,adaptive_iterations,extra_docks,extra_vehicles,new_vehicle_available_minutes
+Current,Equal,0.3333333333333333,0.3333333333333333,0.3333333333333333,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},{},0
+Current,Distance,0.6,0.2,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},{},0
+Current,Fulfilment,0.2,0.6,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},{},0
+Current,Lateness,0.2,0.2,0.6,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},{},0
+Site71,Equal,0.3333333333333333,0.3333333333333333,0.3333333333333333,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""85a5e0d0db8746a8bb82de9c72fb4cfe"": 1}",1.0
+Site71,Distance,0.6,0.2,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""85a5e0d0db8746a8bb82de9c72fb4cfe"": 1}",1.0
+Site71,Fulfilment,0.2,0.6,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""85a5e0d0db8746a8bb82de9c72fb4cfe"": 1}",1.0
+Site71,Lateness,0.2,0.2,0.6,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""85a5e0d0db8746a8bb82de9c72fb4cfe"": 1}",1.0
+Site04,Equal,0.3333333333333333,0.3333333333333333,0.3333333333333333,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""5e2e9efa5ade4984bb18af66028bc0c8"": 1}",1.0
+Site04,Distance,0.6,0.2,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""5e2e9efa5ade4984bb18af66028bc0c8"": 1}",1.0
+Site04,Fulfilment,0.2,0.6,0.2,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""5e2e9efa5ade4984bb18af66028bc0c8"": 1}",1.0
+Site04,Lateness,0.2,0.2,0.6,1019.4,146.89933333333335,240.0,optional_waiting,50,30,{},"{""5e2e9efa5ade4984bb18af66028bc0c8"": 1}",1.0

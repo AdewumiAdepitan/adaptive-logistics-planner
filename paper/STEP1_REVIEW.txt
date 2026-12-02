@@ -1,0 +1,33 @@
+STEP 1: DECISION, INPUT AND OUTPUT CLARITY
+
+Historical note for the first revision. See CURRENT_README.txt for current status.
+
+This is a separate local revision of the article and supplement. It does not
+automatically update the Overleaf project.
+
+What changed
+- Section 4 now defines x_gv explicitly and explains the binary service indicators.
+- Table 2 includes a Role column to distinguish inputs, plan indicators, constructed
+  schedules, derived performance measures, settings and scenario quantities.
+- Section 5 explains how vehicle queues and ordered job groups encode the choices.
+- Supplement S1 distinguishes searched decisions from constructed timing and outputs.
+- Supplement S2 identifies the implementation stages and principal functions.
+
+What this establishes
+The reader can identify what the routing methods choose, what the simulator
+calculates and what is held fixed. This is an explanation of the existing code,
+not a new solver implementation or a declaration that every equation is verified.
+The professor's intended meaning of "control variables" remains to be clarified.
+
+Review these source files
+sections/04_mathematical_formulation.tex
+sections/05_solution_methods.tex
+supplement/S1_expanded_formulation.tex
+supplement/S2_detailed_methods.tex
+
+For Overleaf, either upload the separate revision ZIP as a new project, or replace
+these four files in a copy of the existing project. Use main.tex for the article
+and supplement.tex to compile the separate supplementary document.
+
+Original code, numerical settings, result tables and archived executions have not
+been changed. Subsequent steps are recorded in REVISION_CHECKLIST.txt.

@@ -1,0 +1,20 @@
+{
+  "package_version": "1.2.1-service-validation",
+  "executions": 72,
+  "passed": 72,
+  "failures": [],
+  "new_optimization_runs": 0,
+  "source_hashes": {
+    "planner.py": "43105fb624817c9bfa479dce8fdddb0cf64c155e8c38650d58b711be9d945c33",
+    "routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
+    "company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e",
+    "model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
+    "dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "engine\\adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "engine\\driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "engine\\driver_shift_scenario_v2.py": "e0ce1e797c2135a05de3e4730f799aa8a04fdd33c20dbd139e2dcb7eb7a3a777",
+    "engine\\notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "engine\\standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121"
+  }
+}

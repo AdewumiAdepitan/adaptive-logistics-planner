@@ -1,0 +1,18 @@
+\section{Checks on Experimental Choices}
+\label{sec:experimental-choices}
+These checks use the 72 archived executions and their logs. No routing is rerun; the original results remain unchanged. Full-precision CSVs and source hashes accompany the review.
+
+\paragraph{Reference origin and comparator interpretation.}
+Conventional dispatch reproduces 1019.4 km and mean fulfilment 146.899333 minutes in each original-fleet preference. These simulated outputs supply the references; they are not company historical observations. All 72 scores reconstruct to numerical precision. Effective coefficients are $w_D/D^{\mathrm{ref}}$, $w_W/W^{\mathrm{ref}}$ and $w_L/L^{\mathrm{ref}}$. At equal coefficients and the original scales, one additional minute of mean lateness has the same score effect as approximately 4.25 km; this is not an elicited business valuation.
+
+No company dispatch records, external best-known solutions or exact-solver bounds were evaluated. The Huawei source evaluator uses a different distance/over-time score, which cannot substitute for this study's $J$ \citep{HuaweiBenchmark}.
+
+\paragraph{Illustrative fixed-plan rescoring.}
+Table~\ref{tab:fixed-rescoring} changes only the lateness reference. Each row uses its six plans originally generated at 240 minutes. Scales are illustrative; a new search could produce other plans. Rankings apply within each row/column setting.
+\input{tables/fixed_plan_scale_review}
+
+\paragraph{Recorded iteration prefixes.}
+The 36 adaptive runs contain 1,512 multi-job decisions and 45,360 iteration records. Of these decisions, 969 never improve on their own standard initialization; five improve after iteration 20, and none exactly at 30 (Table~\ref{tab:iteration-review}). This does not prove convergence. Different stopping limits can change decisions, later states and persistent operator weights. Recorded prefixes therefore cannot substitute for independently rerun 10- or 20-iteration policies or establish an optimal limit. Single-job scans have no destroy-and-repair iterations and are excluded.
+\input{tables/iteration_budget_review}
+
+Supplement~S7 supplies fresh budget reruns on the same stream. Scale reruns, more demand streams and matched-effort comparisons remain needed for stronger claims.

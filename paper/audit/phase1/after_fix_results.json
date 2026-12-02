@@ -1,0 +1,121 @@
+{
+  "scope": "Equations (5)-(7), (11)-(12), complete service and fixed partitions",
+  "tests": 24,
+  "passed": 24,
+  "failures": 0,
+  "errors": 0,
+  "records": [
+    {
+      "check": "test_capacity_exactly_at_limit_accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "test_capacity_excess_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_constructor_keeps_job_items_at_common_visits",
+      "status": "PASS"
+    },
+    {
+      "check": "test_delivery_before_pickup_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_item_completion_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_job_across_vehicle_queues_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_job_in_constructor_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_job_in_dispatch_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_pickup_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_duplicate_unload_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_fifo_with_valid_pickup_precedence_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_fitting_order_stays_in_one_job",
+      "status": "PASS"
+    },
+    {
+      "check": "test_missing_delivery_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_missing_pending_job_in_queue_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_omitted_item_completion_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_omitted_job_in_saved_result_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_oversized_order_partition_is_fixed_and_complete",
+      "status": "PASS"
+    },
+    {
+      "check": "test_same_job_cannot_be_dispatched_twice",
+      "status": "PASS"
+    },
+    {
+      "check": "test_swapped_job_metadata_rejected_by_final_validator",
+      "status": "PASS"
+    },
+    {
+      "check": "test_unknown_site_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_valid_complete_result_passes_final_validation",
+      "status": "PASS"
+    },
+    {
+      "check": "test_valid_lifo_accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "test_wrong_delivery_site_rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "test_wrong_pickup_site_rejected",
+      "status": "PASS"
+    }
+  ],
+  "source_hashes": {
+    "planner.py": "43105fb624817c9bfa479dce8fdddb0cf64c155e8c38650d58b711be9d945c33",
+    "routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
+    "model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
+    "dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "engine\\adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "engine\\driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "engine\\driver_shift_scenario_v2.py": "e0ce1e797c2135a05de3e4730f799aa8a04fdd33c20dbd139e2dcb7eb7a3a777",
+    "engine\\notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "engine\\standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121",
+    "company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e"
+  },
+  "matches_archived_source": false,
+  "new_research_optimization_runs": 0,
+  "note": "One tiny deterministic synthetic dispatch execution is used for validator mutation tests."
+}

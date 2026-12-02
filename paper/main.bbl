@@ -1,0 +1,134 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Amiri et~al.(2023)Amiri, Amin, and Zolfagharinia]{Amiri2023}
+Afsane Amiri, Saman~Hassanzadeh Amin, and Hossein Zolfagharinia.
+\newblock A bi-objective green vehicle routing problem with a mixed fleet of
+  conventional and electric trucks: Considering charging power and density of
+  stations.
+\newblock \emph{Expert Systems with Applications}, 213:\penalty0 119228, 2023.
+\newblock \doi{10.1016/j.eswa.2022.119228}.
+
+\bibitem[Berbeglia et~al.(2010)Berbeglia, Cordeau, and Laporte]{Berbeglia2010}
+Gerardo Berbeglia, Jean-Fran\c{c}ois Cordeau, and Gilbert Laporte.
+\newblock Dynamic pickup and delivery problems.
+\newblock \emph{European Journal of Operational Research}, 202\penalty0
+  (1):\penalty0 8--15, 2010.
+\newblock \doi{10.1016/j.ejor.2009.04.024}.
+
+\bibitem[Cai et~al.(2025)Cai, Zhu, Lin, Li, and Ming]{Cai2025}
+Junchuang Cai, Qingling Zhu, Qiuzhen Lin, Jianqiang Li, and Zhong Ming.
+\newblock Decomposition-based multi-objective evolutionary algorithm for
+  industrial dynamic pickup and delivery problems.
+\newblock \emph{Computer Science}, 52\penalty0 (1):\penalty0 331--344, 2025.
+\newblock \doi{10.11896/jsjkx.231200132}.
+\newblock In Chinese, with English abstract.
+
+\bibitem[Drexl(2012)]{Drexl2012}
+Michael Drexl.
+\newblock Synchronization in vehicle routing---a survey of {VRPs} with multiple
+  synchronization constraints.
+\newblock \emph{Transportation Science}, 46\penalty0 (3):\penalty0 297--316,
+  2012.
+\newblock \doi{10.1287/trsc.1110.0400}.
+
+\bibitem[Goel(2009)]{Goel2009}
+Asvin Goel.
+\newblock Vehicle scheduling and routing with drivers' working hours.
+\newblock \emph{Transportation Science}, 43\penalty0 (1):\penalty0 17--26,
+  2009.
+\newblock \doi{10.1287/trsc.1070.0226}.
+
+\bibitem[{Huawei Noah's Ark Lab}()]{HuaweiBenchmark}
+{Huawei Noah's Ark Lab}.
+\newblock {Xingtian}: Dynamic pickup-and-delivery benchmark and simulator.
+\newblock \url{https://github.com/huawei-noah/xingtian}.
+\newblock Source revision e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04,
+  simulator/dpdp\_competition. Accessed November 8, 2026.
+
+\bibitem[Kim and de~Weck(2005)]{KimDeWeck2005}
+Il~Yong Kim and Olivier~L. de~Weck.
+\newblock Adaptive weighted-sum method for bi-objective optimization: {Pareto}
+  front generation.
+\newblock \emph{Structural and Multidisciplinary Optimization}, 29:\penalty0
+  149--158, 2005.
+\newblock \doi{10.1007/s00158-004-0465-1}.
+
+\bibitem[Li et~al.(2021)Li, Luo, Yuan, Wang, Lu, Wang, Lu, and Zeng]{Li2021}
+Xijun Li, Weilin Luo, Mingxuan Yuan, Jun Wang, Jiawen Lu, Jie Wang, Jinhu Lu,
+  and Jia Zeng.
+\newblock Learning to optimize industry-scale dynamic pickup and delivery
+  problems, 2021.
+\newblock URL \url{https://arxiv.org/abs/2105.12899}.
+\newblock Author-deposited version.
+
+\bibitem[Neria et~al.(2025)Neria, Hildebrandt, Tzur, and Ulmer]{Neria2025}
+Gal Neria, Florentin~D. Hildebrandt, Michal Tzur, and Marlin~W. Ulmer.
+\newblock The restaurant meal delivery problem with ghost kitchens.
+\newblock \emph{Transportation Science}, 59\penalty0 (2):\penalty0 433--450,
+  2025.
+\newblock \doi{10.1287/trsc.2024.0510}.
+
+\bibitem[Pillac et~al.(2013)Pillac, Gendreau, Gu{\'e}ret, and
+  Medaglia]{Pillac2013}
+Victor Pillac, Michel Gendreau, Christelle Gu{\'e}ret, and Andr{\'e}s~L.
+  Medaglia.
+\newblock A review of dynamic vehicle routing problems.
+\newblock \emph{European Journal of Operational Research}, 225\penalty0
+  (1):\penalty0 1--11, 2013.
+\newblock \doi{10.1016/j.ejor.2012.08.015}.
+
+\bibitem[Ropke and Pisinger(2006)]{RopkePisinger2006}
+Stefan Ropke and David Pisinger.
+\newblock An adaptive large neighborhood search heuristic for the pickup and
+  delivery problem with time windows.
+\newblock \emph{Transportation Science}, 40\penalty0 (4):\penalty0 455--472,
+  2006.
+\newblock \doi{10.1287/trsc.1050.0135}.
+
+\bibitem[Ulmer et~al.(2021)Ulmer, Thomas, Campbell, and Woyak]{Ulmer2021}
+Marlin~W. Ulmer, Barrett~W. Thomas, Ann~Melissa Campbell, and Nicholas Woyak.
+\newblock The restaurant meal delivery problem: Dynamic pickup and delivery
+  with deadlines and random ready times.
+\newblock \emph{Transportation Science}, 55\penalty0 (1):\penalty0 75--100,
+  2021.
+\newblock \doi{10.1287/trsc.2020.1000}.
+
+\bibitem[Vancroonenburg et~al.(2016)Vancroonenburg, Esprit, Smet, and
+  Vanden~Berghe]{Vancroonenburg2016}
+Wim Vancroonenburg, Eline Esprit, Pieter Smet, and Greet Vanden~Berghe.
+\newblock Optimizing internal logistic flows in hospitals by dynamic pick-up
+  and delivery models.
+\newblock In \emph{Proceedings of the 11th International Conference on the
+  Practice and Theory of Automated Timetabling}, pages 371--383, 2016.
+\newblock URL
+  \url{https://www.patatconference.org/patat2016/files/proceedings/paper_29.pdf}.
+
+\bibitem[Wang et~al.(2024)Wang, Sun, and Huang]{Wang2024}
+Sihan Wang, Wei Sun, and Min Huang.
+\newblock An adaptive large neighborhood search for the multi-depot dynamic
+  vehicle routing problem with time windows.
+\newblock \emph{Computers \& Industrial Engineering}, 191:\penalty0 110122,
+  2024.
+\newblock \doi{10.1016/j.cie.2024.110122}.
+
+\bibitem[Zajac and Huber(2021)]{ZajacHuber2021}
+Sandra Zajac and Sandra Huber.
+\newblock Objectives and methods in multi-objective routing problems: A survey
+  and classification scheme.
+\newblock \emph{European Journal of Operational Research}, 290\penalty0
+  (1):\penalty0 1--25, 2021.
+\newblock \doi{10.1016/j.ejor.2020.07.005}.
+
+\bibitem[Zhou et~al.(2024)Zhou, Kong, Yan, Liu, and Wang]{Zhou2024}
+Ying Zhou, Lingjing Kong, Lijun Yan, Yunxia Liu, and Hui Wang.
+\newblock A memetic algorithm for a real-world dynamic pickup and delivery
+  problem.
+\newblock \emph{Memetic Computing}, 16:\penalty0 203--217, 2024.
+\newblock \doi{10.1007/s12293-024-00407-5}.
+
+\end{thebibliography}

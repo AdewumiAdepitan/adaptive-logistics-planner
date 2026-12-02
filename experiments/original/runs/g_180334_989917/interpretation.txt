@@ -1,0 +1,1 @@
+Compare objective scores only WITHIN each preference. There is no overall winner obtained by comparing J across weight settings. All preferences share one company-data snapshot and fixed scales. Each upgrade reuses the matching preference baseline. Fresh and retained plans remain separate. Child folders contain full schedules and logs.

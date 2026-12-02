@@ -1,0 +1,12 @@
+{
+  "run_id": "equal_adaptive_29_i120",
+  "preference": "equal",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "method": "adaptive",
+  "seed": 29,
+  "adaptive_iterations": 120
+}

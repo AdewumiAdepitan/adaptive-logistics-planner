@@ -1,0 +1,51 @@
+\section{Literature Review}
+\label{sec:literature}
+Delivery-routing research spans resource allocation, route construction and real-time dispatch. \citet{ZajacHuber2021} classify objectives concerning routes, network elements and resources across strategic, tactical and operational decisions. This breadth makes the information available, service commitments and performance criteria essential to interpreting comparisons between methods.
+
+Dynamic pickup-and-delivery studies distinguish requests revealed during execution from uncertainty about quantities already known \citep{Berbeglia2010,Pillac2013}. Periodic re-optimization responds to the evolving state, but its effectiveness depends on update frequency and the actions still open to revision. \citet{Wang2024} model multi-depot dynamic routing through successive mixed-integer problems, treating vehicles' current customer locations as temporary depots with residual capacities. Their adaptive large neighborhood search (ALNS) is tested on twenty instances with up to 288 customers. Hard windows and return-to-origin requirements define its feasible schedules. Their finding that more frequent updates can raise cost cautions against equating responsiveness with better performance.
+
+Anticipatory and learning-based policies offer alternatives to repeated reactive search. \citet{Ulmer2021} investigate postponement, time buffers and bundling in restaurant deliveries with unknown orders and uncertain meal readiness. \citet{Neria2025} coordinate preparation and dispatch in ghost kitchens through large neighborhood search and value-function approximation. These settings allow service or production decisions that are absent from deterministic handling models. \citet{Li2021} combine demand prediction and graph-based double deep Q-learning for industrial pickup and delivery, reporting improvements in vehicle use and transportation cost against their baselines. Such results depend on the training data and decision representation; transfer to another company requires more than adopting the algorithm's name.
+
+Local and adaptive search also depend on the neighborhood permitted by a formulation. \citet{RopkePisinger2006} established performance-based selection of removal and insertion procedures for pickup and delivery with time windows. Synchronization creates additional dependencies between routes: \citet{Drexl2012} distinguish spatial, temporal and load coordination, while \citet{Goel2009} integrate driving, breaks, rest and handling under a specified working-hours regime. These studies show why distance improvements must be reconciled with a feasible schedule, but their rules cannot automatically be transferred to a different company policy.
+
+Hospital logistics offers a comparison between simple dispatch and route improvement. \citet{Vancroonenburg2016} examine due-date dispatch, cheapest insertion, local search and compatible transport combinations. Their objective uses unit coefficients for tardiness, overtime and travel time; weight sensitivity remains unresolved and porter breaks are excluded. Their findings therefore support the value of policy comparison without establishing a universally appropriate aggregation of service measures.
+
+Industrial benchmark studies combine loading and facility restrictions. \citet{Zhou2024} evaluate genetic search with local improvement on 64 Huawei instances, incorporating capacity, restricted splitting, LIFO and dock service, with a weighted distance-and-delay objective. \citet{Cai2025} use multiobjectivization and decomposition to explore distance and tardiness, but select the executed solution through a scalar total-cost score. Their separate JD tests concern a different pickup-and-delivery variant. Objective diversity during search is thus distinct from presenting a Pareto set for management choice, and transfer across variants should not be treated as identical-model validation.
+
+Resource and environmental decisions further complicate objective selection. \citet{Amiri2023} study mixed electric/diesel routing with transport-cost and fuel/emissions objectives, hard windows and partial charging. Weighted-sum, epsilon-constraint and hybrid procedures are compared on 56 case-inspired instances with 20 or 80 customers. The reported advantage of weighted sums is conditional on that evaluation and its economic and technological assumptions. More generally, normalization and preference elicitation remain consequential \citep{ZajacHuber2021}; conventional weighted optimization can miss unsupported parts of a nonconvex front \citep{KimDeWeck2005}.
+
+Table~\ref{tab:literature-comparison} summarizes selected studies using their reported formulations and test units. Prior work establishes many successful search and scheduling mechanisms, but no single comparison transfers automatically across information, operating and preference assumptions. The present study therefore examines implementable alternatives under a common evaluator and tests entered resource changes under matched conditions, distinguishing observed operational gains from global-optimality or financial claims.
+
+\end{multicols}
+\begin{table}[H]
+\centering
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\caption{Selected delivery-routing and scheduling studies.}\label{tab:literature-comparison}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}@{}}
+\toprule
+Reference & Formulation & Objectives & Solution approach & Key features & Test scale \\
+\midrule
+\citet{Vancroonenburg2016} & Dynamic task scheduling & Tardiness; overtime; travel time & Due-date dispatch; insertion; local search & Patient transport; porter skills; no breaks & 5--15 porters \\
+\addlinespace[3pt]
+\citet{Li2021} & Route-centric MDP & Vehicle and travel costs & Forecasting; graph-based deep Q-learning & Dynamic requests; capacity; LIFO & 27 sites; 600+ orders/day \\
+\addlinespace[3pt]
+\citet{ZajacHuber2021} & Literature review & Route, network and resource objectives & Scalar and Pareto approaches & Strategic to operational decisions & Not applicable \\
+\addlinespace[3pt]
+\citet{Amiri2023} & Mixed-integer routing & Transport cost; fuel/emissions & ALNS; weighted sum; epsilon-constraint & Mixed fleet; hard windows; partial charging & 56 instances; 20/80 customers \\
+\addlinespace[3pt]
+\citet{Wang2024} & Multiperiod mixed-integer routing & Travel distance & ALNS; greedy/regret repair & Multiple depots; dynamic requests; hard windows & 20 instances; up to 288 customers \\
+\addlinespace[3pt]
+\citet{Zhou2024} & Dynamic route sequences & Mean vehicle distance; tardiness penalty & Genetic search; local improvement & Capacity; LIFO; docks; restricted splitting & 64 instances; up to 4,000 orders \\
+\addlinespace[3pt]
+\citet{Cai2025} & Multiobjec\-tivized DPDP & Distance; tardiness; scalar final choice & MOEA/D; crossover; local search & Capacity; LIFO; docks; soft deadlines & 64 Huawei instances; up to 4,000 orders \\
+\addlinespace[3pt]
+\citet{Neria2025} & Sequential decision process & Expected delivery delay & LNS; value-function approximation & Meal preparation; bundling; freshness & 5 restaurants; 300 days/setting \\
+\addlinespace[3pt]
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textit{Abbreviations:} MDP, Markov decision process; LIFO, last-in-first-out; ALNS, adaptive large neighborhood search; LNS, large neighborhood search; MOEA/D, multiobjective evolutionary algorithm based on decomposition; DPDP, dynamic pickup-and-delivery problem. Test scales retain the units reported by each study.
+\end{table}
+\begin{multicols}{2}

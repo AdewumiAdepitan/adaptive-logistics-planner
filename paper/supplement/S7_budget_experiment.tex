@@ -1,0 +1,20 @@
+\section{Fresh Iteration-Budget Experiment}
+\label{sec:budget-experiment}
+The frozen protocol evaluates limits 10, 30, 60 and 120 with seeds 11, 29 and 47 under all four preferences: 48 complete adaptive runs. Twelve fresh conventional, consolidation and reversal controls give 60 executions. All use the original five-vehicle input snapshot, optional waiting, 50 reversal passes, original references and unchanged driver rules. Run order rotates budgets across preference/seed blocks; none is omitted after inspecting its outcome. No upgraded-resource scenario is rerun.
+
+The new environment is Python 3.12.14, pandas 3.0.1 and NumPy 2.3.5 on an Intel Core i7-9850H (6 physical/12 logical cores), with 34,074,091,520 bytes of detected physical memory. Numerical thread settings are one and runs are sequential. This differs from the original recorded Python 3.11.13/pandas 3.1.0 environment. All 24 controls (12 adaptive at 30 and 12 deterministic) reproduce original physical metrics/scores within $3.5\times10^{-13}$; original timings are not pooled with these measurements.
+
+Every saved plan is reloaded and passes the frozen source's full validator; source/input and output hashes match their records. A counter wraps the shared forecast evaluator, counting rollout calls including standard initialization, repair and dispatch-consistency continuations. An instrumented/uninstrumented synthetic comparison produces identical plans and schedules. These counts exceed the scope of unique adaptive forecasts but do not make budgets equal. Runtime includes counting and validation, excluding setup and saving; normal background load is not controlled.
+
+\input{tables/budget_experiment_summary}
+
+The lowest three-seed mean occurs at 60 for equal, distance and fulfilment focus and at 120 for lateness focus. Relative to the corresponding 30-iteration means, reductions are 0.84\%, 2.98\%, 1.78\% and 1.37\%. These are descriptive results for one stream, not significance tests, independently validated tuning or universally optimal budgets. Larger limits can change decisions, later information states and learned operator weights, so completed-operation scores are not monotone in the limit (Figure~\ref{fig:budget-sensitivity}).
+
+Means summarize three separate plans, not an executable averaged plan. The lowest individual equal-coefficient score among the 15 fresh trials is adaptive seed 29 at 60: $J=0.596944$, $D=706.8$ km, $\overline W=155.819333$ min and $\overline L=8.823$ min. It improves the score over reversal while worsening fulfilment/lateness. The lowest individual distance-focused trial remains seed 11 at 30; reversal remains selected for fulfilment and lateness. Complete selected assignments are supplied in \texttt{selected\_job\_assignments.csv}; \texttt{best\_evaluated\_trials.csv} identifies their exact saved executions. All 60 schedules, logs and settings are archived separately from the original 72-result matrix.
+
+\clearpage
+\noindent\begin{minipage}{\linewidth}
+\centering\includegraphics[width=\linewidth]{figures/budget_sensitivity.pdf}
+\captionof{figure}{Complete-operation scores from independently rerun budgets. Lines join tested settings, not iterations along one trajectory. Thin lines show the three seeds, thick lines their mean and dashed lines fresh reversal. Vertical scales differ; compare $J$ only within a preference.}
+\label{fig:budget-sensitivity}
+\end{minipage}\par

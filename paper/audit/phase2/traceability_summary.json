@@ -1,0 +1,27 @@
+{
+  "reviewed_labels": 41,
+  "main_labelled_equations": 29,
+  "supplement_labelled_equations": 40,
+  "all_formulation_labels_mapped": true,
+  "unlabelled_main_relation": "Fleet union/disjointness row between resource-extension and fleet-extension; included in the fleet-extension review.",
+  "source_hashes": {
+    "company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e",
+    "dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "planner.py": "43105fb624817c9bfa479dce8fdddb0cf64c155e8c38650d58b711be9d945c33",
+    "routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
+    "engine\\adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "engine\\driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "engine\\driver_shift_scenario_v2.py": "e0ce1e797c2135a05de3e4730f799aa8a04fdd33c20dbd139e2dcb7eb7a3a777",
+    "engine\\notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "engine\\standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121",
+    "tests\\test_company_workflow.py": "d7f50b1ed8e8361a8b89a8887f1a451c1170e8825ec578fea0f22a9b57306fdb",
+    "tests\\test_dispatch_policies.py": "fc524d1db75ac781bf1d0add3c1bd09094ae0dade899e9948bde2c8b3fd2357f",
+    "tests\\test_inputs.py": "064ef73b24b0a93585a14c34d855fe68ae9c5b60dde1d369311e4591bc8ccfa3",
+    "tests\\test_policy_boundaries.py": "05e1a680a7e78b627b34428696b485aded2cc5bfbe4ec4cbc85512187d920d23",
+    "tests\\test_preferences.py": "c66f16f3f2b33cdcae2e89bc82ecd6cf799ac99edd25134b1ec7a08089f0de2d",
+    "tests\\test_schedule_integrity.py": "5bee979da00123e96a63e1937e0b677d5fa2a6b13f1abbf387b73c9d9dd5008a",
+    "tests\\test_service_binding.py": "08cd055ce4f931c04f2ed3faba01809e6b4d29133e0d54950a706967390dd600"
+  },
+  "note": "Human equation/code review with checked source anchors and label coverage; not an automated equivalence proof."
+}

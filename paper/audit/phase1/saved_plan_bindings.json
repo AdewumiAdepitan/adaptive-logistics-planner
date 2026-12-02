@@ -1,0 +1,92 @@
+{
+  "scope": "Binding of declared jobs to actual item visits, including common job pickup/delivery visits",
+  "plans": 12,
+  "assignments": 612,
+  "records": [
+    {
+      "plan": "A-D",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 42,
+      "status": "PASS"
+    },
+    {
+      "plan": "A-E",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 44,
+      "status": "PASS"
+    },
+    {
+      "plan": "A-F",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 46,
+      "status": "PASS"
+    },
+    {
+      "plan": "A-L",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 43,
+      "status": "PASS"
+    },
+    {
+      "plan": "B-D",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 42,
+      "status": "PASS"
+    },
+    {
+      "plan": "B-E",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 44,
+      "status": "PASS"
+    },
+    {
+      "plan": "B-F",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 46,
+      "status": "PASS"
+    },
+    {
+      "plan": "B-L",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 43,
+      "status": "PASS"
+    },
+    {
+      "plan": "C-D",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 38,
+      "status": "PASS"
+    },
+    {
+      "plan": "C-E",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 46,
+      "status": "PASS"
+    },
+    {
+      "plan": "C-F",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 46,
+      "status": "PASS"
+    },
+    {
+      "plan": "C-L",
+      "job_assignments_checked": 51,
+      "items_checked": 95,
+      "journeys_checked": 46,
+      "status": "PASS"
+    }
+  ],
+  "note": "Checks these saved plans only; does not repair or certify the general validator."
+}

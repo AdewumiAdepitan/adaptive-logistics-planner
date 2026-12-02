@@ -1,0 +1,26 @@
+\section{Implementation Evidence and Reproduction}
+\label{sec:evidence-reproduction}
+
+\subsection{From decisions to executable records}
+The search chooses job assignment, journey groups and their pickup/queue order. The simulator then constructs handling, dock timing and driver shifts; these quantities are not independently searched continuous decisions. Section~S5 reports the twelve selections from the original 30-iteration comparison. For each selection, \path{job_assignments.csv} records all 51 nonzero $x_{gv}$ values; \path{handling_actions.csv} records loading/unloading indicators and action order. Visit, journey, shift, activity and reuse files give the associated schedules. All unlisted assignment and handling indicators are zero. These files are under \path{data/selected_decisions/}, with unmodified selected execution records in \path{raw/}.
+
+The wider budget experiment has a separate selection index and 204 nonzero assignments under \path{data/budget_experiment/}. Its four selections refer to actual individual runs, not the three-seed means. Full records for all 60 fresh runs are in the separate experiment archive. These records should not be substituted for the original resource-scenario selections.
+
+\subsection{Equation and result evidence}
+The file \path{audit/phase2/equation_traceability.csv} maps all 41 distinct labelled formulation relations in the main paper and expanded supplement to source anchors, enforcement mechanisms, checks and restrictions. It distinguishes construction from final validation and from search. Label coverage and checked source anchors support inspection; they do not prove mathematical equivalence or exhaustive optimization.
+
+The recorded validation suite has 54 passing permanent tests, including deliberately invalid service, timing and driver records. All 72 original reported executions were reloaded and passed the corrected full validator. The 60 fresh budget plans separately passed the frozen implementation's validator. Eleven generation-source files were recovered from the pre-correction backup and match the original manifests for all three resource groups. They are preserved under \path{audit/phase5/original_generation_source/}, separately from the corrected implementation. The 17 implementation/test files indexed by the prior audit remain unchanged. Archived manifests are not rewritten to imply that historical runs used later code.
+
+An additional record reconciliation matches all 72 detailed rows in both manuscripts to full-precision original output, reconstructs all 72 weighted scores, and checks the twelve selections' 612 assignments and 2,280 handling actions. It checks unique service and stack order and reconciles selected order means. The original score reconstruction error is below $2\times10^{-16}$. This is a record check, not a new experiment or a replacement for the full schedule validator.
+
+\subsection{Review and reproduction guide}
+The article project includes \path{REPRODUCTION_GUIDE.txt} and \path{data/evidence_index.csv}. The index links each main table and figure to its source records or definitions. Full-precision original results and per-case settings are exported under \path{data/original_experiments/}; provenance hashes identify their unchanged source records. After extracting the article project, the following read-only check requires only Python's standard library:
+\begin{quote}\small\ttfamily
+python audit/reconcile\_evidence.py --check-only
+\end{quote}
+It checks the supplied result records, manuscript rows, selections and equation-label coverage without running routing. From the separate planner package, \texttt{python -m unittest discover -s tests -v} runs the permanent suite. For the fresh experiment archive, \path{budget_verify.py} checks archived integrity and records; \path{budget_replay_one.py} reruns one saved request into a new output directory. Replaying a plan is distinct from verifying its saved files, and timing is environment-dependent.
+
+\subsection{Availability and remaining limits}
+The materials are currently local review packages. A public repository URL and release identifier will be added to the article after the repository and its contents have been verified. No public availability is asserted here. Complete historical-run packaging, clean-environment dependency reproduction and third-party data redistribution terms remain release checks. The fresh experiment already includes frozen source, inputs and portable checks; this does not by itself complete the original experiment archive.
+
+External or small-instance exact comparisons, independent demand streams, lateness-scale re-optimization and adaptive-learning ablation remain proposed. Neither validation success nor an internally improved score establishes a global optimum, industry-wide superiority or an economic return on investment.

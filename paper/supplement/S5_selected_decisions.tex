@@ -1,0 +1,218 @@
+\clearpage
+\section{Selected Decision Combinations and Schedules}
+\label{sec:selected-decisions}
+These records report the best-found feasible plans associated with the main article's selected-plan comparison. They do not assert optimality. C denotes current resources, A the independent Site 71 addition and B the independent Site 04 addition. E, D, F and L denote equal, distance, fulfilment and lateness coefficients. The twelve cases retain their own objective settings; their objective values are not ranked across preferences.
+
+\subsection{Selection and provenance}
+The selected execution is read from each archived \texttt{best\_found\_plan.json}. Current resources use run \texttt{g\_175107\_470230}; A uses \texttt{g\_180334\_989917}; B uses \texttt{g\_212102\_920882}. Each plan has 51 jobs covering 95 items in 50 orders. These are twelve reported selections; identical decisions under different preferences need not constitute distinct physical plans.
+
+\begin{longtable}{@{}llllrr@{}}
+\caption{Selected executions and decision-record identifiers.}\label{tab:decision-index}\\
+\toprule Plan & Resources & Preference & Method & $J$ & Journeys \\
+\midrule\endfirsthead
+\toprule Plan & Resources & Preference & Method & $J$ & Journeys \\
+\midrule\endhead\bottomrule\endfoot
+C-E & Current & Equal & Standard reversal & 0.601891 & 46 \\
+C-D & Current & Distance & Adaptive 11 & 0.636339 & 38 \\
+C-F & Current & Fulfilment & Standard reversal & 0.731182 & 46 \\
+C-L & Current & Lateness & Standard reversal & 0.361816 & 46 \\
+A-E & Site 71 & Equal & Adaptive 47 & 0.553004 & 44 \\
+A-D & Site 71 & Distance & Adaptive 29 & 0.621015 & 42 \\
+A-F & Site 71 & Fulfilment & Adaptive 11 & 0.696120 & 46 \\
+A-L & Site 71 & Lateness & Adaptive 11 & 0.334818 & 43 \\
+B-E & Site 04 & Equal & Adaptive 47 & 0.553380 & 44 \\
+B-D & Site 04 & Distance & Adaptive 29 & 0.617532 & 42 \\
+B-F & Site 04 & Fulfilment & Adaptive 11 & 0.696444 & 46 \\
+B-L & Site 04 & Lateness & Adaptive 11 & 0.335043 & 43 \\
+\end{longtable}
+
+\subsection{Job and facility keys}
+Labels J01--J51 follow lexicographic order of original job identifiers, consistently across all cases. They do not denote order arrival ranks. An order can have multiple prepared jobs, so the original job-to-order/item mapping is retained in \texttt{job\_key.csv}. Site labels S01--S154 equal the archived Site 01--Site 154 catalog numbers; they are not newly selected investment sites. The complete facility key is supplied as CSV; the table below lists facilities appearing in the selected routes or starting positions.
+
+\begin{longtable}{@{}llrrll@{}}
+\caption{Prepared-job identifiers and fixed transport requirements.}\label{tab:job-key}\\
+\toprule Job & Original job identifier & Items & Demand & Pickup & Delivery \\
+\midrule\endfirsthead
+\toprule Job & Original job identifier & Items & Demand & Pickup & Delivery \\
+\midrule\endhead\bottomrule\endfoot
+J01 & \texttt{0003480001\_load\_01} & 1 & 0.5 & S01 & S03 \\
+J02 & \texttt{0012230002\_load\_01} & 1 & 1 & S01 & S05 \\
+J03 & \texttt{0013570003\_load\_01} & 1 & 0.25 & S09 & S05 \\
+J04 & \texttt{0033520004\_load\_01} & 3 & 1.25 & S01 & S03 \\
+J05 & \texttt{0038220005\_load\_01} & 3 & 0.75 & S02 & S06 \\
+J06 & \texttt{0209340006\_load\_01} & 1 & 1 & S01 & S05 \\
+J07 & \texttt{0236480007\_load\_01} & 1 & 0.5 & S01 & S05 \\
+J08 & \texttt{0517240008\_load\_01} & 1 & 1 & S08 & S05 \\
+J09 & \texttt{0529360009\_load\_01} & 1 & 1 & S01 & S07 \\
+J10 & \texttt{0625250010\_load\_01} & 1 & 0.25 & S09 & S02 \\
+J11 & \texttt{0639220011\_load\_01} & 1 & 1 & S02 & S04 \\
+J12 & \texttt{0643100012\_load\_01} & 1 & 1 & S08 & S03 \\
+J13 & \texttt{0643520013\_load\_01} & 1 & 0.25 & S08 & S03 \\
+J14 & \texttt{0644000014\_load\_01} & 1 & 0.5 & S01 & S02 \\
+J15 & \texttt{0816560015\_load\_01} & 1 & 0.5 & S01 & S07 \\
+J16 & \texttt{0934570016\_load\_01} & 1 & 1 & S01 & S02 \\
+J17 & \texttt{0946040017\_load\_01} & 1 & 0.5 & S01 & S05 \\
+J18 & \texttt{0949450018\_load\_01} & 1 & 0.5 & S01 & S03 \\
+J19 & \texttt{0950150019\_load\_01} & 1 & 0.25 & S03 & S04 \\
+J20 & \texttt{1048480020\_load\_01} & 2 & 0.5 & S03 & S02 \\
+J21 & \texttt{1050360021\_load\_01} & 2 & 1 & S03 & S02 \\
+J22 & \texttt{1125490022\_load\_01} & 1 & 1 & S02 & S04 \\
+J23 & \texttt{1142590023\_load\_01} & 1 & 1 & S08 & S10 \\
+J24 & \texttt{1153080024\_load\_01} & 1 & 1 & S01 & S05 \\
+J25 & \texttt{1219390025\_load\_01} & 3 & 3 & S11 & S04 \\
+J26 & \texttt{1332540026\_load\_01} & 1 & 0.5 & S01 & S02 \\
+J27 & \texttt{1333580027\_load\_01} & 1 & 0.25 & S01 & S07 \\
+J28 & \texttt{1425420028\_load\_01} & 1 & 1 & S03 & S02 \\
+J29 & \texttt{1438030029\_load\_01} & 1 & 0.25 & S03 & S02 \\
+J30 & \texttt{1529120030\_load\_01} & 1 & 1 & S01 & S04 \\
+J31 & \texttt{1617220031\_load\_01} & 15 & 15 & S09 & S08 \\
+J32 & \texttt{1617220031\_load\_02} & 2 & 2 & S09 & S08 \\
+J33 & \texttt{1641430032\_load\_01} & 5 & 4.5 & S01 & S03 \\
+J34 & \texttt{1652140033\_load\_01} & 2 & 0.5 & S02 & S04 \\
+J35 & \texttt{1655170034\_load\_01} & 1 & 1 & S01 & S04 \\
+J36 & \texttt{1713590035\_load\_01} & 1 & 0.25 & S01 & S05 \\
+J37 & \texttt{1733120036\_load\_01} & 4 & 1.25 & S02 & S03 \\
+J38 & \texttt{1744330037\_load\_01} & 1 & 0.25 & S04 & S03 \\
+J39 & \texttt{1937030038\_load\_01} & 1 & 0.5 & S03 & S02 \\
+J40 & \texttt{1955060039\_load\_01} & 1 & 1 & S04 & S02 \\
+J41 & \texttt{2007460040\_load\_01} & 1 & 0.5 & S06 & S04 \\
+J42 & \texttt{2008050041\_load\_01} & 1 & 0.5 & S02 & S06 \\
+J43 & \texttt{2019310042\_load\_01} & 1 & 0.5 & S10 & S03 \\
+J44 & \texttt{2028170043\_load\_01} & 1 & 0.25 & S02 & S06 \\
+J45 & \texttt{2129260044\_load\_01} & 1 & 0.5 & S01 & S07 \\
+J46 & \texttt{2138430045\_load\_01} & 6 & 6 & S06 & S04 \\
+J47 & \texttt{2210010046\_load\_01} & 3 & 0.75 & S09 & S02 \\
+J48 & \texttt{2218470047\_load\_01} & 2 & 2 & S02 & S03 \\
+J49 & \texttt{2220250048\_load\_01} & 1 & 0.25 & S01 & S07 \\
+J50 & \texttt{2300460049\_load\_01} & 6 & 3 & S02 & S03 \\
+J51 & \texttt{2354040050\_load\_01} & 1 & 0.5 & S10 & S03 \\
+\end{longtable}
+\begin{longtable}{@{}ll@{}}
+\caption{Archived facility identifiers used by the selected plans.}\\
+\toprule Site & Original facility identifier \\
+\midrule\endfirsthead
+\toprule Site & Original facility identifier \\
+\midrule\endhead\bottomrule\endfoot
+S01 & \texttt{2445d4bd004c457d95957d6ecf77f759} \\
+S02 & \texttt{f6faef4b36e743328800b961aced4a2c} \\
+S03 & \texttt{b6dd694ae05541dba369a2a759d2c2b9} \\
+S04 & \texttt{5e2e9efa5ade4984bb18af66028bc0c8} \\
+S05 & \texttt{9f1a09c368584eba9e7f10a53d55caae} \\
+S06 & \texttt{32ab2049f3fb437881ff3912470d7840} \\
+S07 & \texttt{206128e3ee9a458d9cfd053cedc0fad6} \\
+S08 & \texttt{d1f8de642d734931be957336196d996d} \\
+S09 & \texttt{ffd0ed8719f54294a452ed3e3b6a986c} \\
+S10 & \texttt{5920212e6b0b46b198b9677bfe74f35d} \\
+S11 & \texttt{9b40bfd6ca1c432498685540652a5a8b} \\
+S12 & \texttt{e2d5093fbe36431f8986ddb0e1c586be} \\
+S13 & \texttt{7fe14b93f0f04ee7a994ef5b2c1fdb72} \\
+S14 & \texttt{fa366fc87a124d32926daa5bb093129f} \\
+S15 & \texttt{e47399648fa842b2b8f80094343d8091} \\
+S16 & \texttt{becb4f85393540b287e7329758b8d832} \\
+S71 & \texttt{85a5e0d0db8746a8bb82de9c72fb4cfe} \\
+\end{longtable}
+
+\subsection{Complete assignment, grouping and queue decisions}
+Each row reports one vehicle's successive job groups. Parentheses define a journey, comma order defines pickups, and semicolons separate journeys. Nested LIFO deliveries reverse pickup order. Thus each listed job has $x_{gv}=1$ on that vehicle and zero on every other vehicle. Membership and ordering together report more than an assignment count. The supplementary visit and action files resolve merged same-facility visits and the exact item handling sequence.
+
+\begingroup\small
+\begin{longtable}{@{}llp{.74\linewidth}@{}}
+\caption{Executed vehicle queues for all twelve selected cases.}\label{tab:all-selected-queues}\\
+\toprule Plan & Vehicle & Ordered job groups \\
+\midrule\endfirsthead
+\toprule Plan & Vehicle & Ordered job groups \\
+\midrule\endhead\bottomrule\endfoot
+C-E & V\_1 & (J05); (J08); (J15); (J20); (J24); (J28); (J32); (J37); (J46) \\*
+C-E & V\_2 & (J02); (J06); (J09); (J14); (J16); (J22); (J27,J26); (J33); (J38); (J43); (J51) \\*
+C-E & V\_3 & (J03); (J07); (J11); (J21); (J29); (J31); (J41); (J48) \\*
+C-E & V\_4 & (J04); (J10); (J18,J17); (J25); (J30); (J35,J36); (J39); (J42,J44); (J49) \\*
+C-E & V\_5 & (J01); (J12,J13); (J19); (J23); (J34); (J40); (J45); (J47); (J50) \\
+\addlinespace[5pt]
+C-D & V\_1 & (J51) \\*
+C-D & V\_2 & (J02); (J06); (J09); (J18,J17); (J27,J26); (J32); (J35,J33,J36); (J47) \\*
+C-D & V\_3 & (J03); (J05); (J08); (J14); (J16); (J22); (J28); (J30); (J38,J37,J34); (J39); (J42,J44); (J46,J49) \\*
+C-D & V\_4 & (J07); (J11); (J15); (J19); (J21); (J24); (J29); (J31); (J41,J45) \\*
+C-D & V\_5 & (J01); (J04); (J10); (J12,J13); (J20); (J23,J25); (J43,J40); (J50,J48) \\
+\addlinespace[5pt]
+C-F & V\_1 & (J05); (J08); (J15); (J20); (J24); (J28); (J32); (J37); (J46) \\*
+C-F & V\_2 & (J02); (J06); (J09); (J14); (J16); (J22); (J27,J26); (J33); (J38); (J43); (J51) \\*
+C-F & V\_3 & (J03); (J07); (J11); (J21); (J29); (J31); (J41); (J48) \\*
+C-F & V\_4 & (J04); (J10); (J18,J17); (J25); (J30); (J35,J36); (J39); (J42,J44); (J49) \\*
+C-F & V\_5 & (J01); (J12,J13); (J19); (J23); (J34); (J40); (J45); (J47); (J50) \\
+\addlinespace[5pt]
+C-L & V\_1 & (J05); (J08); (J15); (J20); (J24); (J28); (J32); (J37); (J46) \\*
+C-L & V\_2 & (J02); (J06); (J09); (J14); (J16); (J22); (J27,J26); (J33); (J38); (J43); (J51) \\*
+C-L & V\_3 & (J03); (J07); (J11); (J21); (J29); (J31); (J41); (J48) \\*
+C-L & V\_4 & (J04); (J10); (J18,J17); (J25); (J30); (J35,J36); (J39); (J42,J44); (J49) \\*
+C-L & V\_5 & (J01); (J12,J13); (J19); (J23); (J34); (J40); (J45); (J47); (J50) \\
+\addlinespace[5pt]
+A-E & Added vehicle & (J03); (J06); (J09); (J14); (J16); (J22); (J27,J26); (J32); (J41); (J40); (J50) \\*
+A-E & V\_1 & (J51) \\*
+A-E & V\_2 & (J02); (J07); (J11); (J21); (J29); (J31); (J45,J49) \\*
+A-E & V\_3 & (J05); (J08); (J15); (J20); (J25); (J33); (J37,J34); (J42,J44); (J46) \\*
+A-E & V\_4 & (J04); (J10); (J18,J17); (J24); (J28); (J30); (J35,J36); (J38); (J39); (J48) \\*
+A-E & V\_5 & (J01); (J12,J13); (J19); (J23); (J43); (J47) \\
+\addlinespace[5pt]
+A-D & Added vehicle & (J03); (J04); (J10); (J12,J13); (J20); (J25,J24); (J31); (J46,J41) \\*
+A-D & V\_1 & (J51) \\*
+A-D & V\_2 & (J02); (J06); (J09); (J15); (J19); (J23); (J43); (J47) \\*
+A-D & V\_3 & (J05); (J08); (J14); (J16); (J21); (J27,J26); (J30); (J37); (J32) \\*
+A-D & V\_4 & (J33); (J36); (J42,J44); (J45,J49) \\*
+A-D & V\_5 & (J01); (J07); (J11); (J18,J17); (J22); (J28); (J29); (J34,J35); (J38); (J39); (J40); (J50,J48) \\
+\addlinespace[5pt]
+A-F & Added vehicle & (J03); (J06); (J09); (J14); (J16); (J22); (J28); (J30); (J34,J37); (J38); (J39); (J47) \\*
+A-F & V\_1 & (J51) \\*
+A-F & V\_2 & (J02); (J07); (J11); (J20); (J24); (J29); (J31); (J41); (J50) \\*
+A-F & V\_3 & (J05); (J08); (J15); (J18); (J25); (J33); (J36); (J42,J44); (J46) \\*
+A-F & V\_4 & (J04); (J10); (J17); (J21); (J27,J26); (J32); (J35); (J40); (J45,J49) \\*
+A-F & V\_5 & (J01); (J12,J13); (J19); (J23); (J43); (J48) \\
+\addlinespace[5pt]
+A-L & Added vehicle & (J03); (J06); (J09); (J12,J13); (J20); (J25); (J33); (J34); (J40,J38); (J45,J49) \\*
+A-L & V\_1 & (J51) \\*
+A-L & V\_2 & (J02); (J07); (J11); (J21); (J29); (J31); (J46) \\*
+A-L & V\_3 & (J05); (J08); (J15); (J19); (J23); (J43); (J47) \\*
+A-L & V\_4 & (J04); (J10); (J18,J17); (J24); (J28); (J30); (J35,J36); (J37); (J39); (J50,J48) \\*
+A-L & V\_5 & (J01); (J14); (J16); (J22); (J27,J26); (J32); (J41); (J42,J44) \\
+\addlinespace[5pt]
+B-E & Added vehicle & (J05); (J08); (J15); (J20); (J25); (J33); (J37,J34); (J42,J44); (J46) \\*
+B-E & V\_1 & (J51) \\*
+B-E & V\_2 & (J02); (J06); (J09); (J14); (J16); (J22); (J27,J26); (J32); (J41); (J40); (J50) \\*
+B-E & V\_3 & (J03); (J07); (J11); (J21); (J29); (J31); (J45,J49) \\*
+B-E & V\_4 & (J04); (J10); (J18,J17); (J24); (J28); (J30); (J35,J36); (J38); (J39); (J48) \\*
+B-E & V\_5 & (J01); (J12,J13); (J19); (J23); (J43); (J47) \\
+\addlinespace[5pt]
+B-D & Added vehicle & (J05); (J08); (J14); (J16); (J21); (J27,J26); (J30); (J37); (J32) \\*
+B-D & V\_1 & (J51) \\*
+B-D & V\_2 & (J02); (J06); (J09); (J15); (J19); (J23); (J43); (J45,J49); (J47) \\*
+B-D & V\_3 & (J03); (J04); (J10); (J12,J13); (J20); (J25,J24); (J31) \\*
+B-D & V\_4 & (J33); (J36); (J42,J44); (J46,J41) \\*
+B-D & V\_5 & (J01); (J07); (J11); (J18,J17); (J22); (J28); (J29); (J34,J35); (J38); (J39); (J40); (J50,J48) \\
+\addlinespace[5pt]
+B-F & Added vehicle & (J05); (J08); (J15); (J18); (J25); (J33); (J36); (J42,J44); (J46) \\*
+B-F & V\_1 & (J51) \\*
+B-F & V\_2 & (J02); (J06); (J09); (J14); (J16); (J22); (J28); (J30); (J34,J37); (J38); (J39); (J47) \\*
+B-F & V\_3 & (J03); (J07); (J11); (J20); (J24); (J29); (J31); (J41); (J50) \\*
+B-F & V\_4 & (J04); (J10); (J17); (J21); (J27,J26); (J32); (J35); (J40); (J45,J49) \\*
+B-F & V\_5 & (J01); (J12,J13); (J19); (J23); (J43); (J48) \\
+\addlinespace[5pt]
+B-L & Added vehicle & (J05); (J08); (J15); (J19); (J23); (J43); (J47) \\*
+B-L & V\_1 & (J51) \\*
+B-L & V\_2 & (J02); (J06); (J09); (J12,J13); (J20); (J25); (J33); (J34); (J40,J38); (J45,J49) \\*
+B-L & V\_3 & (J03); (J07); (J11); (J21); (J29); (J31); (J46) \\*
+B-L & V\_4 & (J04); (J10); (J18,J17); (J24); (J28); (J30); (J35,J36); (J37); (J39); (J50,J48) \\*
+B-L & V\_5 & (J01); (J14); (J16); (J22); (J27,J26); (J32); (J41); (J42,J44) \\
+\end{longtable}\endgroup
+The ``Added vehicle'' label denotes the original archived identifier \texttt{RESOURCE\_V\_001}. In A it starts at Site 71; in B it starts at Site 04. Each is an independent one-vehicle proposal with availability at minute 1. Original vehicle identifiers remain unchanged.
+
+\subsection{Full schedules and reconstruction checks}
+The accompanying directory \texttt{data/selected\_decisions} contains complete numerical records rather than selected excerpts:
+\begin{itemize}
+\item \texttt{plan\_index.csv}: preference, resources, method, score and source execution for each selection.
+\item \texttt{job\_assignments.csv}: every nonzero assignment $x_{gv}$, its journey, pickup order and dispatch commitment time. Unlisted assignments are zero.
+\item \texttt{journeys.csv} and \texttt{vehicle\_queues.csv}: complete journey groups, facility sequences, dispatch/first-departure/end times and distance.
+\item \texttt{visits.csv}: vehicle-wide visit index $h$, original journey-local index, facility, arrival $A_{vh}$, service start/end $S_{vh},E_{vh}$, departure $B_{vh}$, dock and driver/shift identifiers. Departure is the next recorded movement's start; for the last visit it equals service end.
+\item \texttt{handling\_actions.csv}: nonzero $y^+_{ivh},y^-_{ivh}$, item and job identifiers, local action $k$, vehicle-wide action position $e$, start time $T_{vhk}$, duration and load $z_{ve}$. Positions of loading/unloading actions give $\rho_i^+,\rho_i^-$. Other handling indicators are zero.
+\item \texttt{driver\_shifts.csv}, \texttt{driver\_activities.csv} and \texttt{driver\_reuse.csv}: all constructed shift/break/takeover times, driver assignments and reuse links. These are generated schedules and fixed-shift matching results, not jointly optimal staffing decisions.
+\item \texttt{raw/}: unchanged archived execution files and selected-plan/configuration records; \texttt{source\_hashes.csv} identifies the copied execution files.
+\end{itemize}
+For each case, postprocessing confirms 51 unique job assignments and 95 unique item deliveries, reconstructs loading/unloading order and service durations, and checks capacity and LIFO along the recorded actions. Distance is recalculated from movements; order completion is the maximum recorded item finish; mean fulfilment, mean lateness and the weighted score are then recalculated using the original settings. These values agree with the saved metrics within $10^{-7}$. The checks are recorded in \texttt{reconstruction\_checks.csv}; they connect the supplied decisions to the reported outcomes but do not prove global optimality or replace the broader equation-to-code audit. No new routing search was executed for this extraction.

@@ -1,0 +1,12 @@
+{
+  "run_id": "lateness_same_pickup",
+  "preference": "lateness",
+  "weights": [
+    0.2,
+    0.2,
+    0.6
+  ],
+  "method": "same_pickup",
+  "seed": null,
+  "adaptive_iterations": 30
+}

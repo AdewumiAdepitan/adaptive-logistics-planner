@@ -1,0 +1,16 @@
+label,artifact,evidence,interpretation
+tab:literature-comparison,Literature classification,sections/03_related_work.tex; references.bib,Source-based comparison; not an experiment
+tab:notation,Main notation,sections/04_mathematical_formulation.tex; supplement/S1_expanded_formulation.tex,Definitions distinguish choices from constructed quantities
+tab:current-results,Original 24 current runs,data/original_experiments/all_72_runs.csv,Filter resource=Current; four preferences; adaptive limit30
+tab:current-scores,Current score summary,data/original_experiments/all_72_runs.csv,Same 24 runs; compare within a preference
+fig:physical-tradeoffs,Current physical tradeoffs,data/original_experiments/all_72_runs.csv,Filter Current/Equal; separate physical axes
+fig:preference-effects,Current score reductions,data/original_experiments/all_72_runs.csv,100*(conventional J-method J)/conventional J within each preference
+tab:budget-main,Mean adaptive score by budget,data/budget_experiment/all_fresh_runs.csv; data/budget_experiment/budget_summary.csv,Three actual seeded complete runs per preference/budget
+fig:budget-main,Fresh budget comparison,data/budget_experiment/all_fresh_runs.csv,48 adaptive runs plus fresh reversal lines; points are different executions
+tab:site71-fresh,Original Site71 fresh runs,data/original_experiments/all_72_runs.csv,Filter Site71; one vehicle at Site71 only; available minute1
+tab:site04-fresh,Original Site04 fresh runs,data/original_experiments/all_72_runs.csv,Filter Site04; one vehicle at Site04 only; available minute1
+tab:paired-upgrade,Site71 method-matched gains,data/original_experiments/all_72_runs.csv,Match method/seed/preference; compare Site71 to Current
+tab:paired-upgrade-site04,Site04 method-matched gains,data/original_experiments/all_72_runs.csv,Match method/seed/preference; compare Site04 to Current
+tab:selected-upgrade,Original selected plans,data/selected_decisions/plan_index.csv; data/original_experiments/all_72_runs.csv,Lowest retained feasible score per resource/preference; original30 study
+fig:location-effect,Selected score gains,data/selected_decisions/plan_index.csv,100*(current selected J-resource selected J)/current selected J within preference
+tab:selected-decisions,Actual original C-E vehicle queues,data/selected_decisions/vehicle_queues.csv; data/selected_decisions/job_assignments.csv; data/selected_decisions/job_key.csv,Filter C-E; original Standard reversal selection; unlisted assignments zero

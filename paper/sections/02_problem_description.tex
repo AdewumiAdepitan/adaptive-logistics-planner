@@ -1,0 +1,11 @@
+\section{Problem Setting}
+\label{sec:problem}
+Orders specify pickup and receiving facilities, release times, deadlines and quantities. Items are indivisible. An order fitting the common vehicle capacity remains together; an oversized order is partitioned before routing into fixed capacity-feasible groups of whole items, called jobs. Alternative partitions are not optimized. The planner chooses carrying vehicles, journey groupings, visits and schedules; pickup and receiving locations are fixed.
+
+Vehicles start at their supplied locations and availability times, can revisit facilities and perform successive journeys, and need not return to a home depot. The implemented journey representation collects its jobs in sequence and delivers them in reverse loading order. Capacity and LIFO access are checked after each handling action. This nested representation excludes some otherwise feasible interleavings.
+
+Only released work is exposed at ten-minute eligibility epochs. An entire dispatched journey remains committed; unstarted queues may be revised. Search-based policies can wait for a busy assigned vehicle despite other idle vehicles. Direct dispatch benchmarks retain their specified rules. Travel, service and waiting events use continuous times, and simulation continues until every order is delivered.
+
+Facilities have shared docks. A service visit occupies a dock for its thirty-minute approach allowance and item handling; reservation and driver readiness can delay service. An order completes when its final item finishes unloading. Deadlines are soft, but no order may be rejected. Fulfilment and lateness are averaged over all orders, including zero lateness for on-time deliveries. Distance counts each physical vehicle movement once, whether empty or loaded.
+
+The company driver policy limits a shift to eight elapsed hours, including breaks, and a duty block to four hours before at least thirty minutes off duty. Incoming takeover/pretrip requires ten minutes. Reuse requires ten hours of rest at the same facility. Initially rested drivers and prepositioned reserves are assumed; relocation, weekly histories and staff costs are excluded. The formulation below states these requirements; the supplement provides the expanded specification and implementation details.

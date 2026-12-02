@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-02",
+  "main_pages": 16,
+  "tables": 11,
+  "figures": 4,
+  "labels": {
+    "tab:literature-comparison": {
+      "number": "1",
+      "page": 3
+    },
+    "tab:notation": {
+      "number": "2",
+      "page": 4
+    },
+    "tab:current-results": {
+      "number": "3",
+      "page": 8
+    },
+    "tab:current-scores": {
+      "number": "4",
+      "page": 8
+    },
+    "fig:physical-tradeoffs": {
+      "number": "1",
+      "page": 9
+    },
+    "fig:preference-effects": {
+      "number": "2",
+      "page": 9
+    },
+    "tab:budget-main": {
+      "number": "5",
+      "page": 10
+    },
+    "fig:budget-main": {
+      "number": "3",
+      "page": 10
+    },
+    "tab:site71-fresh": {
+      "number": "6",
+      "page": 11
+    },
+    "tab:site04-fresh": {
+      "number": "7",
+      "page": 12
+    },
+    "tab:paired-upgrade": {
+      "number": "8",
+      "page": 12
+    },
+    "tab:paired-upgrade-site04": {
+      "number": "9",
+      "page": 12
+    },
+    "tab:selected-upgrade": {
+      "number": "10",
+      "page": 13
+    },
+    "fig:location-effect": {
+      "number": "4",
+      "page": 13
+    },
+    "tab:selected-decisions": {
+      "number": "11",
+      "page": 14
+    }
+  },
+  "all_table_and_figure_page_sequences_nondecreasing": true,
+  "overfull_boxes": false,
+  "undefined_references": false,
+  "preview_folder": "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\fixed_layout_20261202",
+  "supplement_pages": 24,
+  "supplement_overfull_boxes": false,
+  "supplement_undefined_references": false,
+  "supplement_labels": {
+    "tab:model-inputs": {
+      "number": "S1",
+      "page": 1
+    },
+    "tab:model-decisions": {
+      "number": "S2",
+      "page": 2
+    },
+    "tab:upgrade-symbols": {
+      "number": "S3",
+      "page": 5
+    },
+    "tab:search-notation": {
+      "number": "S4",
+      "page": 8
+    },
+    "tab:s-current": {
+      "number": "S5",
+      "page": 10
+    },
+    "tab:s-site71": {
+      "number": "S6",
+      "page": 10
+    },
+    "tab:s-site04": {
+      "number": "S7",
+      "page": 11
+    },
+    "tab:company-inputs": {
+      "number": "S10",
+      "page": 13
+    },
+    "tab:decision-index": {
+      "number": "S11",
+      "page": 15
+    },
+    "tab:job-key": {
+      "number": "S12",
+      "page": 15
+    },
+    "tab:all-selected-queues": {
+      "number": "S14",
+      "page": 17
+    },
+    "tab:fixed-rescoring": {
+      "number": "S15",
+      "page": 20
+    },
+    "tab:iteration-review": {
+      "number": "S16",
+      "page": 20
+    },
+    "tab:budget-experiment": {
+      "number": "S17",
+      "page": 21
+    },
+    "fig:budget-sensitivity": {
+      "number": "S1",
+      "page": 22
+    }
+  }
+}

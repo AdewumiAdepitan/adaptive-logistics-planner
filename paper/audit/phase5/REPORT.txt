@@ -1,0 +1,65 @@
+APPENDIX AND EVIDENCE RECONCILIATION - 2 December 2026
+
+Outcome
+The current appendix/supplement is reconciled with the existing code audits,
+original 72-run matrix and separate 60-run budget experiment. Added S8 gives
+readers the route from choices to schedule records and from equations/results
+to evidence. Main Section8 points to it and explicitly describes the packages
+as local until a real public repository/release is verified.
+
+New record checks (no optimization)
+- All72 detailed main rows and all72 supplementary original rows match their
+  archived output at the displayed precision, including historical runtimes.
+- All72 weighted scores reconstruct; maximum error1.1102230246251565e-16.
+- The12 original selections have612 nonzero assignments and2280 actions:
+  exact job coverage, assignment-to-action binding, unique complete item service,
+  empty final stacks, LIFO action order, recorded capacity bounds and selected
+  order-mean reconciliation pass.
+- All60 fresh scores reconstruct; the16 displayed budget mean cells agree with
+  the48 adaptive rows. Four actual selections equal their within-preference
+  minima. Their204 assignments refer to the selected run and cover all51 jobs.
+- All41 distinct labelled main/supplement formulation relations have trace rows.
+  The review scope is labels and existing human implementation mapping, not
+  every mathematical expression in algorithm exposition or a formal proof.
+- Recovered11 original generation files from the pre-correction backup. Hashes
+  match the original Current/Site71/Site04 manifests exactly. Preserved under
+  original_generation_source; current numerical files were not replaced.
+- All17 current source/test files in the previous traceability audit are
+  byte-for-byte unchanged. The54-test recorded result and72-run full-validator
+  evidence remain applicable to that implementation. Tests and full validation
+  were not redundantly rerun for these documentation/export changes.
+
+Documentation correction
+Active README previously gave986.3/123.68333333333332 as historical scales without
+distinguishing earlier development from the reported article matrix. It now
+identifies the actual article scales1019.4/146.89933333333335/240. Read code:
+planner.prepare reads normalization_scales from the request; null triggers the
+conventional calibration in run_plan. Descriptive model_settings.json retains
+the older values but does not supply those defaults. Did not change that hashed
+file or silently retune the numerical model.
+The article's source README also had an obsolete Table10 decision-table pointer;
+corrected to current Table11.
+
+Deliverable additions
+REPRODUCTION_GUIDE.txt: entry points, commands, source/version distinctions and
+release work still needed. data/evidence_index.csv maps every main table/figure.
+data/original_experiments:72 exact rows,12 case settings,48 source-record hashes.
+audit/reconcile_evidence.py --check-only: portable stdlib-only record check.
+Source recovery/check evidence JSON and generated source files accompany it.
+Historical phase1-4 reports remain unchanged; their page counts are snapshots.
+Current layout record is audit/layout_20261202/checks.json.
+
+Limits / next step
+This is not a new performance study, global optimum, independent code review,
+external benchmark or certification that all possible schedules are checked.
+Full original96-run/calibration packaging, clean-install dependency checks,
+notebook outputs/local-path review and third-party data terms still need the
+GitHub release step. The fresh60-run archive remains frozen and unchanged.
+No placeholder repository URL was inserted and nothing was publicly uploaded.
+Reference metadata review and stronger comparative experiments remain separate.
+
+Final packaging check: the article ZIP was extracted into a separate folder.
+The stdlib-only --check-only command passed there. Main16/supplement24 pages;
+changed main page14 and supplementary pages23-24 visually reviewed. No overfull
+boxes or undefined references. Existing undated Huawei bibliography warning
+remains assigned to the final reference-review step. Archive CRC/source checks pass.

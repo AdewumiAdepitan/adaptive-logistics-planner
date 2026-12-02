@@ -1,0 +1,856 @@
+{
+  "prepared_utc": "2026-12-01T23:56:01.647745+00:00",
+  "frozen": true,
+  "current_resources_only": true,
+  "historical_data_source": "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\Project Data Verification\\huawei_review\\Logistics Planner\\runs\\g_175107_470230\\e\\inputs",
+  "normalization_scales": [
+    1019.4,
+    146.89933333333335,
+    240.0
+  ],
+  "policy": "optional_waiting",
+  "standard_passes": 50,
+  "adaptive_budgets": [
+    10,
+    30,
+    60,
+    120
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "planned_adaptive_executions": 48,
+  "planned_control_executions": 12,
+  "order_rule": "Per preference/seed block: deterministic control, then rotated four-budget order; no outcome-based stopping",
+  "timer": "API optimize runtime includes routing, result construction and validation; excludes data/engine setup and saving. Additional outer elapsed time is recorded.",
+  "effort_counter": "Wrap the shared v4 rollout closure; count all complete-queue rollout invocations, including standard initialization, repair scoring and dispatch-consistency continuations. Not only unique adaptive forecasts; not a matched-effort design.",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-9850H CPU @ 2.60GHz",
+    "physical_cores": 6,
+    "logical_processors": 12,
+    "physical_memory_bytes": 34074091520,
+    "source": "Read-only Get-CimInstance Win32_Processor/Win32_ComputerSystem on 2026-12-01"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "os": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "dependencies": {
+      "annotated-types": "0.8.0",
+      "certifi": "2026.10.19",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.2",
+      "cryptography": "50.0.2",
+      "et_xmlfile": "2.0.0",
+      "lxml": "6.1.1",
+      "numpy": "2.3.5",
+      "openpyxl": "3.1.5",
+      "packaging": "26.4",
+      "pandas": "3.0.1",
+      "pdf2image": "1.17.0",
+      "pdfminer.six": "20251230",
+      "pdfplumber": "0.11.9",
+      "pillow": "13.0.0",
+      "pip": "26.2.2",
+      "pycparser": "3.12",
+      "pydantic": "2.14.3",
+      "pydantic_core": "2.50.4",
+      "pyhumps": "3.8.0",
+      "pypdf": "6.21.4",
+      "pypdfium2": "5.13.0",
+      "python-dateutil": "4.0.0",
+      "python-docx": "1.2.0",
+      "python-pptx": "1.0.2",
+      "reportlab": "4.4.9",
+      "setuptools": "84.2.1",
+      "typing_extensions": "4.16.0",
+      "typing-inspection": "0.4.5",
+      "tzdata": "2026.6",
+      "wheel": "0.48.0",
+      "xlsxwriter": "3.2.9"
+    }
+  },
+  "source_and_input_sha256": {
+    "source\\Logistics Planner\\company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e",
+    "source\\Logistics Planner\\csv_templates\\factories.csv": "e25e02b575fdc994d0f01816793cfab198c0383b617b88526a956d5f91e29f05",
+    "source\\Logistics Planner\\csv_templates\\initial_vehicle_states.csv": "71a3962d437fd5c62737c8945a6c686246b0852ffeb25cecd3da9a5c345abce3",
+    "source\\Logistics Planner\\csv_templates\\items.csv": "18c2ad40827b921f0b89b499c5e465bfd03ff796456be2b75a647e0e1bf82cf2",
+    "source\\Logistics Planner\\csv_templates\\orders.csv": "06456cc5e59e7ac3191931773526d1c5892e8a25a6430b58c81ddd728b6c77b2",
+    "source\\Logistics Planner\\csv_templates\\travel.csv": "b569f7816f23902fbc7646605e84800e1fa5fa74660c18880c8611f894c9dbb6",
+    "source\\Logistics Planner\\csv_templates\\vehicles.csv": "43ffc2e23dd47ea4e9ec1e2da5575f7cf72f8b8fd1f5cdd9b8890d3c1fd8dd98",
+    "source\\Logistics Planner\\data\\factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "source\\Logistics Planner\\data\\initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "source\\Logistics Planner\\data\\items.csv": "eeafda356b0e6b1ddffe4c135d99fe487b1aecfbbd0e37e0f1114cb967253ceb",
+    "source\\Logistics Planner\\data\\orders.csv": "00a542f0f569e4a11d7371ad56842dd9a108e1135dcf8f65845595d7938104f3",
+    "source\\Logistics Planner\\data\\travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "source\\Logistics Planner\\data\\vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+    "source\\Logistics Planner\\DATA_FORMAT.md": "e33b4eca2d9cbddcfde505107b5af11e541fe7464e8786d62f624b88064c45c0",
+    "source\\Logistics Planner\\dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "source\\Logistics Planner\\dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "source\\Logistics Planner\\engine\\adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "source\\Logistics Planner\\engine\\driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "source\\Logistics Planner\\engine\\driver_shift_scenario_v2.py": "e0ce1e797c2135a05de3e4730f799aa8a04fdd33c20dbd139e2dcb7eb7a3a777",
+    "source\\Logistics Planner\\engine\\notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "source\\Logistics Planner\\engine\\standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121",
+    "source\\Logistics Planner\\examples\\company_baseline.json": "c4b48b73eebebd8e0392b52e467c5dd8bdbbe2d3f70800f009f483c08ca9156c",
+    "source\\Logistics Planner\\examples\\site01_vehicle.json": "b9d4e39dd2c441d5133f5ba84bfa2aa785b2e5fdb3771876ed3740ce458b0d70",
+    "source\\Logistics Planner\\FILE_MANIFEST.json": "caf615abe891584e77374b426c03b7ca39354561b63658d0eeead9ee814bf1f0",
+    "source\\Logistics Planner\\model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
+    "source\\Logistics Planner\\planner.py": "43105fb624817c9bfa479dce8fdddb0cf64c155e8c38650d58b711be9d945c33",
+    "source\\Logistics Planner\\README.md": "b248019d3ca39f16ffd8ef5829feb9f8735c2a696b640bbdc9379c939bb393b3",
+    "source\\Logistics Planner\\requirements.txt": "4a8e74886925d3eec05d02f237348a153c8fb46c62b40dd9a50312c5997ca6ff",
+    "source\\Logistics Planner\\Reusable_Logistics_Planner.ipynb": "ebcbd245a3abc25a55afe0f89d774f22b571640ffdc64bdd6bd38cd45704eb61",
+    "source\\Logistics Planner\\routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
+    "source\\Logistics Planner\\START_HERE.txt": "52ce3c813937f90306eaf60acd2c585e135ce984fd81ca39c148566863255075",
+    "source\\Logistics Planner\\tests\\test_company_workflow.py": "d7f50b1ed8e8361a8b89a8887f1a451c1170e8825ec578fea0f22a9b57306fdb",
+    "source\\Logistics Planner\\tests\\test_dispatch_policies.py": "fc524d1db75ac781bf1d0add3c1bd09094ae0dade899e9948bde2c8b3fd2357f",
+    "source\\Logistics Planner\\tests\\test_inputs.py": "064ef73b24b0a93585a14c34d855fe68ae9c5b60dde1d369311e4591bc8ccfa3",
+    "source\\Logistics Planner\\tests\\test_policy_boundaries.py": "05e1a680a7e78b627b34428696b485aded2cc5bfbe4ec4cbc85512187d920d23",
+    "source\\Logistics Planner\\tests\\test_preferences.py": "c66f16f3f2b33cdcae2e89bc82ecd6cf799ac99edd25134b1ec7a08089f0de2d",
+    "source\\Logistics Planner\\tests\\test_schedule_integrity.py": "5bee979da00123e96a63e1937e0b677d5fa2a6b13f1abbf387b73c9d9dd5008a",
+    "source\\Logistics Planner\\tests\\test_service_binding.py": "08cd055ce4f931c04f2ed3faba01809e6b4d29133e0d54950a706967390dd600",
+    "source\\Logistics Planner\\VALIDATION.md": "eaf8865649750a7fc693b33cb2b60080869bd8c77a4a95b3b635d9776e6a1703",
+    "inputs\\factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "inputs\\initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "inputs\\items.csv": "eeafda356b0e6b1ddffe4c135d99fe487b1aecfbbd0e37e0f1114cb967253ceb",
+    "inputs\\orders.csv": "00a542f0f569e4a11d7371ad56842dd9a108e1135dcf8f65845595d7938104f3",
+    "inputs\\travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "inputs\\vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430"
+  },
+  "runner_sha256": "4eeaedcccbd676ef2365d7af17ab1b17829a378267c226cbfcd6ad9b95a17b80",
+  "schedule": [
+    {
+      "run_id": "equal_conventional",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "conventional",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "equal_adaptive_11_i10",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "equal_adaptive_11_i30",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "equal_adaptive_11_i60",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "equal_adaptive_11_i120",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "equal_same_pickup",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "same_pickup",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "equal_adaptive_29_i30",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "equal_adaptive_29_i60",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "equal_adaptive_29_i120",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "equal_adaptive_29_i10",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "equal_standard",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "standard",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "equal_adaptive_47_i60",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "equal_adaptive_47_i120",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "equal_adaptive_47_i10",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "equal_adaptive_47_i30",
+      "preference": "equal",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_conventional",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "conventional",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_11_i120",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "distance_adaptive_11_i10",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "distance_adaptive_11_i30",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_11_i60",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "distance_same_pickup",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "same_pickup",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_29_i10",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "distance_adaptive_29_i30",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_29_i60",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "distance_adaptive_29_i120",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "distance_standard",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "standard",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_47_i30",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "distance_adaptive_47_i60",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "distance_adaptive_47_i120",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "distance_adaptive_47_i10",
+      "preference": "distance",
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "fulfilment_conventional",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "conventional",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_adaptive_11_i60",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "fulfilment_adaptive_11_i120",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "fulfilment_adaptive_11_i10",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "fulfilment_adaptive_11_i30",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_same_pickup",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "same_pickup",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_adaptive_29_i120",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "fulfilment_adaptive_29_i10",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "fulfilment_adaptive_29_i30",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_adaptive_29_i60",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "fulfilment_standard",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "standard",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_adaptive_47_i10",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "fulfilment_adaptive_47_i30",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "fulfilment_adaptive_47_i60",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "fulfilment_adaptive_47_i120",
+      "preference": "fulfilment",
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "lateness_conventional",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "conventional",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_adaptive_11_i30",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_adaptive_11_i60",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "lateness_adaptive_11_i120",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "lateness_adaptive_11_i10",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 11,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "lateness_same_pickup",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "same_pickup",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_adaptive_29_i60",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 60
+    },
+    {
+      "run_id": "lateness_adaptive_29_i120",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "lateness_adaptive_29_i10",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "lateness_adaptive_29_i30",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 29,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_standard",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "standard",
+      "seed": null,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_adaptive_47_i120",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 120
+    },
+    {
+      "run_id": "lateness_adaptive_47_i10",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 10
+    },
+    {
+      "run_id": "lateness_adaptive_47_i30",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 30
+    },
+    {
+      "run_id": "lateness_adaptive_47_i60",
+      "preference": "lateness",
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "method": "adaptive",
+      "seed": 47,
+      "adaptive_iterations": 60
+    }
+  ],
+  "original_protocol_sha256": "bd3482905f344780f9ac13d437b17fac5e9f8f29715d12c85b2365f2bcb6205a",
+  "historical_source_not_relabelled": true,
+  "interpretation": "Within this fixed case and three seeds; budgets can alter the dynamic trajectory. No independent demand replication, optimality or ideal iteration count established."
+}

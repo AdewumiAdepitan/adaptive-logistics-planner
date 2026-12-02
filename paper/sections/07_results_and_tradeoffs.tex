@@ -1,0 +1,320 @@
+\section{Results and Performance Tradeoffs}
+\label{sec:results}
+
+\subsection{Detailed current-operation results}
+Table~\ref{tab:current-results} reports the original 24 runs (adaptive limit 30). ``Late'' counts late orders; ``People'' and ``Shifts'' count distinct drivers and duties. Values are rounded; comparisons use full precision. The budget experiment follows in Section~\ref{sec:budget-main}.
+
+\end{multicols}
+\begin{table}[H]
+\centering
+\fontsize{8.5}{9.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\caption{Original current-operation comparison: all four preferences and three adaptive seeds, with adaptive limit 30. Values are rounded for display.}
+\label{tab:current-results}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Method & $D$ (km) & $\overline W$ (min) & $\overline L$ (min) & Late & $J$ & People & Shifts & Time (s) \\
+\midrule
+\multicolumn{9}{l}{\textit{Equal importance}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.672391 & 18 & 20 & 0.92 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.621735 & 16 & 19 & 1.49 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.601891 & 16 & 18 & 5.43 \\
+Adaptive (11) & 704.4 & 158.28 & 11.791 & 4 & 0.605873 & 16 & 17 & 35.10 \\
+Adaptive (29) & 769.1 & 153.16 & 4.730 & 5 & 0.605587 & 14 & 15 & 30.83 \\
+Adaptive (47) & 769.1 & 153.16 & 4.730 & 5 & 0.605587 & 14 & 15 & 32.26 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Distance focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.803435 & 18 & 20 & 1.57 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.736196 & 16 & 19 & 1.20 \\
+Standard reversal & 920.4 & 141.01 & 1.231 & 3 & 0.734734 & 15 & 17 & 5.35 \\
+Adaptive (11) & 657.9 & 173.92 & 14.782 & 9 & 0.636339 & 15 & 16 & 49.69 \\
+Adaptive (29) & 727.4 & 171.48 & 10.920 & 11 & 0.670694 & 13 & 16 & 31.99 \\
+Adaptive (47) & 745.9 & 172.83 & 14.326 & 9 & 0.686261 & 15 & 16 & 46.05 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.803435 & 18 & 20 & 1.39 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.751072 & 16 & 19 & 1.10 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.731182 & 16 & 18 & 5.37 \\
+Adaptive (11) & 843.3 & 151.07 & 5.182 & 5 & 0.786809 & 17 & 17 & 18.96 \\
+Adaptive (29) & 776.7 & 146.90 & 3.729 & 3 & 0.755475 & 16 & 17 & 22.20 \\
+Adaptive (47) & 881.3 & 150.54 & 3.371 & 5 & 0.790580 & 16 & 17 & 16.02 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Lateness focused}}\\
+Conventional & 1019.4 & 146.90 & 4.122 & 5 & 0.410304 & 18 & 20 & 1.31 \\
+Same-pickup & 925.5 & 138.83 & 2.937 & 4 & 0.377936 & 16 & 19 & 1.15 \\
+Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.361816 & 16 & 18 & 4.82 \\
+Adaptive (11) & 801.2 & 151.27 & 2.955 & 4 & 0.370530 & 15 & 16 & 32.52 \\
+Adaptive (29) & 784.3 & 152.10 & 3.213 & 4 & 0.368981 & 15 & 16 & 25.45 \\
+Adaptive (47) & 766.8 & 159.23 & 4.954 & 6 & 0.379611 & 14 & 16 & 30.59 \\
+\addlinespace[1.5pt]
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{multicols}{2}
+
+\subsection{Current-operation summary and tradeoffs}
+Table~\ref{tab:current-scores} summarizes Table~\ref{tab:current-results}; Figures~\ref{fig:physical-tradeoffs} and~\ref{fig:preference-effects} show physical tradeoffs and within-preference rankings.
+
+\end{multicols}
+\begin{table}[H]
+\centering\small
+\caption{Actual current-operation objective scores. Bold entries identify the best evaluated run within a column; compare scores only within a preference.}
+\label{tab:current-scores}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Method & Equal & Distance & Fulfilment & Lateness \\
+\midrule
+Conventional & 0.672391 & 0.803435 & 0.803435 & 0.410304 \\
+Same-pickup & 0.621735 & 0.736196 & 0.751072 & 0.377936 \\
+Standard reversal & \textbf{0.601891} & 0.734734 & \textbf{0.731182} & \textbf{0.361816} \\
+Adaptive (11) & 0.605873 & \textbf{0.636339} & 0.786809 & 0.370530 \\
+Adaptive (29) & 0.605587 & 0.670694 & 0.755475 & 0.368981 \\
+Adaptive (47) & 0.605587 & 0.686261 & 0.790580 & 0.379611 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering\includegraphics[width=0.94\textwidth]{figures/current_operation_tradeoffs.pdf}
+\caption{Current resources under equal coefficients: individual physical outcomes, with independent axis ranges. Lower values are better; adaptive labels identify seeds.}
+\label{fig:physical-tradeoffs}
+\end{figure}
+
+\begin{figure}[H]
+\centering\includegraphics[width=0.88\textwidth]{figures/preference_score_improvement.pdf}
+\caption{Score reduction (\%) against conventional dispatch under the same preference. Outlines identify the column winner; values are from actual executions.}
+\label{fig:preference-effects}
+\end{figure}
+\begin{multicols}{2}
+
+Under equal coefficients, standard reversal gives $J=0.601891$, compared with 0.672391 for conventional dispatch and 0.621735 for consolidation. It travels 895.9 km with mean fulfilment of 135.90 minutes, mean lateness of 0.409 minutes and two late orders. Relative to conventional dispatch, distance falls by 12.12\%, mean fulfilment by 7.49\% and mean lateness by 90.08\%.
+
+Equal-coefficient adaptive runs travel less but have worse service and slightly higher scores. Seed 11 travels 704.4 km, but mean fulfilment rises to 158.28 minutes and mean lateness to 11.791 minutes. Seeds 29 and 47 give identical physical outcomes and scores, with different runtimes. The adaptive score range is 0.605587--0.605873, with mean 0.605682. Thus broader reconstruction does not necessarily improve the completed-operation compromise.
+
+Under distance focus, adaptive seed 11 instead wins at 0.636339, traveling 657.9 km. Standard reversal scores 0.734734 and travels 920.4 km. The adaptive score is 13.39\% lower, but fulfilment increases from 141.01 to 173.92 minutes, mean lateness from 1.231 to 14.782 minutes and late orders from three to nine. All adaptive seeds beat reversal in score in this setting; their range is 0.636339--0.686261 with mean 0.664431. The result is a distance-oriented compromise, not an improvement in all service measures.
+
+Reversal also wins under fulfilment and lateness focus, retaining its equal-coefficient physical outcomes. The corresponding adaptive means are 0.777621 and 0.373041. The same plan can therefore be selected under several preferences without establishing global optimality. ``Lateness focused'' remains a weighted compromise, not a rule to minimize lateness first.
+
+Across preferences, original current-operation runtimes are 0.92--1.57 seconds for conventional dispatch, 1.10--1.49 for consolidation, 4.82--5.43 for reversal and 16.02--49.69 for adaptive runs, including standard initialization. Staffing also differs from score: under equal coefficients, conventional uses 18 people/20 shifts, reversal 16/18, and adaptive seeds 29 and 47 each 14/15. Fewer people do not imply better delivery performance, and these counts concern generated shifts rather than jointly optimal staffing.
+
+
+\subsection{Effect of the adaptive iteration allowance}
+\label{sec:budget-main}
+The separate current-fleet experiment comprises 48 adaptive runs at limits 10, 30, 60 and 120 plus 12 fresh deterministic controls. All 60 saved plans pass validation; the 24 controls reproduce the original metrics to numerical precision. Table~\ref{tab:budget-main} summarizes the three-seed means, while Figure~\ref{fig:budget-main} shows individual trajectories across tested budgets.
+
+\input{tables/budget_main_summary}
+
+\end{multicols}
+\begin{figure}[H]
+\centering\includegraphics[width=0.94\textwidth]{figures/budget_sensitivity.pdf}
+\caption{Fresh current-fleet budget experiment. Thin lines show seeds 11, 29 and 47, the thick line their mean, and the dashed line fresh reversal. Points are complete runs at different limits, not iterations along one run. Axis ranges differ; compare scores within a preference.}
+\label{fig:budget-main}
+\end{figure}
+\begin{multicols}{2}
+
+The lowest adaptive mean occurs at 60 for equal, distance and fulfilment focus and 120 for lateness focus, reducing the corresponding 30-iteration means by 0.84\%, 2.98\%, 1.78\% and 1.37\%. Larger limits are not consistently better. The lowest individual equal-coefficient trial is seed 29 at 60, with $J=0.596944$, distance 706.8 km, fulfilment 155.819 minutes and lateness 8.823 minutes. This improves the combined score over reversal while worsening service. Means describe separate plans, not an executable averaged plan. Supplement~S7 retains full ranges, effort, environment and selected-assignment records; these single-stream results do not establish a universally optimal limit.
+
+\subsection{Detailed results for separate upgrade scenarios}
+The saved proposals are independent alternatives starting from the same five-vehicle operation. \textbf{Scenario A} adds one capacity-15 vehicle at Site 71 only; \textbf{Scenario B} separately adds one at Site 04 only. Both declare availability at minute 1. Each upgraded fleet therefore has six vehicles. No docks are added, and no experiment combines the two additions into a seven-vehicle fleet. Tables~\ref{tab:site71-fresh} and~\ref{tab:site04-fresh} report the fresh executions before any improvement or selected-plan summaries.
+
+\end{multicols}
+\begin{table}[H]
+\centering
+\fontsize{8.5}{9.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\caption{Scenario A: all 24 fresh runs with one extra vehicle at Site 71 only (six vehicles in total).}
+\label{tab:site71-fresh}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Method & $D$ (km) & $\overline W$ (min) & $\overline L$ (min) & Late & $J$ & People & Shifts & Time (s) \\
+\midrule
+\multicolumn{9}{l}{\textit{Equal importance}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.643815 & 19 & 20 & 1.00 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.625555 & 18 & 20 & 0.89 \\
+Standard reversal & 942.2 & 129.26 & 0.983 & 3 & 0.602770 & 19 & 20 & 4.24 \\
+Adaptive (11) & 731.2 & 141.58 & 0.213 & 3 & 0.560652 & 16 & 18 & 27.22 \\
+Adaptive (29) & 721.6 & 141.23 & 0.706 & 5 & 0.557408 & 15 & 19 & 35.97 \\
+Adaptive (47) & 716.2 & 140.08 & 0.695 & 4 & 0.553004 & 16 & 19 & 29.81 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Distance focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.801671 & 19 & 20 & 1.20 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.763522 & 18 & 20 & 0.86 \\
+Standard reversal & 953.5 & 132.27 & 1.035 & 3 & 0.742159 & 17 & 20 & 4.92 \\
+Adaptive (11) & 696.0 & 159.23 & 5.938 & 7 & 0.631391 & 15 & 16 & 37.44 \\
+Adaptive (29) & 694.4 & 153.77 & 3.537 & 5 & 0.621015 & 15 & 16 & 41.54 \\
+Adaptive (47) & 699.5 & 155.35 & 4.835 & 6 & 0.627243 & 15 & 16 & 33.91 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.738670 & 19 & 20 & 1.09 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.734892 & 18 & 20 & 1.09 \\
+Standard reversal & 949.9 & 126.95 & 0.522 & 2 & 0.705307 & 18 & 20 & 4.69 \\
+Adaptive (11) & 747.5 & 134.44 & 0.409 & 2 & 0.696120 & 15 & 18 & 25.24 \\
+Adaptive (29) & 804.4 & 135.85 & 0.457 & 3 & 0.713074 & 16 & 19 & 18.97 \\
+Adaptive (47) & 804.4 & 135.85 & 0.457 & 3 & 0.713074 & 16 & 19 & 23.91 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Lateness focused}}\\
+Conventional & 1058.6 & 129.41 & 2.889 & 4 & 0.391105 & 19 & 20 & 1.29 \\
+Same-pickup & 989.3 & 132.05 & 1.751 & 3 & 0.378251 & 18 & 20 & 1.12 \\
+Standard reversal & 942.2 & 129.26 & 0.983 & 3 & 0.363300 & 19 & 20 & 5.57 \\
+Adaptive (11) & 714.8 & 141.64 & 0.698 & 3 & 0.334818 & 16 & 17 & 34.61 \\
+Adaptive (29) & 732.7 & 143.19 & 1.276 & 4 & 0.341888 & 16 & 19 & 39.46 \\
+Adaptive (47) & 716.9 & 141.13 & 0.898 & 3 & 0.335038 & 15 & 18 & 40.57 \\
+\addlinespace[1.5pt]
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\fontsize{8.5}{9.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\caption{Scenario B: all 24 fresh runs with one extra vehicle at Site 04 only (six vehicles in total).}
+\label{tab:site04-fresh}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Method & $D$ (km) & $\overline W$ (min) & $\overline L$ (min) & Late & $J$ & People & Shifts & Time (s) \\
+\midrule
+\multicolumn{9}{l}{\textit{Equal importance}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.627319 & 18 & 19 & 1.90 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.625650 & 18 & 20 & 1.47 \\
+Standard reversal & 919.5 & 128.59 & 1.077 & 4 & 0.593944 & 18 & 18 & 7.44 \\
+Adaptive (11) & 732.1 & 141.62 & 0.213 & 3 & 0.561028 & 16 & 18 & 54.27 \\
+Adaptive (29) & 722.5 & 141.27 & 0.706 & 5 & 0.557784 & 15 & 19 & 59.56 \\
+Adaptive (47) & 717.1 & 140.11 & 0.695 & 4 & 0.553380 & 16 & 19 & 61.02 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Distance focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.774273 & 18 & 19 & 2.01 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.764521 & 18 & 20 & 1.59 \\
+Standard reversal & 918.0 & 128.74 & 1.129 & 4 & 0.716540 & 17 & 18 & 7.27 \\
+Adaptive (11) & 694.6 & 157.98 & 5.938 & 7 & 0.628862 & 15 & 15 & 62.79 \\
+Adaptive (29) & 680.7 & 156.80 & 4.087 & 6 & 0.617532 & 14 & 15 & 95.66 \\
+Adaptive (47) & 700.4 & 155.38 & 4.835 & 6 & 0.627822 & 15 & 16 & 65.66 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Fulfilment focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.728391 & 18 & 19 & 1.56 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.734121 & 18 & 20 & 1.70 \\
+Standard reversal & 950.8 & 126.98 & 0.522 & 2 & 0.705631 & 18 & 20 & 10.06 \\
+Adaptive (11) & 748.4 & 134.48 & 0.409 & 2 & 0.696444 & 15 & 18 & 47.16 \\
+Adaptive (29) & 805.3 & 135.89 & 0.457 & 3 & 0.713398 & 16 & 19 & 37.74 \\
+Adaptive (47) & 805.3 & 135.89 & 0.457 & 3 & 0.713398 & 16 & 19 & 36.31 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{l}{\textit{Lateness focused}}\\
+Conventional & 1014.0 & 129.27 & 1.741 & 4 & 0.379294 & 18 & 19 & 1.44 \\
+Same-pickup & 991.7 & 131.74 & 1.751 & 3 & 0.378308 & 18 & 20 & 1.26 \\
+Standard reversal & 919.5 & 128.59 & 1.077 & 4 & 0.358162 & 18 & 18 & 8.66 \\
+Adaptive (11) & 715.7 & 141.67 & 0.698 & 3 & 0.335043 & 16 & 17 & 54.70 \\
+Adaptive (29) & 733.6 & 143.22 & 1.276 & 4 & 0.342114 & 16 & 19 & 60.36 \\
+Adaptive (47) & 717.8 & 141.16 & 0.898 & 3 & 0.335264 & 15 & 18 & 57.03 \\
+\addlinespace[1.5pt]
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{multicols}{2}
+
+
+\subsection{Paired before-and-after changes}
+Tables~\ref{tab:paired-upgrade} and~\ref{tab:paired-upgrade-site04} calculate fresh score changes from the preceding detailed results and their matching original method/seed. A negative percentage retains the original schedule with zero selected improvement. Scenario B is not compared against Scenario A's upgraded fleet.
+
+\end{multicols}
+\begin{table}[H]
+\centering\small
+\caption{Scenario A (Site 71 only): fresh score improvement (\%) against the matched method and seed.}
+\label{tab:paired-upgrade}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Method & Equal & Distance & Fulfilment & Lateness \\
+\midrule
+Conventional & 4.25 & 0.22 & 8.06 & 4.68 \\
+Same-pickup & -0.61 & -3.71 & 2.15 & -0.08 \\
+Standard reversal & -0.15 & -1.01 & 3.54 & -0.41 \\
+Adaptive (11) & 7.46 & 0.78 & 11.53 & 9.64 \\
+Adaptive (29) & 7.96 & 7.41 & 5.61 & 7.34 \\
+Adaptive (47) & 8.68 & 8.60 & 9.80 & 11.74 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+
+\centering\small
+\caption{Scenario B (Site 04 only): fresh score improvement (\%) against the matched method and seed.}
+\label{tab:paired-upgrade-site04}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Method & Equal & Distance & Fulfilment & Lateness \\
+\midrule
+Conventional & 6.70 & 3.63 & 9.34 & 7.56 \\
+Same-pickup & -0.63 & -3.85 & 2.26 & -0.10 \\
+Standard reversal & 1.32 & 2.48 & 3.49 & 1.01 \\
+Adaptive (11) & 7.40 & 1.17 & 11.48 & 9.58 \\
+Adaptive (29) & 7.89 & 7.93 & 5.57 & 7.28 \\
+Adaptive (47) & 8.62 & 8.52 & 9.76 & 11.68 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{multicols}{2}
+
+Selected-plan percentages differ from method-matched gains. For Site 71 under equal coefficients, fresh consolidation and reversal worsen their own baseline scores by 0.61\% and 0.15\%; retention leaves their original plans selected with zero gain. Fresh adaptive runs improve their matched baselines, but those percentages must not replace improvement over the best current plan. The paired tables show fresh gains; the retention rule determines whether the original or new schedule is selected. Full-precision CSVs retain both outcomes.
+
+
+\subsection{Selected-plan comparison across alternatives}
+Finally, Table~\ref{tab:selected-upgrade} selects the lowest-scoring evaluated plan within each preference and resource setting, including original-plan retention. This summarizes the preceding runs rather than introducing a further experiment. Both independent upgraded scenarios select adaptive runs under every preference. Figure~\ref{fig:location-effect} compares their gains against the same original-operation reference.
+
+\end{multicols}
+\begin{table}[H]
+\centering
+\fontsize{8.5}{9.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\caption{Selected plans: original fleet and independent scenarios A (Site 71 only) and B (Site 04 only).}\label{tab:selected-upgrade}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Resources & Selected method & $D$ (km) & $\overline W$ (min) & $\overline L$ (min) & Late & $J$ & People \\
+\midrule
+\multicolumn{8}{l}{\textit{Equal importance}}\\
+Original fleet & Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.601891 & 16 \\
+A: Site 71 only & Adaptive (47) & 716.2 & 140.08 & 0.695 & 4 & 0.553004 & 16 \\
+B: Site 04 only & Adaptive (47) & 717.1 & 140.11 & 0.695 & 4 & 0.553380 & 16 \\
+\addlinespace[1.5pt]
+\multicolumn{8}{l}{\textit{Distance focused}}\\
+Original fleet & Adaptive (11) & 657.9 & 173.92 & 14.782 & 9 & 0.636339 & 15 \\
+A: Site 71 only & Adaptive (29) & 694.4 & 153.77 & 3.537 & 5 & 0.621015 & 15 \\
+B: Site 04 only & Adaptive (29) & 680.7 & 156.80 & 4.087 & 6 & 0.617532 & 14 \\
+\addlinespace[1.5pt]
+\multicolumn{8}{l}{\textit{Fulfilment focused}}\\
+Original fleet & Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.731182 & 16 \\
+A: Site 71 only & Adaptive (11) & 747.5 & 134.44 & 0.409 & 2 & 0.696120 & 15 \\
+B: Site 04 only & Adaptive (11) & 748.4 & 134.48 & 0.409 & 2 & 0.696444 & 15 \\
+\addlinespace[1.5pt]
+\multicolumn{8}{l}{\textit{Lateness focused}}\\
+Original fleet & Standard reversal & 895.9 & 135.90 & 0.409 & 2 & 0.361816 & 16 \\
+A: Site 71 only & Adaptive (11) & 714.8 & 141.64 & 0.698 & 3 & 0.334818 & 16 \\
+B: Site 04 only & Adaptive (11) & 715.7 & 141.67 & 0.698 & 3 & 0.335043 & 16 \\
+\addlinespace[1.5pt]
+\bottomrule
+\end{tabular}
+\par\medskip\normalsize\captionsetup{type=figure}
+
+\centering\includegraphics[width=0.90\textwidth]{figures/vehicle_location_effect.pdf}
+\caption{Selected-score gains for independent scenarios A (Site 71 only) and B (Site 04 only), relative to the same original fleet. These are not financial returns.}
+\label{fig:location-effect}
+
+\end{table}
+\begin{multicols}{2}
+
+Site 71 reduces the selected score by 8.12\%, 2.41\%, 4.80\% and 7.46\% under equal, distance, fulfilment and lateness preferences; Site 04 gives 8.06\%, 2.96\%, 4.75\% and 7.40\%. Site 71 is slightly better in three settings, while Site 04 is better under distance focus. The location ranking depends on preference and does not identify the best site across the network.
+
+Lower scores can still worsen service. Under equal coefficients, Site 71 reduces distance from 895.9 to 716.2 km but increases fulfilment from 135.90 to 140.08 minutes, mean lateness from 0.409 to 0.695 minutes and late orders from two to four. Under distance focus, its selected plan travels more than the current winner (694.4 versus 657.9 km), but improves fulfilment to 153.77 minutes and reduces late orders from nine to five. Under fulfilment focus, distance and fulfilment improve with the same 0.409 mean lateness and two late orders. Under lateness focus, the score improves despite mean lateness rising to 0.698 minutes and late orders to three.
+
+For distance focus, Site 04 travels 680.7 km rather than Site 71's 694.4 km, but has longer fulfilment (156.80 versus 153.77 minutes), higher mean lateness (4.087 versus 3.537 minutes) and six rather than five late orders. The preferred location is therefore a tradeoff, with small score differences in several settings.
+
+All saved executions pass the implemented service, routing, loading, dock and driver checks; applicable joint-dispatch forecasts also reproduce execution. A worse fresh heuristic run does not mean optional capacity inherently worsens the feasible problem: the original plan remains available, but changed assignments can lead search to a worse trajectory.
+
+
+\subsection{Decision combinations behind the selected scores}
+Table~\ref{tab:selected-decisions} reports the decisions behind the equal-coefficient original-fleet selection in the original 30-iteration comparison. The 50 orders form 51 fixed prepared jobs; short labels keep the vehicle queues readable. These are best-found feasible decisions, not certified global optima. Supplement~S7 separately identifies selections from the wider budget experiment.
+
+\input{tables/selected_decision_example}
+
+For example, vehicle V\_5 serves J12 and J13 together in journey 12, committing that journey at minute 410. Pickup order is J12 then J13, with delivery in reverse order. The actual first travel departure is minute 410; dispatch commitment and physical departure need not coincide because driver readiness can delay movement. The saved visit and handling records identify the resulting sites and times.
+
+Supplementary Section S5 provides the job/facility keys and ordered decision combinations for all twelve selected preference--resource cases in Table~\ref{tab:selected-upgrade}. The accompanying data give every nonzero $x_{gv}$ and loading/unloading indicator, global vehicle visit/action indices, service times, generated shifts and driver assignments. All unlisted assignment/handling indicators are zero. Those records connect the reported scores to their executed plans; reconstructed distance and completion measures reproduce the archived metrics to numerical tolerance. No routing optimization was rerun to produce these tables.
+

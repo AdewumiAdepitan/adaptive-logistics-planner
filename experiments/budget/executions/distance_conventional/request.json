@@ -1,0 +1,12 @@
+{
+  "run_id": "distance_conventional",
+  "preference": "distance",
+  "weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "method": "conventional",
+  "seed": null,
+  "adaptive_iterations": 30
+}

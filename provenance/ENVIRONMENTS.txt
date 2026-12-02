@@ -1,0 +1,8 @@
+NUMERICAL ENVIRONMENTS
+Original manifests record Python3.11.13 and pandas3.1.0. They are preserved.
+Fresh budget study used Python3.12.14/pandas3.0.1/NumPy2.3.5; full protocol is
+experiments/budget/protocol_frozen.json. Original and fresh runtimes are not pooled.
+The root requirements file targets the fresh numerical stack for portable replay.
+Clean-install and replay results will be recorded here after executing checks.
+Notebook/plotting dependencies are optional and separate; the clean numerical
+check does not imply every interactive UI/plotting environment was tested.
