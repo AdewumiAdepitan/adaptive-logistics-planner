@@ -56,11 +56,23 @@ This local revision does not automatically update Overleaf.
    actions. Recovered11 generation-source files matching all three original
    group manifests. All17 previously audited implementation/test files unchanged.
    See audit/phase5. The read-only check works after extracting the article ZIP.
-   Full historical-run release packaging, dependency installation reproduction,
-   notebook/path review and data/code distribution terms remain pending.
-6. Final claims, references and layout: pending.
-   Reconcile introduction, methods, results, limitations and abstract with verified
-   evidence; compile main and supplement, inspect layout, and package for Overleaf.
+   Full historical-run release packaging and clean-environment checks are now
+   completed for public commit2c19d3d226346e549b55d02f180e7cd52ba83ecd.
+   The release copy has cleared notebook outputs, portable entry points, original
+   generation/current validation separation, and preserved Huawei MIT attribution.
+   User-approved MIT software licence and citation file are public. This does not
+   license the article/figures/text or reconstruct missing calibration traces.
+6. Final claims, references and layout: completed for current editorial scope.
+   Main Section8 and S8 cite the public repository and immutable computational
+   commit. Fresh GitHub clone passed4460 file hashes and original/budget record
+   checks. All23 bibliographic identities checked against primary metadata;
+   nineteen Crossref records match title/year/authors/volume/pages and four are
+   resolved with publisher/conference/arXiv/code sources. Huawei is explicitly
+   undated (n.d.); missing-year warning cleared. See audit/phase6.
+   Abstract/results/conclusions remain conditional best-found findings. Stronger
+   benchmarks, scale reruns, independent streams and ablations remain proposed.
+   Journal-specific formatting and author/submission requirements remain to be
+   checked once a destination is selected. No publication acceptance is implied.
 
 Prior review evidence (not a complete audit): 18 existing tests passed and 11
 source hashes matched one archived experiment manifest. No new performance
@@ -71,5 +83,5 @@ main16pages; supplement24pages after adding S8. The budget graph and summary are
 Results section; all ordinary tables use [H], with full-width blocks between
 two-column text segments. The phase4 build record preserves the earlier layout.
 No overfull boxes or
-undefined-reference warnings in either compile log. Existing bibliography warning:
-HuaweiBenchmark has no year; resolve source metadata during step 6.
+undefined-reference warnings in either compile log. The previous Huawei missing-
+year warning is resolved in step6 without inventing a publication year.

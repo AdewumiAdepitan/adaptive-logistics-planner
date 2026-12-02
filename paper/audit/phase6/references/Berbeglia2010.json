@@ -1,0 +1,75 @@
+{
+  "issue": "1",
+  "published-print": {
+    "date-parts": [
+      [
+        2010,
+        4
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ejor.2009.04.024",
+  "page": "8-15",
+  "title": [
+    "Dynamic pickup and delivery problems"
+  ],
+  "volume": "202",
+  "author": [
+    {
+      "given": "Gerardo",
+      "family": "Berbeglia",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jean-François",
+      "family": "Cordeau",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gilbert",
+      "family": "Laporte",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "European Journal of Operational Research"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2010,
+        4
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1016/j.ejor.2009.04.024",
+  "published": {
+    "date-parts": [
+      [
+        2010,
+        4
+      ]
+    ]
+  }
+}

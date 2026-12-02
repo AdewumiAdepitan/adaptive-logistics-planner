@@ -1,0 +1,57 @@
+PUBLIC REPOSITORY CITATION AND EDITORIAL CHECK - 2 December 2026
+
+Verified computational materials
+https://github.com/AdewumiAdepitan/adaptive-logistics-planner
+Commit2c19d3d226346e549b55d02f180e7cd52ba83ecd
+This is a computational snapshot, not a named release, DOI or accepted article.
+A fresh download from GitHub has exactly that HEAD and a clean working tree.
+The downloaded copy passed4460 release-file hashes, all original article-record
+checks and the60 frozen budget-record checks. No browser state/cookie is needed
+for these read-only reproduction entry points.
+
+Manuscript changes
+- Main Section8 now links to the public repository and immutable source commit.
+- Shared repository_snapshot.tex keeps the main/supplement targets consistent.
+- Supplement S8 and REPRODUCTION_GUIDE.txt use actual repository paths and
+  commands and report the completed clean-environment checks from provenance.
+- Original72 main runs,24 baseline repeats and the separate60-run budget study
+  remain distinguished. The two calibrations have metadata, not complete traces.
+- User-approved MIT scope and the separate scholarly-citation request are stated;
+  the article/figures/text are not relabelled as MIT software.
+- Later manuscript-only commits do not change the cited numerical snapshot.
+
+References
+Checked all23 bibliography entries' identity/metadata against primary sources.
+Nineteen DOI records match Crossref title/year, author-family order, volume and
+pages. Cai2025 is checked at its publisher; its Crossref404 is retained as a
+registry retrieval result and resolved in primary_source_review.json. Official
+conference PDF, arXiv author deposit and pinned Huawei source cover the three
+other non-journal/Crossref cases. No unverified publication year or DOI added.
+The undated Huawei reference now explicitly uses n.d., clearing the missing-year
+BibTeX warning. Original pinned revision/access note remains unchanged.
+The publisher abstract also supports the existing Ulmer sentence's delayed
+assignment, time buffer, bundling and uncertainty descriptions. This addresses
+that specific earlier reading-note caveat; no universal full-text audit claimed.
+Only factual bibliographic fields are retained from registry responses.
+
+Claims review
+Abstract/introduction/results/discussion/conclusion consistently identify best-
+found plans and original30-budget versus fresh-budget selection. Internal rules
+are not called verified industry practice, three seeds are not independent demand
+replication, and the infrastructure question remains only partially answered.
+Reference-scale assumptions, unequal search effort and driver-reserve assumptions
+remain explicit. No costs, global optimum or external superiority are inferred.
+No numerical solver source, input data or research result changed in this step.
+
+Remaining scope
+Journal-specific format/author requirements depend on the eventual destination.
+External/small-instance exact comparisons, independent streams, scale reruns and
+adaptive-learning ablations remain proposed research improvements. This editorial
+and reproducibility completion does not establish publication acceptance or
+replace those experiments. Historical phase1-5 reports retain their dated scope.
+
+Final document checks: main16pages, supplement24pages. MainSection8 and S8
+repository/snapshot PDF annotations verified. Revised main page14, references
+page16 and supplement pages23-24 visually inspected. No overfull boxes, undefined
+references or BibTeX warnings. Tables/figures remain in numerical source order.
+S8.4 begins together on page24. No numerical result changed.

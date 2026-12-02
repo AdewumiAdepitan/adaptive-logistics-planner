@@ -1,0 +1,71 @@
+{
+  "issue": "4",
+  "published-print": {
+    "date-parts": [
+      [
+        1964,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1287/opre.12.4.568",
+  "page": "568-581",
+  "title": [
+    "Scheduling of Vehicles from a Central Depot to a Number of Delivery Points"
+  ],
+  "volume": "12",
+  "author": [
+    {
+      "given": "G.",
+      "family": "Clarke",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Cooperative Wholesale Society, Manchester, England"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J. W.",
+      "family": "Wright",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Science and Technology, University of Manchester, England"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Operations Research"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1964,
+        8
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/opre.12.4.568",
+  "published": {
+    "date-parts": [
+      [
+        1964,
+        8
+      ]
+    ]
+  }
+}

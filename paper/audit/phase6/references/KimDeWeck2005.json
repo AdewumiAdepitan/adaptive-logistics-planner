@@ -1,0 +1,74 @@
+{
+  "issue": "2",
+  "published-print": {
+    "date-parts": [
+      [
+        2005,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1007/s00158-004-0465-1",
+  "page": "149-158",
+  "title": [
+    "Adaptive weighted-sum method for bi-objective optimization: Pareto front generation"
+  ],
+  "volume": "29",
+  "author": [
+    {
+      "given": "I.Y.",
+      "family": "Kim",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "O.L.",
+      "family": "de Weck",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2004,
+        9,
+        7
+      ]
+    ]
+  },
+  "container-title": [
+    "Structural and Multidisciplinary Optimization"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2004,
+        9,
+        7
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1007/s00158-004-0465-1",
+  "published": {
+    "date-parts": [
+      [
+        2004,
+        9,
+        7
+      ]
+    ]
+  }
+}

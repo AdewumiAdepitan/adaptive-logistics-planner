@@ -1,0 +1,71 @@
+{
+  "issue": "6",
+  "published-print": {
+    "date-parts": [
+      [
+        2004,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1287/opre.1040.0124",
+  "page": "977-987",
+  "title": [
+    "Scenario-Based Planning for Partially Dynamic Vehicle Routing with Stochastic Customers"
+  ],
+  "volume": "52",
+  "author": [
+    {
+      "given": "Russell W.",
+      "family": "Bent",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, Brown University, Box 1910, Providence, Rhode Island 02912"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pascal",
+      "family": "Van Hentenryck",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, Brown University, Box 1910, Providence, Rhode Island 02912"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Operations Research"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2004,
+        12
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/opre.1040.0124",
+  "published": {
+    "date-parts": [
+      [
+        2004,
+        12
+      ]
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "issue": "3",
+  "published-print": {
+    "date-parts": [
+      [
+        2012,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.1110.0400",
+  "page": "297-316",
+  "title": [
+    "Synchronization in Vehicle Routing—A Survey of VRPs with Multiple Synchronization Constraints"
+  ],
+  "volume": "46",
+  "author": [
+    {
+      "given": "Michael",
+      "family": "Drexl",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Chair of Logistics Management, Gutenberg School of Management and Economics, Johannes Gutenberg University Mainz, 55128 Mainz, Germany and Fraunhofer Centre for Applied Research on Supply Chain Services SCS, 90411 Nuremberg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2012,
+        8
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.1110.0400",
+  "published": {
+    "date-parts": [
+      [
+        2012,
+        8
+      ]
+    ]
+  }
+}

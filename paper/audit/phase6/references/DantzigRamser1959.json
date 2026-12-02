@@ -1,0 +1,71 @@
+{
+  "issue": "1",
+  "published-print": {
+    "date-parts": [
+      [
+        1959,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1287/mnsc.6.1.80",
+  "page": "80-91",
+  "title": [
+    "The Truck Dispatching Problem"
+  ],
+  "volume": "6",
+  "author": [
+    {
+      "given": "G. B.",
+      "family": "Dantzig",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "The RAND Corporation, Santa Monica, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J. H.",
+      "family": "Ramser",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Atlantic Refining Company, Philadelphia, Pennsylvania"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Management Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1959,
+        10
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/mnsc.6.1.80",
+  "published": {
+    "date-parts": [
+      [
+        1959,
+        10
+      ]
+    ]
+  }
+}

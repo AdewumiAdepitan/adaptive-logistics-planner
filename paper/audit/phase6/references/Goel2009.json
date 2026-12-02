@@ -1,0 +1,55 @@
+{
+  "issue": "1",
+  "published-print": {
+    "date-parts": [
+      [
+        2009,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.1070.0226",
+  "page": "17-26",
+  "title": [
+    "Vehicle Scheduling and Routing with Drivers' Working Hours"
+  ],
+  "volume": "43",
+  "author": [
+    {
+      "given": "Asvin",
+      "family": "Goel",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "MIT-Zaragoza International Logistics Program, Zaragoza Logistics Center, 50009 Zaragoza, Spain"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2009,
+        2
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.1070.0226",
+  "published": {
+    "date-parts": [
+      [
+        2009,
+        2
+      ]
+    ]
+  }
+}

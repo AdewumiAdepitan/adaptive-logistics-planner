@@ -1,0 +1,36 @@
+{
+  "review_date": "2026-12-02",
+  "Cai2025": {
+    "status": "verified_at_publisher",
+    "url": "https://www.jsjkx.com/EN/10.11896/jsjkx.231200132",
+    "volume_issue_pages": "52(1), 331-344, 2025",
+    "author_order": ["Junchuang Cai", "Qingling Zhu", "Qiuzhen Lin", "Jianqiang Li", "Zhong Ming"],
+    "note": "Crossref returned 404; the publisher's own record and issue list resolve bibliographic identity. This is not a missing-paper finding."
+  },
+  "Vancroonenburg2016": {
+    "status": "verified_in_official_conference_pdf",
+    "url": "https://www.patatconference.org/patat2016/files/proceedings/paper_29.pdf",
+    "pages": "371-383",
+    "year": "2016",
+    "note": "Title and all four authors match the conference PDF; no DOI is invented."
+  },
+  "Li2021": {
+    "status": "verified_at_author_deposit",
+    "url": "https://arxiv.org/abs/2105.12899",
+    "doi": "10.48550/arXiv.2105.12899",
+    "year": "2021",
+    "note": "Title and eight listed authors match; arXiv identifies the DOI as DataCite, so Crossref indexing is not required."
+  },
+  "HuaweiBenchmark": {
+    "status": "verified_pinned_code_source",
+    "url": "https://github.com/huawei-noah/xingtian/tree/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition",
+    "year_convention": "n.d.",
+    "note": "No publication year inferred from access/download dates. Pinned revision and original access date retained."
+  },
+  "Ulmer2021_support_check": {
+    "url": "https://pubsonline.informs.org/doi/10.1287/trsc.2020.1000",
+    "status": "current_literature_sentence_supported_by_publisher_abstract",
+    "scope": "Unknown orders, uncertain food-ready times, delayed assignment, time buffer and bundling; not a new whole-paper methodological audit."
+  },
+  "scope": "Nineteen other entries match Crossref title/year, author-family order, volume and pages. Bibliographic verification and targeted claim checking do not establish that every entire paper was independently reproduced or uniformly reviewed in full text."
+}

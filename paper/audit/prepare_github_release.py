@@ -28,7 +28,7 @@ def refresh_manifest():
            for p in sorted(DEST.rglob('*')) if p.is_file() and p.name!='RELEASE_MANIFEST.json'
            and not any(x in SKIP or x in {'replay_outputs','validation'} for x in p.relative_to(DEST).parts)
            and p.suffix!='.pyc'}
-    put('RELEASE_MANIFEST.json',json.dumps({'release_stage':'local review candidate; not published',
+    put('RELEASE_MANIFEST.json',json.dumps({'release_stage':'research review snapshot',
         'files':files,'note':'Checksums preserve recorded file bytes; not a proof of correctness.'},indent=2))
     return len(files)
 

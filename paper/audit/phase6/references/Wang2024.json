@@ -1,0 +1,75 @@
+{
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        5
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.cie.2024.110122",
+  "page": "110122",
+  "title": [
+    "An adaptive large neighborhood search for the multi-depot dynamic vehicle routing problem with time windows"
+  ],
+  "volume": "191",
+  "author": [
+    {
+      "given": "Sihan",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wei",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Min",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Computers &amp; Industrial Engineering"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        5
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1016/j.cie.2024.110122",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        5
+      ]
+    ]
+  },
+  "article-number": "110122"
+}

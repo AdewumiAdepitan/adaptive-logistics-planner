@@ -1,0 +1,110 @@
+{
+  "issue": "2",
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1007/s12293-024-00407-5",
+  "page": "203-217",
+  "title": [
+    "A memetic algorithm for a real-world dynamic pickup and delivery problem"
+  ],
+  "volume": "16",
+  "author": [
+    {
+      "given": "Ying",
+      "family": "Zhou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Lingjing",
+      "family": "Kong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Lijun",
+      "family": "Yan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yunxia",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Hui",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        30
+      ]
+    ]
+  },
+  "container-title": [
+    "Memetic Computing"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        30
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1007/s12293-024-00407-5",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        30
+      ]
+    ]
+  }
+}

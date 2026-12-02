@@ -1,0 +1,55 @@
+{
+  "issue": "2",
+  "published-print": {
+    "date-parts": [
+      [
+        1987,
+        4
+      ]
+    ]
+  },
+  "DOI": "10.1287/opre.35.2.254",
+  "page": "254-265",
+  "title": [
+    "Algorithms for the Vehicle Routing and Scheduling Problems with Time Window Constraints"
+  ],
+  "volume": "35",
+  "author": [
+    {
+      "given": "Marius M.",
+      "family": "Solomon",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Northeastern University, Boston, Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Operations Research"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1987,
+        4
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/opre.35.2.254",
+  "published": {
+    "date-parts": [
+      [
+        1987,
+        4
+      ]
+    ]
+  }
+}

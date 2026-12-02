@@ -55,7 +55,7 @@ For an adaptive original replay, add `--method adaptive --seed 47`; select `--gr
 
 ## Read and build the paper
 
-Open `paper/main.pdf` and `paper/supplement.pdf`. For Overleaf, upload the separate `Article_Revision_Current.zip`, or use the files inside `paper/`, and select `main.tex`. `supplement.tex` is a separate document. The manuscript currently describes local review materials; a real repository URL and immutable release/commit will replace that statement after publication of this repository. Remaining reference/claims review is recorded in the paper checklist.
+Open `paper/main.pdf` and `paper/supplement.pdf`. For Overleaf, upload the separate `Article_Revision_Current.zip`, or use the files inside `paper/`, and select `main.tex`. `supplement.tex` is a separate document. Main Section8 and Supplement S8 link to this repository and its reviewed [computational snapshot](https://github.com/AdewumiAdepitan/adaptive-logistics-planner/tree/2c19d3d226346e549b55d02f180e7cd52ba83ecd) (commit `2c19d3d`). Later manuscript/documentation commits preserve that fixed numerical reference. The bibliography/editorial review is recorded in `paper/audit/phase6`; journal-specific requirements and stronger comparative experiments remain separate.
 
 ## Interpretation and limits
 

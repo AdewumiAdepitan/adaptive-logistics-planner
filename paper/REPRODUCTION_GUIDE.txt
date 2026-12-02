@@ -1,5 +1,20 @@
 REVIEWER GUIDE - 2 December 2026
 
+PUBLIC COMPUTATIONAL SNAPSHOT
+Repository: https://github.com/AdewumiAdepitan/adaptive-logistics-planner
+Reviewed commit: 2c19d3d226346e549b55d02f180e7cd52ba83ecd
+Snapshot: https://github.com/AdewumiAdepitan/adaptive-logistics-planner/tree/2c19d3d226346e549b55d02f180e7cd52ba83ecd
+This identifies the computational materials. Later manuscript/documentation
+commits do not silently replace the reviewed numerical source and records.
+Clone the repository, then check out that commit to inspect the exact snapshot.
+From its root, use a Python3.12 virtual environment and:
+    python -m pip install -r requirements.txt
+    python tools/verify_release.py --records
+    python -m unittest discover -s planner/tests -v
+    python tools/review_archive.py validate
+These are the GitHub layout commands; commands for the standalone article and
+planner ZIPs below intentionally use different relative paths.
+
 READ THE PAPER
 Upload Article_Revision_Current.zip to Overleaf and build main.tex.
 Build supplement.tex separately for expanded formulation, algorithms, original
@@ -78,18 +93,33 @@ Earlier development values 986.3/123.68333333333332 in model_settings.json are
 not normalization defaults read by the current workflow. Use explicit saved
 requests or automatic conventional calibration when scales are null.
 The original manifests record Python3.11.13/pandas3.1.0; fresh runs record
-Python3.12.14/pandas3.0.1/NumPy2.3.5. Dependency metadata is reported as recorded;
-an environment lock/fresh installation for original reproduction remains a
-release check. Original timing hardware is not documented; do not infer it
-from the fresh experiment's hardware record.
+Python3.12.14/pandas3.0.1/NumPy2.3.5. The public snapshot's clean-environment
+checks installed the latter numerical stack, with transitive versions locked
+in provenance/requirements-verified-windows-py312.txt. All54 permanent tests and
+validation of96 original saved plans passed. Three original-generation replays
+(current/equal/reversal, Site71/equal/adaptive47, Site04/distance/adaptive29), plus
+the budget equal/conventional control, match all four metrics within4e-13.
+The regeneration tool reproduces the six supplied prepared tables' values.
+These are release checks, not new research replications or recreated historical
+runtime measurements. The original Python3.11 environment was not reinstalled.
+Original timing hardware is not documented; do not infer it from fresh hardware.
 
 PUBLIC REPOSITORY STATUS
-No public GitHub URL or release exists in this article yet. Repository preparation
-comes next: consolidate all original execution files and generation source,
-verify a clean extraction/run, inspect notebook outputs and local paths, confirm
-third-party data terms, and choose a code licence with the authors. Add the real
-repository URL and immutable release/commit only after they exist. Never cite a
-placeholder or claim that local packages are already publicly available.
+The repository and computational snapshot above are public. A fresh download
+from GitHub passed all4460 release-file hashes, the article record check and the
+60-run frozen-budget record checks. This is a commit snapshot, not a DOI or
+claim of an accepted article. No separate named GitHub release is asserted.
+The archive includes96 original method executions; two original calibration
+settings/durations survive as metadata, not complete calibration execution traces.
+Notebook outputs/execution counts were cleared in the release copy. Frozen
+provenance retains historical local paths as records; portable entry points use
+paths relative to the repository. Older prototypes are excluded.
+The group's original software is MIT-licensed. CITATION.cff requests research
+citation separately from MIT's notice-preservation condition. Third-party Huawei
+MIT notice/download provenance are retained. Article and scholarly figures/text
+are separate from the software licence; see LICENSING.txt in the repository.
+Numerical environment checks do not establish that every notebook/plotting UI
+or operating system has been tested. Read the repository's optional dependencies.
 
 REMAINING RESEARCH SCOPE
 External/small exact comparisons, independent demand streams, lateness-scale

@@ -1,0 +1,22 @@
+{
+  "entries": 23,
+  "matched": 19,
+  "needs_review": [
+    {
+      "key": "Cai2025",
+      "doi": "10.11896/jsjkx.231200132",
+      "article_title": "Decomposition-based Multi-objective Evolutionary Algorithm for Industrial Dynamic Pickup and Delivery Problems",
+      "article_year": "2025",
+      "status": "retrieval_failed",
+      "error": "HTTP Error 404: Not Found",
+      "registry_url": "https://api.crossref.org/works/10.11896%2Fjsjkx.231200132"
+    }
+  ],
+  "separate_primary_sources": [
+    "Vancroonenburg2016",
+    "HuaweiBenchmark",
+    "Li2021"
+  ],
+  "metadata_field_differences": [],
+  "scope": "Bibliographic identity/title/year check; authors/volume/pages are recorded for manual comparison. Not a full-text support audit."
+}

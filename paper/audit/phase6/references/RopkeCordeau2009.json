@@ -1,0 +1,71 @@
+{
+  "issue": "3",
+  "published-print": {
+    "date-parts": [
+      [
+        2009,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.1090.0272",
+  "page": "267-286",
+  "title": [
+    "Branch and Cut and Price for the Pickup and Delivery Problem with Time Windows"
+  ],
+  "volume": "43",
+  "author": [
+    {
+      "given": "Stefan",
+      "family": "Ropke",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Transport, Technical University of Denmark, 2800 Kgs. Lyngby, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jean-François",
+      "family": "Cordeau",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "HEC Montréal, 3000, chemin de la Côte-Sainte-Catherine, Montréal H3T 2A7, Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2009,
+        8
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.1090.0272",
+  "published": {
+    "date-parts": [
+      [
+        2009,
+        8
+      ]
+    ]
+  }
+}

@@ -5,10 +5,10 @@
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[{Huawei Noah's Ark Lab}()]{HuaweiBenchmark}
+\bibitem[{Huawei Noah's Ark Lab}(n.d.)]{HuaweiBenchmark}
 {Huawei Noah's Ark Lab}.
 \newblock {Xingtian}: Dynamic pickup-and-delivery benchmark and simulator.
-\newblock \url{https://github.com/huawei-noah/xingtian}.
+\newblock \url{https://github.com/huawei-noah/xingtian}, n.d.
 \newblock Source revision e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04,
   simulator/dpdp\_competition. Accessed November 8, 2026.
 

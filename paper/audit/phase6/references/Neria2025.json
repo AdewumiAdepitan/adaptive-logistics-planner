@@ -1,0 +1,111 @@
+{
+  "issue": "2",
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        3
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.2024.0510",
+  "page": "433-450",
+  "title": [
+    "The Restaurant Meal Delivery Problem with Ghost Kitchens"
+  ],
+  "volume": "59",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-7089-7210",
+      "authenticated-orcid": false,
+      "given": "Gal",
+      "family": "Neria",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Industrial Engineering, Iby and Aladar Fleischman Faculty of Engineering, Tel Aviv University, Tel Aviv 6997801, Israel"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0298-275X",
+      "authenticated-orcid": false,
+      "given": "Florentin D.",
+      "family": "Hildebrandt",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Otto-von-Guericke-Universität Magdeburg, 39106 Magdeburg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6931-8058",
+      "authenticated-orcid": false,
+      "given": "Michal",
+      "family": "Tzur",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Industrial Engineering, Iby and Aladar Fleischman Faculty of Engineering, Tel Aviv University, Tel Aviv 6997801, Israel"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2499-6570",
+      "authenticated-orcid": false,
+      "given": "Marlin W.",
+      "family": "Ulmer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Otto-von-Guericke-Universität Magdeburg, 39106 Magdeburg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        3
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.2024.0510",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        3
+      ]
+    ]
+  }
+}

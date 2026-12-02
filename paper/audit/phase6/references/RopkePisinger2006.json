@@ -1,0 +1,71 @@
+{
+  "issue": "4",
+  "published-print": {
+    "date-parts": [
+      [
+        2006,
+        11
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.1050.0135",
+  "page": "455-472",
+  "title": [
+    "An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows"
+  ],
+  "volume": "40",
+  "author": [
+    {
+      "given": "Stefan",
+      "family": "Ropke",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "DIKU, University of Copenhagen, Universitetsparken 1, DK-2100 Copenhagen, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Pisinger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "DIKU, University of Copenhagen, Universitetsparken 1, DK-2100 Copenhagen, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2006,
+        11
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.1050.0135",
+  "published": {
+    "date-parts": [
+      [
+        2006,
+        11
+      ]
+    ]
+  }
+}

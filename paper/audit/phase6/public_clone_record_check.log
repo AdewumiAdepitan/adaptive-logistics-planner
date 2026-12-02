@@ -1,0 +1,32 @@
+{
+  "original_executions": 72,
+  "main_result_rows_matched": 72,
+  "supplement_result_rows_matched": 72,
+  "original_score_max_error": 1.1102230246251565e-16,
+  "selected_original_plans": 12,
+  "nonzero_assignments": 612,
+  "handling_actions": 2280,
+  "budget_runs": 60,
+  "actual_budget_selections_checked": 4,
+  "formulation_labels_mapped": 41,
+  "budget_mean_table_cells_checked": 16,
+  "fresh_selected_assignments": 204,
+  "recovered_generation_source_files_verified": 11,
+  "main_tables_and_figures_indexed": 15,
+  "new_optimization_runs": 0,
+  "status": "PASS",
+  "scope": "Record, score, table and selected assignment/stack reconciliation; not a full schedule-validator rerun or optimality proof."
+}
+{
+  "verified": true,
+  "frozen_files": 45,
+  "completed_runs_verified": 60,
+  "meaning": "Integrity checks; not a proof of optimality"
+}
+{
+  "status": "PASS",
+  "release_files_verified": 4460,
+  "records_checked": true,
+  "new_optimization_runs": 0
+}
+

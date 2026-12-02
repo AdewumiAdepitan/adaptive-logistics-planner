@@ -1,0 +1,109 @@
+{
+  "issue": "1",
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1287/trsc.2020.1000",
+  "page": "75-100",
+  "title": [
+    "The Restaurant Meal Delivery Problem: Dynamic Pickup and Delivery with Deadlines and Random Ready Times"
+  ],
+  "volume": "55",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2499-6570",
+      "authenticated-orcid": false,
+      "given": "Marlin W.",
+      "family": "Ulmer",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Carl-Friedrich-Gauß-Fakultät, Technische Universität Braunschweig, Braunschweig, Germany 38106;"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6080-6191",
+      "authenticated-orcid": false,
+      "given": "Barrett W.",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Tippie College of Business, University of Iowa, Iowa City, Iowa 52242"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9927-687X",
+      "authenticated-orcid": false,
+      "given": "Ann Melissa",
+      "family": "Campbell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Tippie College of Business, University of Iowa, Iowa City, Iowa 52242"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicholas",
+      "family": "Woyak",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Tippie College of Business, University of Iowa, Iowa City, Iowa 52242"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Transportation Science"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1287/trsc.2020.1000",
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  }
+}

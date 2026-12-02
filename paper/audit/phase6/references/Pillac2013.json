@@ -1,0 +1,87 @@
+{
+  "issue": "1",
+  "published-print": {
+    "date-parts": [
+      [
+        2013,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ejor.2012.08.015",
+  "page": "1-11",
+  "title": [
+    "A review of dynamic vehicle routing problems"
+  ],
+  "volume": "225",
+  "author": [
+    {
+      "given": "Victor",
+      "family": "Pillac",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michel",
+      "family": "Gendreau",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christelle",
+      "family": "Guéret",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrés L.",
+      "family": "Medaglia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "European Journal of Operational Research"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2013,
+        2
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1016/j.ejor.2012.08.015",
+  "published": {
+    "date-parts": [
+      [
+        2013,
+        2
+      ]
+    ]
+  }
+}

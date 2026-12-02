@@ -1,0 +1,21 @@
+{
+  "main": {
+    "pages": 16,
+    "repository_link": true,
+    "immutable_commit_link": true,
+    "bibtex_warnings": false
+  },
+  "supplement": {
+    "pages": 24,
+    "repository_link": true,
+    "immutable_commit_link": true,
+    "bibtex_warnings": false
+  },
+  "reviewed_computational_commit": "2c19d3d226346e549b55d02f180e7cd52ba83ecd",
+  "github_clone_record_check": {
+    "release_files_verified": 4460,
+    "article_records": "PASS",
+    "budget_runs_verified": 60,
+    "note": "Results of tools/verify_release.py --records run on the fresh public clone; no new optimization."
+  }
+}
