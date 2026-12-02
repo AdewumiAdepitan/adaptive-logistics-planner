@@ -1,0 +1,11 @@
+HUAWEI BENCHMARK ATTRIBUTION
+
+Prepared example data in data/ are derived from the Huawei Xingtian benchmark,
+revision e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04, simulator/dpdp_competition.
+Source: https://github.com/huawei-noah/xingtian
+The upstream MIT notice is preserved verbatim in third_party/huawei/LICENSE.
+The main research repository also provides the pinned raw subset, conversion
+tool and download hashes. Prepared inputs convert clock/handling units, expand
+orders into items and apply the recorded Random(0) initial-location rule.
+This developed planner is separate from the official upstream simulator.
+The upstream notice does not transfer ownership of the group's original code.

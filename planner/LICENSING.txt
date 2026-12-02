@@ -1,0 +1,21 @@
+LICENSING SCOPE - 2 December 2026
+
+The group's original software code and its software-use documentation are
+distributed under the unmodified MIT licence in LICENSE. Copyright is credited
+to Adewumi Augustine Adepitan, Mohammad Tashin, and Sumitro Barua.
+Copies or substantial portions must preserve the copyright and permission notice.
+MIT permits reuse, modification, redistribution and commercial use. It does not
+require an academic citation, approval of adaptations, or author endorsement.
+
+For research use, please also cite the software using CITATION.cff and cite the
+associated article when published. This citation request adds no licence condition.
+The article, supplementary manuscript, presentation, their figures and scholarly
+text are separate works and are not covered by this software licence. Frozen
+experiment records and input data retain their recorded provenance; this notice
+does not grant rights beyond those held by their respective creators.
+
+Third-party benchmark material retains the upstream MIT notice verbatim in
+third_party/huawei/LICENSE. See THIRD_PARTY_NOTICES.txt. That notice does not
+assign ownership of the group's code to Huawei. Historical source snapshots keep
+their original bytes; this repository-level software licence supplies the group's
+licensing notice without rewriting preserved source/experiment manifests.

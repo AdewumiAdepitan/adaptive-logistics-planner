@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "original_code_license": "MIT",
+  "authors": [
+    "Adewumi Augustine Adepitan",
+    "Mohammad Tashin",
+    "Sumitro Barua"
+  ],
+  "citation_file": "CITATION.cff",
+  "academic_citation": "requested separately; not an MIT condition",
+  "standard_mit_permission_disclaimer_text_unchanged": true,
+  "upstream_notice_unchanged": true,
+  "previously_audited_source_and_test_files_unchanged": 17,
+  "article_included_in_software_license": false
+}

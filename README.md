@@ -1,6 +1,6 @@
 # Adaptive Logistics Planner
 
-Research code and evidence for **Development of an Adaptive Optimization Framework for Delivery Routing and Capacity Planning**. This is a local release candidate; no public URL or publication acceptance is asserted.
+Research code and evidence for **Development of an Adaptive Optimization Framework for Delivery Routing and Capacity Planning**. This repository contains the research review snapshot; publication acceptance is not asserted.
 
 The planner compares conventional dispatch, same-pickup consolidation, standard reversal and adaptive search. It minimizes a weighted normalized combination of distance, mean order fulfilment and mean lateness under the stated loading, dock and driver rules. Optional additions are entered scenarios at existing facilities; the code does not optimize purchase budgets or investment locations.
 
@@ -65,4 +65,8 @@ The budget study independently reruns10/30/60/120 limits on the same current-res
 
 ## Authorship and licensing
 
-Authorship is recorded in the manuscript. The group's original-code licence is undecided; see `LICENSING.txt`. Huawei benchmark material retains its MIT notice and attribution in `THIRD_PARTY_NOTICES.txt`. The upstream licence does not transfer ownership of your original framework to Huawei or license the article itself.
+The group's original software is released under the [MIT licence](LICENSE), with copyright credited to **Adewumi Augustine Adepitan, Mohammad Tashin, and Sumitro Barua**. Copies and substantial portions must retain the copyright and permission notice. MIT allows modification, redistribution and commercial use; academic citation is requested separately rather than imposed as an additional licence condition.
+
+If you use the software in research, please cite this repository using [CITATION.cff](CITATION.cff), and cite the associated article when it is published. GitHub's “Cite this repository” feature provides citation formats from that file.
+
+See [LICENSING.txt](LICENSING.txt) for scope. The software licence does not cover the separate article, presentation or scholarly figures/text. Huawei benchmark material retains its own MIT notice and attribution in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and `third_party/huawei/LICENSE`.

@@ -94,18 +94,8 @@ if __name__=='__main__':
     put('requirements-notebook.txt','-r requirements.txt\nmatplotlib==3.11.2\nipykernel==6.30.1\nnbformat==5.10.4\nnbclient==0.10.2\n')
     put('.gitignore','__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.ipynb_checkpoints/\n/planner/runs/\n/planner/validation/\n/replay_outputs/\n*.synctex.gz\n.DS_Store\nThumbs.db\n')
     put('.gitattributes','* -text\n# Preserve archived bytes and checksums across platforms.\n')
-    put('LICENSING.txt','''LICENSING STATUS
-
-No open-source licence has yet been selected for the group's original code.
-Public visibility is not an additional reuse licence. Do not describe this whole
-repository as MIT-licensed until the authors select that licence.
-The article and presentation are separate scholarly works; no additional licence
-for them is granted by this file. Authors should confirm publication terms.
-
-Third-party benchmark material retains the upstream MIT notice verbatim in
-third_party/huawei/LICENSE. This does not assign ownership of the group's code
-to Huawei or extend that notice to original scholarly text.
-''')
+    for name in ['LICENSE','CITATION.cff','LICENSING.txt']:
+        put(name,(PLANNER/name).read_text(encoding='utf-8'))
     put('THIRD_PARTY_NOTICES.txt','''HUAWEI XINGTIAN BENCHMARK
 Source: https://github.com/huawei-noah/xingtian
 Pinned revision: e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04
@@ -127,7 +117,7 @@ No third-party Python distributions are vendored; install them separately.
 ''')
     put('README.md','''# Adaptive Logistics Planner
 
-Research code and evidence for **Development of an Adaptive Optimization Framework for Delivery Routing and Capacity Planning**. This is a local release candidate; no public URL or publication acceptance is asserted.
+Research code and evidence for **Development of an Adaptive Optimization Framework for Delivery Routing and Capacity Planning**. This is a research review snapshot; publication acceptance is not asserted.
 
 The planner compares conventional dispatch, same-pickup consolidation, standard reversal and adaptive search. It minimizes a weighted normalized combination of distance, mean order fulfilment and mean lateness under the stated loading, dock and driver rules. Optional additions are entered scenarios at existing facilities; the code does not optimize purchase budgets or investment locations.
 
@@ -192,7 +182,7 @@ The budget study independently reruns10/30/60/120 limits on the same current-res
 
 ## Authorship and licensing
 
-Authorship is recorded in the manuscript. The group's original-code licence is undecided; see `LICENSING.txt`. Huawei benchmark material retains its MIT notice and attribution in `THIRD_PARTY_NOTICES.txt`. The upstream licence does not transfer ownership of your original framework to Huawei or license the article itself.
+The group's original software is MIT-licensed with copyright credited to Adewumi Augustine Adepitan, Mohammad Tashin, and Sumitro Barua. Preserve the copyright and permission notice. For research use, please cite the repository using CITATION.cff and the associated article when published. Academic citation is a request, not an additional MIT condition. The article/presentation and scholarly figures/text remain separate; see LICENSING.txt. Huawei benchmark material retains its own MIT notice in THIRD_PARTY_NOTICES.txt and third_party/huawei/LICENSE.
 ''')
     put('provenance/ENVIRONMENTS.txt','''NUMERICAL ENVIRONMENTS
 Original manifests record Python3.11.13 and pandas3.1.0. They are preserved.

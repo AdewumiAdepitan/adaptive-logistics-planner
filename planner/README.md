@@ -106,3 +106,7 @@ The output has a separate best-plan recommendation for each preference. **Do not
 Grouped runs save `best_by_preference.csv`, aggregate fresh/retained tables and a grouped request/manifest. Child folders `e`, `d`, `f`, `l` hold complete per-preference requests, schedules, checks and figures. `company.run_saved_request(...)` handles both grouped and single-preference requests. Replaying a grouped upgrade without live baseline objects rebuilds its original baselines before evaluating additions.
 
 Programmatic all-four use: `company.run_company_baseline(data_folder, objective_preference="all")`. A headless notebook can replace the selector with `OBJECTIVE_PREFERENCE = "all"` or one supported preference key.
+
+## Licence and research citation
+
+The group's original software is MIT-licensed; see LICENSE and LICENSING.txt. Preserve its copyright and permission notice. For research use, please cite all three authors using CITATION.cff; academic citation is requested separately from the MIT conditions. The article and scholarly figures/text are separate works. Huawei benchmark material retains its own MIT notice in third_party/huawei/LICENSE.

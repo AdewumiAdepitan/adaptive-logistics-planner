@@ -2,6 +2,7 @@
   "package": "Company Logistics Planner",
   "version": "1.2.1-service-validation",
   "files": {
+    "CITATION.cff": "a372e7b8bfa260255aba257d68994175c74ba58c0c92eb8ced0b5bed27622008",
     "company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e",
     "csv_templates\\factories.csv": "e25e02b575fdc994d0f01816793cfab198c0383b617b88526a956d5f91e29f05",
     "csv_templates\\initial_vehicle_states.csv": "71a3962d437fd5c62737c8945a6c686246b0852ffeb25cecd3da9a5c345abce3",
@@ -25,9 +26,11 @@
     "engine\\standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121",
     "examples\\company_baseline.json": "c4b48b73eebebd8e0392b52e467c5dd8bdbbe2d3f70800f009f483c08ca9156c",
     "examples\\site01_vehicle.json": "b9d4e39dd2c441d5133f5ba84bfa2aa785b2e5fdb3771876ed3740ce458b0d70",
+    "LICENSE": "706e5a3f7251d22c9f870c6ae92c42bf855a54582854ac937fe29d06000174aa",
+    "LICENSING.txt": "a2aeb47eb619bc8cdd8a88f6bc00c9a78e9c1cd8c52001e541c5cc83e8bfe137",
     "model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
     "planner.py": "43105fb624817c9bfa479dce8fdddb0cf64c155e8c38650d58b711be9d945c33",
-    "README.md": "12ec7edfa1b8e1173d0cea34c6fd5566e2dc43282fe588dfd31df8c0480266da",
+    "README.md": "0c4c5f5bdf842b5f6c57597dba3f339bc13727091eda5490c8dd71fab68ec9f9",
     "requirements.txt": "4a8e74886925d3eec05d02f237348a153c8fb46c62b40dd9a50312c5997ca6ff",
     "Reusable_Logistics_Planner.ipynb": "ebcbd245a3abc25a55afe0f89d774f22b571640ffdc64bdd6bd38cd45704eb61",
     "routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
@@ -39,6 +42,8 @@
     "tests\\test_preferences.py": "c66f16f3f2b33cdcae2e89bc82ecd6cf799ac99edd25134b1ec7a08089f0de2d",
     "tests\\test_schedule_integrity.py": "5bee979da00123e96a63e1937e0b677d5fa2a6b13f1abbf387b73c9d9dd5008a",
     "tests\\test_service_binding.py": "08cd055ce4f931c04f2ed3faba01809e6b4d29133e0d54950a706967390dd600",
+    "third_party\\huawei\\LICENSE": "0e22402cd7773414c9be2d5e382dcd47b831a05c25be346f9b7ec92ed3fb11e5",
+    "THIRD_PARTY_NOTICES.txt": "3c078547192bc5a7fdfe2413b931fb43f82b19d272845017f5ef0b02e11e9718",
     "VALIDATION.md": "eaf8865649750a7fc693b33cb2b60080869bd8c77a4a95b3b635d9776e6a1703"
   }
 }
