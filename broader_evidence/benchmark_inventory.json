@@ -1,0 +1,528 @@
+{
+  "instances": [
+    {
+      "instance": 1,
+      "file": "50_1.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 11,
+      "sha256": "585c8060ddaaf6ae09ef473ea7524e17bcc2cf1393105f26e035a079026e3149"
+    },
+    {
+      "instance": 2,
+      "file": "50_2.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 16,
+      "sha256": "821e18a3388d0e93b79f6b2c8a6158a84a9ae443c289546cda58120a93b889e1"
+    },
+    {
+      "instance": 3,
+      "file": "50_3.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 15,
+      "sha256": "4cf3b10bf5c198cbdfb1a4169948e56d51f4d502299a26584e26b4aee17ce03d"
+    },
+    {
+      "instance": 4,
+      "file": "50_4.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 14,
+      "sha256": "7aa498dc8d9ccfc203fe4f15a07868efb7eaba9e402b88fa7ae5fea39fa7beda"
+    },
+    {
+      "instance": 5,
+      "file": "50_5.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 14,
+      "sha256": "8dea81615c650af39ea9e0eb179448b3ede9e935c854847584c85844221eb172"
+    },
+    {
+      "instance": 6,
+      "file": "50_6.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 12,
+      "sha256": "d2460f831de4f10242d7e7c93ac89f8a307d1643ed3299633723172ef28192a3"
+    },
+    {
+      "instance": 7,
+      "file": "50_7.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 15,
+      "sha256": "f70c68ef4a95d393e469886820ae9db05e81329c7615788d7a730d88fefa94db"
+    },
+    {
+      "instance": 8,
+      "file": "50_8.csv",
+      "orders": 50,
+      "vehicles": 5,
+      "endpoint_facilities": 15,
+      "sha256": "23c41b4e71c5c819d8997e7cbaa256d0a48e6c40c33232c5e677f030a503f9b0"
+    },
+    {
+      "instance": 9,
+      "file": "100_1.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 17,
+      "sha256": "6e7225d59b26f955166591beebf575a8fd97e10fd719a0762a851a393cda1962"
+    },
+    {
+      "instance": 10,
+      "file": "100_2.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 16,
+      "sha256": "afe4fb32865d95056a90ef8b9aad4c137cf7bc1aa76f701a78274091704e025c"
+    },
+    {
+      "instance": 11,
+      "file": "100_3.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 17,
+      "sha256": "f7d542341f13a89d80c02706d29c23b7485db5cb8df0ded7d6fdfdaf63042d78"
+    },
+    {
+      "instance": 12,
+      "file": "100_4.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 14,
+      "sha256": "6bd1b2c093e4adab410f4513dc33563c4aaebbc62f116e574c904c6e7067950b"
+    },
+    {
+      "instance": 13,
+      "file": "100_5.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 14,
+      "sha256": "efe90a6c4b6079f9c2c633fd4c153d526abd16f3d2b06968b9ff5c10a02cd697"
+    },
+    {
+      "instance": 14,
+      "file": "100_6.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 16,
+      "sha256": "37918adaa94d044fe25ad23246a4c15a9ce3e0a5332f60b6ec6d0e0af48636fd"
+    },
+    {
+      "instance": 15,
+      "file": "100_7.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 18,
+      "sha256": "a064627de2e593597e8f1513591f65a4ad18477eb3e7d51c38ec334e03ec1d00"
+    },
+    {
+      "instance": 16,
+      "file": "100_8.csv",
+      "orders": 100,
+      "vehicles": 5,
+      "endpoint_facilities": 12,
+      "sha256": "85ddb684ceb321c13c828927a42332931bb179ffb76d201f379ff42f0c5c2d30"
+    },
+    {
+      "instance": 17,
+      "file": "300_1.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 21,
+      "sha256": "a018b581bb39d4376872e4613414591cc81914db3056d4a050fa54e2237bdc8c"
+    },
+    {
+      "instance": 18,
+      "file": "300_2.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 18,
+      "sha256": "64edd814aec4a57d631eeeb627ec85e22f62cba5496999c4405865b2b8946ee9"
+    },
+    {
+      "instance": 19,
+      "file": "300_3.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 18,
+      "sha256": "16be1ef874c1929094c2c0d5e3b712fcd0850ffc89ccffedec4fa914ad58bac9"
+    },
+    {
+      "instance": 20,
+      "file": "300_4.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 18,
+      "sha256": "de7d2c9747f700f9f9fe1eece53ca844736eaea02fd530ae2cdb1498ad14df58"
+    },
+    {
+      "instance": 21,
+      "file": "300_5.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 18,
+      "sha256": "f99e9edc30954ffbb336b0843423aaf2c136ce637ab6e0fbc00ba2a099415353"
+    },
+    {
+      "instance": 22,
+      "file": "300_6.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 16,
+      "sha256": "ae8ad0774f987706166d60368cbb6317722235de98c5aaf4b8f0712a1fd4e1c4"
+    },
+    {
+      "instance": 23,
+      "file": "300_7.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 20,
+      "sha256": "8ed4f1daa540020b164a17467399e2f40a1670021226e5924d418d20facb0bc3"
+    },
+    {
+      "instance": 24,
+      "file": "300_8.csv",
+      "orders": 300,
+      "vehicles": 20,
+      "endpoint_facilities": 20,
+      "sha256": "888f81a54f5fdd5c45097898961b7dd2941e1bd7be157d71cb6fd41e21e6697b"
+    },
+    {
+      "instance": 25,
+      "file": "500_1.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 20,
+      "sha256": "0918b10d34d5befd800ca85e69e3463c308ba7bd906d0f155c852de02c091b21"
+    },
+    {
+      "instance": 26,
+      "file": "500_2.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 20,
+      "sha256": "d0f4b9b182bf3c0f2abb17650a7c8d794abb4fdd90a7f276bc28a8f1d77f23f8"
+    },
+    {
+      "instance": 27,
+      "file": "500_3.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 20,
+      "sha256": "8b742f9721540ac08b7c1bb83390ec22702e80e2dc9e5410ddb62d550f389377"
+    },
+    {
+      "instance": 28,
+      "file": "500_4.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 22,
+      "sha256": "33e086aa834fa5ef3f58c28ceeb58b28874a7f2bf1e9af096fe5537f565cc7ed"
+    },
+    {
+      "instance": 29,
+      "file": "500_5.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 22,
+      "sha256": "ff644f8f44134d5a092faa5aa2f9f0ea24980839e3a3d5171a60c5def059fbe0"
+    },
+    {
+      "instance": 30,
+      "file": "500_6.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 19,
+      "sha256": "34abbe22ca7e755b7b9f2c541c1532f962b5aff237f7aa8a08f6ef4a7c2735fc"
+    },
+    {
+      "instance": 31,
+      "file": "500_7.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 19,
+      "sha256": "84a9b96676b68337724b83f82425bc9616f3632b6b18c45166a90aa8c0d8447c"
+    },
+    {
+      "instance": 32,
+      "file": "500_8.csv",
+      "orders": 500,
+      "vehicles": 20,
+      "endpoint_facilities": 19,
+      "sha256": "075e0bc13af8f7ce6ebf65ee1d19358daddfcb71de6bad03dee09356ae64c133"
+    },
+    {
+      "instance": 33,
+      "file": "1000_1.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 21,
+      "sha256": "b36c1ac6d34458c780085bf58a7cd222768d9c486fe0459098c940d1d9a89153"
+    },
+    {
+      "instance": 34,
+      "file": "1000_2.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 21,
+      "sha256": "181c5089159235aa23bb0907170937951c0d81a9d822c5000010d07c412326fe"
+    },
+    {
+      "instance": 35,
+      "file": "1000_3.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 22,
+      "sha256": "6a145a4d2bba155e39c9067c04fca0bb4fbfdbf944d985e24547d15c529fc9a9"
+    },
+    {
+      "instance": 36,
+      "file": "1000_4.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 23,
+      "sha256": "6142e9b36858e3dd5abda8deccd66012c03da2cd06ce32b987bbd7965cc310b6"
+    },
+    {
+      "instance": 37,
+      "file": "1000_5.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 20,
+      "sha256": "48142e92d02558341829bc52529334b4adf666b5a0b0522f93b9a4674582daf1"
+    },
+    {
+      "instance": 38,
+      "file": "1000_6.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 20,
+      "sha256": "96dd2cebc7ca8c6bf30b0b45aba1ecf9193e9710b7cbb153fa2b29d951e7ab87"
+    },
+    {
+      "instance": 39,
+      "file": "1000_7.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 21,
+      "sha256": "fa2ecc485ca40ea60657a01037bba145940f0eb4149dbcdc5452a8fe7cc94bed"
+    },
+    {
+      "instance": 40,
+      "file": "1000_8.csv",
+      "orders": 1000,
+      "vehicles": 50,
+      "endpoint_facilities": 22,
+      "sha256": "99384d1a8a067359a37fee4f80cb14d06c3f9c3847480e6a8c5ae662380215c6"
+    },
+    {
+      "instance": 41,
+      "file": "2000_1.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 24,
+      "sha256": "8bbb7fa1c265a9fb2d50de3f590faba2eb8b3a1a95fc9b3f415d8d5958de97f0"
+    },
+    {
+      "instance": 42,
+      "file": "2000_2.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 23,
+      "sha256": "2e71c91c0a27cbd0ac026eb0ffa88b98856e99a2979dc5fe8cb2b48262d99dc5"
+    },
+    {
+      "instance": 43,
+      "file": "2000_3.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 24,
+      "sha256": "845a5a999603b34eeb3be481db6849d613a8d106ab1d31eb092e3dd6a299ae8c"
+    },
+    {
+      "instance": 44,
+      "file": "2000_4.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 24,
+      "sha256": "98cc437f3855362cbbe65594836bf57ec443b3b94f2bcb75dee6cf2d25f22395"
+    },
+    {
+      "instance": 45,
+      "file": "2000_5.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 24,
+      "sha256": "c6ce15f7e30ae287e5d91a1c3211f02e8dfe10548968443516837e03e48c09f3"
+    },
+    {
+      "instance": 46,
+      "file": "2000_6.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 23,
+      "sha256": "3632169b24bbeaad51cd3888eb8aa62818bf1ddac1dcb30ba3064362e40080fe"
+    },
+    {
+      "instance": 47,
+      "file": "2000_7.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 24,
+      "sha256": "986798f161df5f6998d96faacba60c95385281e3f5c68745b8d6a82201d37893"
+    },
+    {
+      "instance": 48,
+      "file": "2000_8.csv",
+      "orders": 2000,
+      "vehicles": 50,
+      "endpoint_facilities": 23,
+      "sha256": "ef7399dfea7c8749fe90bd4db4f481bb850b3c751e07b401fdaf05d4fd851440"
+    },
+    {
+      "instance": 49,
+      "file": "3000_1.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 23,
+      "sha256": "9df9c06faa804a2a769a270a84cd7b0b2b88a8fb746360bcc84a6b708c0fc82a"
+    },
+    {
+      "instance": 50,
+      "file": "3000_2.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 23,
+      "sha256": "66d25ea9a0b1e4c3f34ba1b5320f94fb2f3341de7594925ac799a68a5a163896"
+    },
+    {
+      "instance": 51,
+      "file": "3000_3.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "ce23254b48140ed5565d22559e1ccf367118cd4284b872ece5e1ecc5c176b16d"
+    },
+    {
+      "instance": 52,
+      "file": "3000_4.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 23,
+      "sha256": "cbfb32c93a82fc913c066360d790e7d3322fd418460c4057ab17a761421c3ba4"
+    },
+    {
+      "instance": 53,
+      "file": "3000_5.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "8d57c4310fe8e4ca54e8f1d99b6aba9b3b395ce7859e1c84449dc98db0d9c148"
+    },
+    {
+      "instance": 54,
+      "file": "3000_6.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 22,
+      "sha256": "ea8bf4f4670b3c741eaec9fa6a240b97ac7347504b01fd16bd296b7b7c9b2f04"
+    },
+    {
+      "instance": 55,
+      "file": "3000_7.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 25,
+      "sha256": "a7964bae8f4087a5896cd711602e7f4cb7b5e1882133dd2ddf8c55f82e8eee43"
+    },
+    {
+      "instance": 56,
+      "file": "3000_8.csv",
+      "orders": 3000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "d1395140e8cf18118ecc08d22d862fabc059d6f1b5cff0f71998738c15332487"
+    },
+    {
+      "instance": 57,
+      "file": "4000_1.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 25,
+      "sha256": "ecfa09c3287d121c4579e86c31d779b2c22eefe02d2220b3c7e1b2e7a12bf72c"
+    },
+    {
+      "instance": 58,
+      "file": "4000_2.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "0327e568c2306f8be9e5f50a23c2ebb1323419f80e58c28bb6d5460a313e0cbc"
+    },
+    {
+      "instance": 59,
+      "file": "4000_3.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 25,
+      "sha256": "60190f94e070c511f7dfaf37523700ec6d1c8cc637bffb0d3906020f7711710a"
+    },
+    {
+      "instance": 60,
+      "file": "4000_4.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 23,
+      "sha256": "b64a211a6956c1aad2bdb8fb9d2be51d7b453266bf61df1efbebd24d64880e51"
+    },
+    {
+      "instance": 61,
+      "file": "4000_5.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "67033cf53cb1e8ca6dd85687f85ff048309da5b2b0694bea57e6fefbb4654434"
+    },
+    {
+      "instance": 62,
+      "file": "4000_6.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "a49c6ae597c69f8b30d37d817b0dc064ce9bb75afed50aabc15b7b788a8d5381"
+    },
+    {
+      "instance": 63,
+      "file": "4000_7.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "790f6777c34b637f5817f0b56419a54f8cc128a4fa5478cb15394a3a2246c9b8"
+    },
+    {
+      "instance": 64,
+      "file": "4000_8.csv",
+      "orders": 4000,
+      "vehicles": 100,
+      "endpoint_facilities": 24,
+      "sha256": "7997712ca7567855d8b1513c1c2aae9b3c63a90c16ef3de1442d62e694ed4f16"
+    }
+  ],
+  "checked_cross_stream_overlaps": [
+    {
+      "a": 9,
+      "b": 10,
+      "identical_order_records": 1
+    },
+    {
+      "a": 18,
+      "b": 19,
+      "identical_order_records": 1
+    }
+  ]
+}

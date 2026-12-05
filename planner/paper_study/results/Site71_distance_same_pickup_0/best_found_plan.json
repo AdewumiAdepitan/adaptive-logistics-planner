@@ -1,0 +1,16 @@
+{
+  "Method": "Same-pickup consolidation",
+  "Baseline_objective": 0.7635219352119123,
+  "Fresh_after_objective": 0.7635219352119123,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 989.3,
+  "Mean_fulfilment_minutes": 132.0473333333333,
+  "Mean_lateness_minutes": 1.7506666666666684,
+  "Objective_score": 0.7635219352119123,
+  "Late_orders": 3,
+  "Distinct_drivers": 18,
+  "Driver_shifts": 20,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "p/k"
+}

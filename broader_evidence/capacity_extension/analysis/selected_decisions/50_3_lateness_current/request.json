@@ -1,0 +1,13 @@
+{
+  "trial_id": "93e3dbe36e85a7c2",
+  "case": "50_3",
+  "profile": "current",
+  "preference": "lateness",
+  "method": "relocate_swap",
+  "seed": 0,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "primary"
+  ]
+}

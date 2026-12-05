@@ -1,0 +1,41 @@
+{
+  "trial_id": "e7cad96a321a76d5",
+  "case": "100_3",
+  "profile": "current",
+  "preference": "equal",
+  "method": "lns_adaptive",
+  "seed": 29,
+  "budget": 128,
+  "lref": 240.0,
+  "cohorts": [
+    "budget_sensitivity"
+  ],
+  "Total_distance_km": 838.0,
+  "Mean_fulfilment_minutes": 227.1138333333333,
+  "Mean_lateness_minutes": 25.427333333333326,
+  "Objective_score": 0.37467140855174197,
+  "runtime_seconds": 83.86377340000035,
+  "orders_completed": 100,
+  "late_orders": 36,
+  "drivers": 18,
+  "driver_shifts": 20,
+  "visits": 145,
+  "total_service_wait_minutes": 470.0,
+  "decisions": 61,
+  "forecast_calls": 5543,
+  "validation_forecasts": 122,
+  "allowance_stops": 34,
+  "operator_trials": 696,
+  "weight_updates": 139,
+  "all_original_validators_passed": true,
+  "scales": [
+    1526.6,
+    484.11216666666667,
+    240.0
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

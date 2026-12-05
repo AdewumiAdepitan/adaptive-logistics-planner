@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "synthetic_optimization_runs": 2,
+  "included_in_research_matrix": false,
+  "unchanged_metrics_journeys_and_schedule_tables": true,
+  "counter": {
+    "complete_queue_rollout_calls": 41
+  }
+}

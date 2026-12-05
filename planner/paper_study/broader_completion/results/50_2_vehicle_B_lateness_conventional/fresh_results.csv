@@ -1,0 +1,2 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Conventional,,735.1,145.48666666666668,5.035666666666666,0.354887945529744,5,16,19,6.634469199998421,0,0,Not applicable: direct dispatch rule,False,c/b

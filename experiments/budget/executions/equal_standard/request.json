@@ -1,0 +1,12 @@
+{
+  "run_id": "equal_standard",
+  "preference": "equal",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "method": "standard",
+  "seed": null,
+  "adaptive_iterations": 30
+}

@@ -1,0 +1,51 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:00:35.771582+00:00",
+  "request": {
+    "run_id": "equal_adaptive_29_i60",
+    "preference": "equal",
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "method": "adaptive",
+    "seed": 29,
+    "adaptive_iterations": 60
+  },
+  "summary": {
+    "run_id": "equal_adaptive_29_i60",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 29,
+    "adaptive_iterations": 60,
+    "Total_distance_km": 706.8,
+    "Mean_fulfilment_minutes": 155.8193333333333,
+    "Mean_lateness_minutes": 8.823000000000002,
+    "Objective_score": 0.5969444612387228,
+    "Late_orders": 4,
+    "Distinct_drivers": 15,
+    "Driver_shifts": 17,
+    "Runtime_seconds": 47.005182399996556,
+    "Outer_seconds": 47.206136299995705,
+    "complete_queue_rollout_calls": 7541,
+    "Operator_iteration_records": 2940,
+    "Dispatch_consistency_checks": 87,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "f2b6c38df229954eae1b4af92d89857e1ba6fb9ef2f764ea8302e7ca269ed363",
+    "dispatch_consistency.csv": "b9d18433eb956cf6982514d5dc61dafcadf40aba52224e49635ae69ab5f8e31f",
+    "driver_activity.csv": "f70fb52110f840824c058870e255b93593d64574025b24bf6f033ce5c5574709",
+    "driver_reuse_links.csv": "5aa846d69c3941c673626c4246dad4cb0d0d345b0ae7e33c815892fef4eea5c3",
+    "driver_roster.csv": "170fed33e4e1942ef43edec05ebbd23ee6dbd5dd408081bbdb7cbb65af0d461d",
+    "item_completions.csv": "197be6911b9bac4f81e7d02bf0b890f6680f58385ba36d5102c2894399fc7fbb",
+    "journeys.json": "f26711e2c9c6b333a6c13da332b353ba31c37866e47ac9817854933b07b1bda0",
+    "metrics.json": "b9df8a7234e42867b18d95d20d383f1a7f91f913d6e83c274eb20814ebf3c6fe",
+    "movements.csv": "93eca1e313393d553cf40d3169c6301970a951bc1b8ec6a28d2c34cb7d96b161",
+    "operator_log.csv": "7b9c6ae6a25c31063e21fbdbf91bb6d6d50fe76b44d080d37f07c3555981d562",
+    "order_results.csv": "a81e28ac7918a0f55d8cdc8c7381d8397075c74d6ae783c8e869d7be3d0a6488",
+    "request.json": "0feec85d27f0b4cb13faa4b1bd98dd7aae292e100ec2b32ab72870922e480223",
+    "schedule.csv": "9be864b38dec8105d0856bb235df09671d16ec8fd7b511cac469922dfea1f3f0"
+  }
+}

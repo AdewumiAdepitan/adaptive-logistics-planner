@@ -1,0 +1,49 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:17:47.057833+00:00",
+  "request": {
+    "run_id": "lateness_same_pickup",
+    "preference": "lateness",
+    "weights": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "method": "same_pickup",
+    "seed": null,
+    "adaptive_iterations": 30
+  },
+  "summary": {
+    "run_id": "lateness_same_pickup",
+    "preference": "lateness",
+    "method": "same_pickup",
+    "seed": null,
+    "adaptive_iterations": 30,
+    "Total_distance_km": 925.5,
+    "Mean_fulfilment_minutes": 138.83133333333333,
+    "Mean_lateness_minutes": 2.937333333333338,
+    "Objective_score": 0.37793633886273126,
+    "Late_orders": 4,
+    "Distinct_drivers": 16,
+    "Driver_shifts": 19,
+    "Runtime_seconds": 1.039348099991912,
+    "Outer_seconds": 1.1956710999947973,
+    "complete_queue_rollout_calls": 0,
+    "Operator_iteration_records": 0,
+    "Dispatch_consistency_checks": 0,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "driver_activity.csv": "c03aa48e103487b5610e6a07ba9ba5e85383971bbf5715ffc22a5971cf8921ae",
+    "driver_reuse_links.csv": "c6adbc6ac170b047a7d2a9c26db6cb5d572e733ccd91404149ef7365a82e0894",
+    "driver_roster.csv": "2ac8a6b95d568a5a1109296519a13fe6b7577d36864837d29e5fbc669f0842b5",
+    "item_completions.csv": "8e3caa42b78b19a5eba413cb524daa549747047602372c801ddb9845a14f57ae",
+    "journeys.json": "2dd12c24d1a403ba8b1c7a6e38a4a11a85a3cedbf30a2d395d21938884c7d683",
+    "metrics.json": "9ae7697aeab4d1f4e0113d130eb6acf8d660ca26cb91be8acf5b86effe8d0b69",
+    "movements.csv": "e0da515b622855d0c141d3e234c5919251df5119d26aba17d036088757064071",
+    "order_results.csv": "08dcb103c43f267a67f65ae84e2af1cd68913dc0c83a2091eac69c560f1af4af",
+    "request.json": "498a482365213f5ba7fd4bb8ce20f774f80c9b98b4295f1eb9d25397f0cd4851",
+    "schedule.csv": "b09e5c2e981aa356174dc71d646e2b27865c6d83a636ea1dd84a7992af1e54d7"
+  }
+}

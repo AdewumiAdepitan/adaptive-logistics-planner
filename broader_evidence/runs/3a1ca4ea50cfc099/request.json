@@ -1,0 +1,13 @@
+{
+  "trial_id": "3a1ca4ea50cfc099",
+  "case": "100_3",
+  "profile": "vehicle_B",
+  "preference": "equal",
+  "method": "lns_adaptive",
+  "seed": 47,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "capacity"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "real_main_case_all_ten_notebook_executions_match": true,
+  "compared_fields": [
+    "Objective_score",
+    "Total_distance_km",
+    "Mean_fulfilment_minutes",
+    "Mean_lateness_minutes",
+    "Late_orders",
+    "Distinct_drivers",
+    "Driver_shifts"
+  ],
+  "preview_all_preferences": 40,
+  "same_numerical_engine": true
+}

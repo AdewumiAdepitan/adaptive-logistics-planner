@@ -1,0 +1,2 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Uniform LNS seed 47,47,768.5,151.93533333333332,4.591000000000011,0.6630071263215652,6,14,16,12.732814299997699,32,68,Checked,False,u47/b

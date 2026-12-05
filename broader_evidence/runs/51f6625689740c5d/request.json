@@ -1,0 +1,13 @@
+{
+  "trial_id": "51f6625689740c5d",
+  "case": "50_2",
+  "profile": "vehicle_A",
+  "preference": "equal",
+  "method": "reversal",
+  "seed": 0,
+  "budget": 64,
+  "lref": 60.0,
+  "cohorts": [
+    "scale_sensitivity"
+  ]
+}

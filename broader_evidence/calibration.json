@@ -1,0 +1,29 @@
+{
+  "50": {
+    "training_case": "50_1",
+    "scales": [
+      1019.4,
+      146.89933333333332,
+      240.0
+    ],
+    "source": "Separate first-replicate stream, unchanged conventional rule; never a held-out test outcome."
+  },
+  "100": {
+    "training_case": "100_1",
+    "scales": [
+      1526.6,
+      484.11216666666667,
+      240.0
+    ],
+    "source": "Separate first-replicate stream, unchanged conventional rule; never a held-out test outcome."
+  },
+  "300": {
+    "training_case": "300_1",
+    "scales": [
+      4365.9,
+      265.49527777777774,
+      240.0
+    ],
+    "source": "Separate first-replicate stream, unchanged conventional rule; never a held-out test outcome."
+  }
+}

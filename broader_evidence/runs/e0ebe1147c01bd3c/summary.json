@@ -1,0 +1,41 @@
+{
+  "trial_id": "e0ebe1147c01bd3c",
+  "case": "100_3",
+  "profile": "one_dock",
+  "preference": "lateness",
+  "method": "reversal",
+  "seed": 0,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "dock_stress"
+  ],
+  "Total_distance_km": 1039.9,
+  "Mean_fulfilment_minutes": 289.51183333333336,
+  "Mean_lateness_minutes": 80.38216666666666,
+  "Objective_score": 0.4567980774873591,
+  "runtime_seconds": 35.2396441000019,
+  "orders_completed": 100,
+  "late_orders": 53,
+  "drivers": 16,
+  "driver_shifts": 21,
+  "visits": 147,
+  "total_service_wait_minutes": 1049.400000000001,
+  "decisions": 61,
+  "forecast_calls": 1270,
+  "validation_forecasts": 122,
+  "allowance_stops": 5,
+  "operator_trials": 0,
+  "weight_updates": 0,
+  "all_original_validators_passed": true,
+  "scales": [
+    1526.6,
+    484.11216666666667,
+    240.0
+  ],
+  "weights": [
+    0.2,
+    0.2,
+    0.6
+  ]
+}

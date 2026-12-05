@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-04T23:12:16.375441+00:00",
+  "command": "python -m unittest test_validation_engine test_independent_controls -v",
+  "observed_tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "observed_runner_seconds": 18.064,
+  "evidence": "Successful console execution recorded in this session; no numerical solver changes since that execution.",
+  "source_sha256": {
+    "validation_engine.py": "78506977060ab2bad647973bef7215f72c9e5aaf317fda1ce8c7cd13d3ff5f8b",
+    "test_validation_engine.py": "5975ea7c71aedc7e13730e3906e9df3e8f34a0716e76934cd1292984aba712c3",
+    "test_independent_controls.py": "c7c3ef9b9aa67a35eb1275bcc86bc4fa72c3640bacebb110cb7bcef1a2f60b8f"
+  },
+  "legacy_tests_run": 54,
+  "legacy_failures": 0,
+  "legacy_errors": 0,
+  "legacy_runner_seconds": 170.947,
+  "total_passed_tests": 64,
+  "legacy_console_log": "analysis/legacy_tests.log"
+}

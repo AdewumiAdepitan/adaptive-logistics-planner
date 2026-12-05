@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Same-pickup consolidation,0.5166770241947071,0.5166770241947071,0.0,Baseline only,648.5,132.9906666666667,2.0529999999999973,0.5166770241947071,2,17,20,0.0,p/k

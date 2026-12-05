@@ -1,0 +1,1455 @@
+{
+  "checked_utc": "2026-12-05T02:35:34.850187+00:00",
+  "fresh_main_executions": 120,
+  "all_metrics_and_staffing_match": true,
+  "all_seven_plan_files_identical_for_every_execution": true,
+  "software_tests_passed": 64,
+  "runtime_excluded_from_equality": true,
+  "numerical_environment": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5"
+  },
+  "trials": [
+    {
+      "trial_id": "current_equal_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2fe22340289dce8d087e7fe0157c6ef32e6ebd595259db8eb01d0250c74940da",
+        "movements.csv": "2b36747e26c3f45cddbd6567713ed6e5e263a5fd053871f6a16f552d4024b313",
+        "order_results.csv": "98b26803759ab324523b4677ab068302aff2a7af533e3f2efb841309796a6d9f",
+        "item_completions.csv": "2df7ddabccfda8abf4955c03f2695ee81131b671c1542d5668747d9e6c80fadd",
+        "driver_roster.csv": "78c06794af71c7efa85e8e4f1a8122609f1c31cf545e0f8af6a92e164348a4b5",
+        "driver_activity.csv": "9e48480956570c89ef63e1d1cbd2fa5f3f4f597401dcf09a87d1c80c00a80184",
+        "journeys.json": "e6f9c82fa9237edd2a45b8e0717d5a242a6ca06e63dc78dbef895e445e774711"
+      }
+    },
+    {
+      "trial_id": "current_equal_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b09e5c2e981aa356174dc71d646e2b27865c6d83a636ea1dd84a7992af1e54d7",
+        "movements.csv": "e0da515b622855d0c141d3e234c5919251df5119d26aba17d036088757064071",
+        "order_results.csv": "08dcb103c43f267a67f65ae84e2af1cd68913dc0c83a2091eac69c560f1af4af",
+        "item_completions.csv": "8e3caa42b78b19a5eba413cb524daa549747047602372c801ddb9845a14f57ae",
+        "driver_roster.csv": "2ac8a6b95d568a5a1109296519a13fe6b7577d36864837d29e5fbc669f0842b5",
+        "driver_activity.csv": "c03aa48e103487b5610e6a07ba9ba5e85383971bbf5715ffc22a5971cf8921ae",
+        "journeys.json": "2dd12c24d1a403ba8b1c7a6e38a4a11a85a3cedbf30a2d395d21938884c7d683"
+      }
+    },
+    {
+      "trial_id": "current_equal_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "49fa6ad3d1dac9443953a8171745e2d9f085d71443a4127a4a0b4bac13570cac",
+        "movements.csv": "4638b29cc7ce03f1ff9ea25bec3ddfb11411d7ad2ddff6e23d08e33093406dd7",
+        "order_results.csv": "88c671c8a8a919149090d1dd301246759026f0aeee98976dae366d1262c3170d",
+        "item_completions.csv": "cac9c2e24d470b33842277473b96d42c6224c61411de5c88c8e16c80b768c6c9",
+        "driver_roster.csv": "ca17c25718647d42ed018bdd7a01b9c53010cb177b67867c384e570e3eb62a8e",
+        "driver_activity.csv": "21baff671f24e8931fcd5ca7de82772e1b30ecd25b1a6eac5489f90bb8907b7e",
+        "journeys.json": "9507722a8556dd9ed1c4cf740c636bdc71e47dca193b53cd09ec9fa1f27a0429"
+      }
+    },
+    {
+      "trial_id": "current_equal_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "809179709323f16b49acfe0077ba35b0c1dc17de39095efbb483a8938cb5656a",
+        "movements.csv": "32bda769035e629a73498110825983bc3c96686ab8cd68d06b279e0a32e61bd1",
+        "order_results.csv": "99874220547e043e7c546644cd24a97ff6b2e7aae795c2961ad369df0ec1c920",
+        "item_completions.csv": "3d0aa67d5a8cf11b00d7a22e91ed564526053f83f4254e172e70dfe1370af7c0",
+        "driver_roster.csv": "566207e9422aa9c82819f2d78ff5f06b8580199bfb5f9c53a1c8efcae05f8a3e",
+        "driver_activity.csv": "94d56422a1bce3568055bbd6489d2c8269d11866877c9ce7f43c25fa7450b9d0",
+        "journeys.json": "07cd5fb885f7ddf164671b6d4d30d1b31abde09440ad5c708839537059f3fa30"
+      }
+    },
+    {
+      "trial_id": "current_equal_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fb9d2ccfe0022562947aefe49df84d2f11535c555a0dd92b59e4a464158905be",
+        "movements.csv": "fcb62f579967917fd6a89a592f5a145427e6f514f1603c982a1001541d46ddb9",
+        "order_results.csv": "9ff49ab9fdf9fd17f263e21d5cfebfc391add71721d7f26fc0a042d7302967b0",
+        "item_completions.csv": "6823483289ac3a7f057e8af3e6f1f5b2abf143c87cc591570f78d41f74608800",
+        "driver_roster.csv": "5d14be287bc1dbb2be0d82433e6f10bcbbcbbd04fe40fff4d11d066a779e25b0",
+        "driver_activity.csv": "a05e3e56f810406042c8d83913dfc9d9923fa4876a20eb67395cdc9b2a7dd6a4",
+        "journeys.json": "759bbd9769cd64a734ce97ac80d06898ec2582137c72be3ee446bb60505d3ecd"
+      }
+    },
+    {
+      "trial_id": "current_equal_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "84db142f76f92f598c60af669b5fab56b1b6ebff050263d4bab2c2ab7956daf0",
+        "movements.csv": "8c4fa338b639a11a464c6bee8e52a4418e7d93e8c54a0ec7551e52b1caa3b280",
+        "order_results.csv": "54039041e47c2cd704c647d11a8ab736764919d1620cb2617a33d920309548df",
+        "item_completions.csv": "2dd56c97de5754c83b2e3c5b31508b62bcb576b2d7b15a70cf3d94b451aaf2c8",
+        "driver_roster.csv": "11a89807d7e3696caa0e4d7559f75e54407bd73676725320e4cadbb235e49ca5",
+        "driver_activity.csv": "23d411055de551daa7d85e1c2370d4f770fbdce185933a8857738b815913dc94",
+        "journeys.json": "9089bfb1ea434a1fe0864cc757cb6b923caedd22419ccdb18deff3d12a6d4fd5"
+      }
+    },
+    {
+      "trial_id": "current_equal_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "4e96db1d856edf7501296521fb40c3137573d159f798271af6153d91300120ca",
+        "movements.csv": "57500a9abdd09fd3d9ebde3654eda0666cc9a6c0ad1cc4f357e5fd18c01b2029",
+        "order_results.csv": "f062b4a47e0dcd8c17e6e0065777bcef33d085a9ed019579d01dff8577746636",
+        "item_completions.csv": "43f6998cb07e22529e6955f137fb7c19671e0020bacd8980ed7b7319902ab83c",
+        "driver_roster.csv": "a7f7d7dfecb8b75cccc3dea550238be4776d02790445c2ad302f8583bc68799d",
+        "driver_activity.csv": "1caaa6eb62658c4190d294dabbb0aa3a209ae0e23343dd1a8047a5dfc159fa43",
+        "journeys.json": "053177426f1aa18855ce1c9ea47b02a61f89b012ae3427c7557e21ecf95268c2"
+      }
+    },
+    {
+      "trial_id": "current_equal_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "541511ef4fb77395bb8111a39b27d1a92641c2cae1d8641a41bb628fddebc5c9",
+        "movements.csv": "664c51b046c22368ce1f6f71cfdc2029254fbec4ccf96942c9ca6481665ebee7",
+        "order_results.csv": "106f3711193e178840b9b78f461e68aec25a62f6b46ea1cd9e539e2e81ffe358",
+        "item_completions.csv": "28dbb961927a4284b50d310194889214a0d884a5f585d43fe349f57579765051",
+        "driver_roster.csv": "75590e20313dbf85b2b8a76500f61e7b4b3b8bcdfcad443bfe2483e7e7b42100",
+        "driver_activity.csv": "3618c444111511bfff53f30cc417162dab734c3e35f98ef1acb8b399b6270d60",
+        "journeys.json": "6ab7dbe38bd4ba20c4518744838209ac5dd42bf89f315a31f7047c3d1625014d"
+      }
+    },
+    {
+      "trial_id": "current_equal_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "541511ef4fb77395bb8111a39b27d1a92641c2cae1d8641a41bb628fddebc5c9",
+        "movements.csv": "664c51b046c22368ce1f6f71cfdc2029254fbec4ccf96942c9ca6481665ebee7",
+        "order_results.csv": "106f3711193e178840b9b78f461e68aec25a62f6b46ea1cd9e539e2e81ffe358",
+        "item_completions.csv": "28dbb961927a4284b50d310194889214a0d884a5f585d43fe349f57579765051",
+        "driver_roster.csv": "75590e20313dbf85b2b8a76500f61e7b4b3b8bcdfcad443bfe2483e7e7b42100",
+        "driver_activity.csv": "3618c444111511bfff53f30cc417162dab734c3e35f98ef1acb8b399b6270d60",
+        "journeys.json": "6ab7dbe38bd4ba20c4518744838209ac5dd42bf89f315a31f7047c3d1625014d"
+      }
+    },
+    {
+      "trial_id": "current_equal_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "771710293db5224bb3e0fd108d61ebed02b6fb608ea054903e4ce65577b14057",
+        "movements.csv": "2bf906d937ca060b90d30a93082cf15bc6fbd5d8f3ebf524caffbd775f650bd1",
+        "order_results.csv": "8cc01629e9ebabec2b8ddef9e6afb8ccc3e96660ee479dfb91d740fbbf8dd125",
+        "item_completions.csv": "3bd16fe51aad851170c878551014110002b55f2ae4e6b106c81478811aeeb274",
+        "driver_roster.csv": "2d20bf98c7961c8e7587c09dc5e5fc25f397daf1de9dbb1c65a910af74fd8e4e",
+        "driver_activity.csv": "3d30e1447ddacaa9869649a07d5e8adced57556bb039bcb66a4b1e5e66147a9c",
+        "journeys.json": "4087bf3a4771268d86d95d9708817bd752810295528da861b49c37946ed6cc2a"
+      }
+    },
+    {
+      "trial_id": "current_distance_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2fe22340289dce8d087e7fe0157c6ef32e6ebd595259db8eb01d0250c74940da",
+        "movements.csv": "2b36747e26c3f45cddbd6567713ed6e5e263a5fd053871f6a16f552d4024b313",
+        "order_results.csv": "98b26803759ab324523b4677ab068302aff2a7af533e3f2efb841309796a6d9f",
+        "item_completions.csv": "2df7ddabccfda8abf4955c03f2695ee81131b671c1542d5668747d9e6c80fadd",
+        "driver_roster.csv": "78c06794af71c7efa85e8e4f1a8122609f1c31cf545e0f8af6a92e164348a4b5",
+        "driver_activity.csv": "9e48480956570c89ef63e1d1cbd2fa5f3f4f597401dcf09a87d1c80c00a80184",
+        "journeys.json": "e6f9c82fa9237edd2a45b8e0717d5a242a6ca06e63dc78dbef895e445e774711"
+      }
+    },
+    {
+      "trial_id": "current_distance_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b09e5c2e981aa356174dc71d646e2b27865c6d83a636ea1dd84a7992af1e54d7",
+        "movements.csv": "e0da515b622855d0c141d3e234c5919251df5119d26aba17d036088757064071",
+        "order_results.csv": "08dcb103c43f267a67f65ae84e2af1cd68913dc0c83a2091eac69c560f1af4af",
+        "item_completions.csv": "8e3caa42b78b19a5eba413cb524daa549747047602372c801ddb9845a14f57ae",
+        "driver_roster.csv": "2ac8a6b95d568a5a1109296519a13fe6b7577d36864837d29e5fbc669f0842b5",
+        "driver_activity.csv": "c03aa48e103487b5610e6a07ba9ba5e85383971bbf5715ffc22a5971cf8921ae",
+        "journeys.json": "2dd12c24d1a403ba8b1c7a6e38a4a11a85a3cedbf30a2d395d21938884c7d683"
+      }
+    },
+    {
+      "trial_id": "current_distance_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "15b72c0cecb3a4baa4e0cec5bc8825ef4bb0a1dd768f85c2df5fc724163a6560",
+        "movements.csv": "a2952911e067752a480fe4e2b8ca4c896179021157ddf1d7700d339ea3798547",
+        "order_results.csv": "19e18cd121a314b696b5d20980547a0615ceed4f70a6a58e1b6a8ef8ebd1d7b7",
+        "item_completions.csv": "763008d50b82a1b301d2cd6ad3ec22dee4d8a5890061b19805d13687a44db150",
+        "driver_roster.csv": "2aa746f7b06bca79d587184886e203e1b9f5d2136ba06f5f5f6c39d6367c481e",
+        "driver_activity.csv": "f1a263bb5b5a2d784829e3792ed3b3bf7b7c8036e2eb712993c4e54ce210b4f6",
+        "journeys.json": "3b09574b82bebe28ee36b0209f28751d6d67fd391599dad3de0383ce11d3daf3"
+      }
+    },
+    {
+      "trial_id": "current_distance_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b8da24a1b89bea765d64492a33df2f6fadb4724b93a5b1dd9ee79a727148e21b",
+        "movements.csv": "3fb977dfa1f522fc4f5b1b0273ee53c32566e0cd407f0f84d499f30c3c44e996",
+        "order_results.csv": "925d63b78d482f8d4b6d365092936418480c6b2cafa26730e32c1647fa5b1aba",
+        "item_completions.csv": "b30cf0fef78fe1addc6f1ce223b629adae14259ed07122977309956ad464f29f",
+        "driver_roster.csv": "ab368e1b4c95ad8830d8e2aabe2e0d3bb5c0a4f6edacc979cf4f514e3c97fca2",
+        "driver_activity.csv": "1fd5eeb84c5c280a936ff65fd1240962f57d9ea38c78c062cbc9433e597513ff",
+        "journeys.json": "c776d97656cae682d7cff34573130c2705ad0fed9bce819513244839b79d15b5"
+      }
+    },
+    {
+      "trial_id": "current_distance_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "ef4d4240bc9c4239bba438d0d9c1b0a1fea9a0ff7089e3e2d6fec38badb76986",
+        "movements.csv": "6944f69992892f3f828010d4f442c0b7ae7524e33a22a829645605a994a2dbda",
+        "order_results.csv": "8f609a36855a5a7ff96b28972b87c3bfa902e95261efe83b8d2944fa0d8437cc",
+        "item_completions.csv": "e4cca42faed03cd5d422feae35f7476c8263b4142d5408ebf2e5275afddc1977",
+        "driver_roster.csv": "4952b72e0af0dc8c9b93f76ec55b4a3090483b5701b8c169990df91e67d84d8d",
+        "driver_activity.csv": "e73c5b390e5f1fd033a5d37149ff86a1fe4e0c2baa1357e27137c3543e6ee9a6",
+        "journeys.json": "2cd16d8c69c3b4e933744bb401e183cf63809da36e1725f817635ebc074f29e4"
+      }
+    },
+    {
+      "trial_id": "current_distance_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "0003e040e3ceb6dee8d588b71d43e2405ad1fbe6927b823c1f72fe7820558855",
+        "movements.csv": "bbbc95d86311f7219e242ebf2f8a0897e757dbb535ccc4d059e6906fee03c06a",
+        "order_results.csv": "771cf508fa0197d5e45ccd9b2bd850ffb8eb5e2f72078bfb568998b7eab40f1d",
+        "item_completions.csv": "f92f912b437fe5a3a11249143694bb1bf4ae756a0ddf33dc57bd8205fd0c9e65",
+        "driver_roster.csv": "a9d3766679c0d236e94f3686b16dcbbd120c893bf2a516d5e32e063abf3683a1",
+        "driver_activity.csv": "a4c29b7dcd92a4feb60beaeda444eb20840aab7974916142ed6049e104cc2b03",
+        "journeys.json": "5aaaf7a62b748cbb50840e435dcd4000122b8287ebe07951d7e2af204a7be6dd"
+      }
+    },
+    {
+      "trial_id": "current_distance_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "06eea0dab840075eb2d11dd5c677ecbe738877ec926bb5e7796e1cc89ec77175",
+        "movements.csv": "ecc91bb8b9c66edba673deffce95b8fbf38c14d1caa7685a943a13a69d6e0496",
+        "order_results.csv": "e43c87582c0d7e253c71e3bbd73a1bfc666d830f67a2fafbf1ec6b90cbda113b",
+        "item_completions.csv": "8f29f723f2651e3a0b08519346f4c29f99fd630072fc2f2f2a9ab203342dba34",
+        "driver_roster.csv": "c914704cc60e70ed4d1cd67c37cd86d94604744363258142e4b9c35872afcabc",
+        "driver_activity.csv": "92fd1d1106c2284c1436886192a2e9917205c1d5479a823791a8167817d2885f",
+        "journeys.json": "dbba8031164efed876075509d35425a846357bf331518d40120b35955f40b5ab"
+      }
+    },
+    {
+      "trial_id": "current_distance_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "3c1836ca6711c6994e6a2254b8c0a5d19ec980bc57320dbd69a7a06c0ce5faff",
+        "movements.csv": "83285b6adef4b307e2e1430742c73a4512b7408e8d54b602cff41ad714d707d9",
+        "order_results.csv": "510f77de2cf6b4df671c41faf59684a697f8e14d72acd68c198b1454c92b2d65",
+        "item_completions.csv": "ed6ba16c8d2704b0239ddd239639f0b1081e67bf7f20842166036e700baaf654",
+        "driver_roster.csv": "4e6830fd28f2524c674569a30a8326fe3e563b677606b41520b92fafc9b391af",
+        "driver_activity.csv": "a2d3f748d51f127d3fc6b7e30df32f3bf74d8246a28066d74f5346673e48a934",
+        "journeys.json": "bbcf01e4fb972ceda920f09d8673e6c3375b2fe10a0ad7d3e6339418eb103487"
+      }
+    },
+    {
+      "trial_id": "current_distance_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "86125cb4c8dd3362d9d866b2afe0996b15a0452e1685778fe46f2431da627440",
+        "movements.csv": "08fb4535c022d71f4bd11e8f55daa912b2ff3b1165947c80dbe36d1778941ec5",
+        "order_results.csv": "8a5e2b1ae79d20764eda50d5d7037b65355ecee2594ac2a17928fbf3458957c4",
+        "item_completions.csv": "0466391dc02107c6090ebcaaed20faedbfb08926f3080ead3f2802fe0208e10e",
+        "driver_roster.csv": "57ca531ae7e1e8c89e944c53e11a8a964c087dbc06a083a4f1388bb2f4dab973",
+        "driver_activity.csv": "5415c915bd80b06560018d7ea96c9ace6466b3bb40af1edf5a9a5350d6826ad5",
+        "journeys.json": "4f0cba072e10a4dbe15971d86947a0499fc10dacb8dab7de64ec37aaf110ce90"
+      }
+    },
+    {
+      "trial_id": "current_distance_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "06eea0dab840075eb2d11dd5c677ecbe738877ec926bb5e7796e1cc89ec77175",
+        "movements.csv": "ecc91bb8b9c66edba673deffce95b8fbf38c14d1caa7685a943a13a69d6e0496",
+        "order_results.csv": "e43c87582c0d7e253c71e3bbd73a1bfc666d830f67a2fafbf1ec6b90cbda113b",
+        "item_completions.csv": "8f29f723f2651e3a0b08519346f4c29f99fd630072fc2f2f2a9ab203342dba34",
+        "driver_roster.csv": "c914704cc60e70ed4d1cd67c37cd86d94604744363258142e4b9c35872afcabc",
+        "driver_activity.csv": "92fd1d1106c2284c1436886192a2e9917205c1d5479a823791a8167817d2885f",
+        "journeys.json": "dbba8031164efed876075509d35425a846357bf331518d40120b35955f40b5ab"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2fe22340289dce8d087e7fe0157c6ef32e6ebd595259db8eb01d0250c74940da",
+        "movements.csv": "2b36747e26c3f45cddbd6567713ed6e5e263a5fd053871f6a16f552d4024b313",
+        "order_results.csv": "98b26803759ab324523b4677ab068302aff2a7af533e3f2efb841309796a6d9f",
+        "item_completions.csv": "2df7ddabccfda8abf4955c03f2695ee81131b671c1542d5668747d9e6c80fadd",
+        "driver_roster.csv": "78c06794af71c7efa85e8e4f1a8122609f1c31cf545e0f8af6a92e164348a4b5",
+        "driver_activity.csv": "9e48480956570c89ef63e1d1cbd2fa5f3f4f597401dcf09a87d1c80c00a80184",
+        "journeys.json": "e6f9c82fa9237edd2a45b8e0717d5a242a6ca06e63dc78dbef895e445e774711"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b09e5c2e981aa356174dc71d646e2b27865c6d83a636ea1dd84a7992af1e54d7",
+        "movements.csv": "e0da515b622855d0c141d3e234c5919251df5119d26aba17d036088757064071",
+        "order_results.csv": "08dcb103c43f267a67f65ae84e2af1cd68913dc0c83a2091eac69c560f1af4af",
+        "item_completions.csv": "8e3caa42b78b19a5eba413cb524daa549747047602372c801ddb9845a14f57ae",
+        "driver_roster.csv": "2ac8a6b95d568a5a1109296519a13fe6b7577d36864837d29e5fbc669f0842b5",
+        "driver_activity.csv": "c03aa48e103487b5610e6a07ba9ba5e85383971bbf5715ffc22a5971cf8921ae",
+        "journeys.json": "2dd12c24d1a403ba8b1c7a6e38a4a11a85a3cedbf30a2d395d21938884c7d683"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "a89137a75646a9eed39bcf9553754b1a86be694effa8a535ea97845f26a751d4",
+        "movements.csv": "d728a7c4f60ce19cfcf6974a8105d694afa164a1407f7cfb5ca18b535ec7f002",
+        "order_results.csv": "14a2788cb249f2b3cfd4096b81969d903cfa025554f8c3068fe1fe6c40701063",
+        "item_completions.csv": "464c0396106d951451f5e2bf8afff8d756044d9230cee4759d3e4503abca2cb7",
+        "driver_roster.csv": "c53b2f2f2d0896f6a2b388dcd6f5269f799a448d29b063ccda0b83052abb7e4d",
+        "driver_activity.csv": "07bbf0a1c26e4b564c52f748b34574a64378b8e7d74e5e0b7bd2fa130d5cfc03",
+        "journeys.json": "3caaa1c473a762162a7bbb653efe34a263522e385949b07d6a4f75a2fec37d7d"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "63b235b5871b32a5e9f7aa56a72a2f5b7be77c528d48a66e0db9be1aa0723b83",
+        "movements.csv": "78f62d9b48e93496ce1f6e1582a8114a12ea13fd5a90f25e60ad8625c458d83e",
+        "order_results.csv": "1f46411b8b41426689dc802125e9c25fb232fa5433570d9c7fdb8afe9ee2f10f",
+        "item_completions.csv": "211e33a7f7f495c3f20176332a2461377917078a6d9d50326bb21d8030c50275",
+        "driver_roster.csv": "f61161a75ef17b4f5d9dce1e558deb8dde2a435bda6f6ccc43e5e86317698ca1",
+        "driver_activity.csv": "3db2f6376a69745b801a676e764b95e92acbdb494ab74406780e709e37cbeeb7",
+        "journeys.json": "78392f3a1c7788c9f8cb410b03ee12b234b3859e4504adc56a69ee6c5c76d806"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "a268242c725c0f088303ec04cd8415f3a526ac2f83e1362699fae5877f2af8a0",
+        "movements.csv": "ddeb53f96a37eecee732f8d104e2e5132b35cd8d5298d34f25cefb772abc9aef",
+        "order_results.csv": "61d0b303aaf1f993f6ced6785d0126ab716de720f918bb59f9bbe05214bb44cc",
+        "item_completions.csv": "8e9804ffbdfffb3c153a2e8e8e664daa0f27d994a3ef0455ac1b30ffa13a334d",
+        "driver_roster.csv": "40154b943b8c629d7fcf7f777796eae48ec2bd0d069254db2eec5ab69eade001",
+        "driver_activity.csv": "faafe0a98c2e289ae3237ccf1b5b2e4e1c6dbc01dc2ee7381e273157d2a0a170",
+        "journeys.json": "56a95fd2a4ca290df320381d4d26cbe41a02e71f2880d6fc0f3bd532669e064e"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "895fef4a66a679b753381f348555d460f2930f17fcfd7e9e449350052efb2916",
+        "movements.csv": "227089a9b9d5d5876cae2147bc2fdbfda87e7e1c9730928a759fa28f5f97b8f9",
+        "order_results.csv": "fc6a6c57c14fbcd96c1f29eb0276785cce328513f1ea3e76c9b3395148af555d",
+        "item_completions.csv": "51577540c679cf0c65cb50e8e268888f490dd8561f68074fdd83f529e8392a31",
+        "driver_roster.csv": "72a003b287a1a0f86dc73ebfc1264396cbab60eecf5680a468f155cbb1c46d64",
+        "driver_activity.csv": "d0e919492d02bdb4b0ca782a04001bb9409071e0b3c3d4d279ff341ec9bd3cad",
+        "journeys.json": "d1fefceafcddba427351be2782476b1d02c1157b9844f62568f1ac5eca3139a8"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "06038a2f9ad6939723e1b62f728023ada5bf712474579c6858174fa51e027f04",
+        "movements.csv": "24fb514c429cf4edd5f6d04212a98df3b9543edb23c7e0b314d080ef0735ca8c",
+        "order_results.csv": "924f1ed91d1d1456fb0769f61100fc8537e1f386af3ffb58df42bafd014195a1",
+        "item_completions.csv": "ffa9896eabbd159e08b4fb0c165e9f7df5007baadbd6c7a33e6cec4da824ccf8",
+        "driver_roster.csv": "fdf2e681ce2a5a27ae24458ff5e514d0f8279004812fc561169a64caa67b1e1c",
+        "driver_activity.csv": "2fc33c74f9cda325cfb4b88f0125eb2971346fa4158b50b04f0c959aceb02ab1",
+        "journeys.json": "497d969a48e4c14b94cd7265c63b1a59ad98f8b4c58667bd7a61dd0ef0c65790"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c6dcad854d48121ffaaf7978525ccb90877e8c382bb70da596bb4c69569f366e",
+        "movements.csv": "e198de6de924297b526fbbd12e6fe6ffaba913e53a1890804aeb8f5bfb920b11",
+        "order_results.csv": "5f8da7122355b6594065e4aca267e6596495cfe109652d9ec3f3ef1470bdc487",
+        "item_completions.csv": "7ebee4a327b499c338fde7fe0e2bd977c56aa235fb95fc90b3f4c180e254ec5b",
+        "driver_roster.csv": "bc38148365d7d674cf5c18d2e47437a961e064d09d7234f6fd3fc38a5fc78a7e",
+        "driver_activity.csv": "e4d0f1542587222578359cfd81df83f3bffeca2a1dc47bab6c7dd3bdd1dacee1",
+        "journeys.json": "50c3acc4d50d7f995cac508c3bbfe43d4265e44e00725e31163038107619711c"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "eb6551365bfa5b8b651eacb8c52eb102abe7cba49193ff0c71c25dd2093117a1",
+        "movements.csv": "06d03a4bab1b3c64d4f53b9b75e4a771ce69e1f45df86d502dc5d604a54ce369",
+        "order_results.csv": "4e4bbac35dc5b48517f87d5583be4652144643528261ac3350e6ed59a2ae3580",
+        "item_completions.csv": "102be5f4f009ef7ace5c18c2645ee4955befc0fd9a5f9e54407602dc3d280bb6",
+        "driver_roster.csv": "6a0c6906e2a806ba1cdb82baa3ad32bbd5ab9b6f303c629de19e023c29f4cb69",
+        "driver_activity.csv": "fdb3c786e2ea8d591bb1ef7b2504dfe8a1a7f03b3ff336db9aa42ac2a444351d",
+        "journeys.json": "533ae2439ef668d11ad3483c6ee58b2a17bdf023e060f5ebcde2311c82327e89"
+      }
+    },
+    {
+      "trial_id": "current_fulfilment_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c7dac1a78219661468f6d2cc095cac57c110549c45ef5b84bf4b809b8a5491d1",
+        "movements.csv": "4d5dd753cfbf58838ad03d8e2423c314412c10a5f46bd34317cc745db7de8c72",
+        "order_results.csv": "96d039bbf8e9884ba5767698e88aaad5b8745f448060031cbd2197ccada547c5",
+        "item_completions.csv": "a09bd75ffee281351debf4ab76614a2bdcbdd12ba5dc7f5caffaafb9d77acf39",
+        "driver_roster.csv": "7033a3945df66ea5a2790cfa1f901371a6679aa7c927dfbcd6a3e8ddce437e1a",
+        "driver_activity.csv": "be494651ea9ca21dc84ac0c0e0309b6237ed06b33a2c59acd7e1dd91c5ae8834",
+        "journeys.json": "7f6e070517566991b832177b0bc64c845509b6d25465f9e1fe4cf651ce3351f0"
+      }
+    },
+    {
+      "trial_id": "current_lateness_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2fe22340289dce8d087e7fe0157c6ef32e6ebd595259db8eb01d0250c74940da",
+        "movements.csv": "2b36747e26c3f45cddbd6567713ed6e5e263a5fd053871f6a16f552d4024b313",
+        "order_results.csv": "98b26803759ab324523b4677ab068302aff2a7af533e3f2efb841309796a6d9f",
+        "item_completions.csv": "2df7ddabccfda8abf4955c03f2695ee81131b671c1542d5668747d9e6c80fadd",
+        "driver_roster.csv": "78c06794af71c7efa85e8e4f1a8122609f1c31cf545e0f8af6a92e164348a4b5",
+        "driver_activity.csv": "9e48480956570c89ef63e1d1cbd2fa5f3f4f597401dcf09a87d1c80c00a80184",
+        "journeys.json": "e6f9c82fa9237edd2a45b8e0717d5a242a6ca06e63dc78dbef895e445e774711"
+      }
+    },
+    {
+      "trial_id": "current_lateness_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b09e5c2e981aa356174dc71d646e2b27865c6d83a636ea1dd84a7992af1e54d7",
+        "movements.csv": "e0da515b622855d0c141d3e234c5919251df5119d26aba17d036088757064071",
+        "order_results.csv": "08dcb103c43f267a67f65ae84e2af1cd68913dc0c83a2091eac69c560f1af4af",
+        "item_completions.csv": "8e3caa42b78b19a5eba413cb524daa549747047602372c801ddb9845a14f57ae",
+        "driver_roster.csv": "2ac8a6b95d568a5a1109296519a13fe6b7577d36864837d29e5fbc669f0842b5",
+        "driver_activity.csv": "c03aa48e103487b5610e6a07ba9ba5e85383971bbf5715ffc22a5971cf8921ae",
+        "journeys.json": "2dd12c24d1a403ba8b1c7a6e38a4a11a85a3cedbf30a2d395d21938884c7d683"
+      }
+    },
+    {
+      "trial_id": "current_lateness_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "49fa6ad3d1dac9443953a8171745e2d9f085d71443a4127a4a0b4bac13570cac",
+        "movements.csv": "4638b29cc7ce03f1ff9ea25bec3ddfb11411d7ad2ddff6e23d08e33093406dd7",
+        "order_results.csv": "88c671c8a8a919149090d1dd301246759026f0aeee98976dae366d1262c3170d",
+        "item_completions.csv": "cac9c2e24d470b33842277473b96d42c6224c61411de5c88c8e16c80b768c6c9",
+        "driver_roster.csv": "ca17c25718647d42ed018bdd7a01b9c53010cb177b67867c384e570e3eb62a8e",
+        "driver_activity.csv": "21baff671f24e8931fcd5ca7de82772e1b30ecd25b1a6eac5489f90bb8907b7e",
+        "journeys.json": "9507722a8556dd9ed1c4cf740c636bdc71e47dca193b53cd09ec9fa1f27a0429"
+      }
+    },
+    {
+      "trial_id": "current_lateness_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "4f9a56e380b02c525c1d0a7b4389477c05295926a5c241bf62ebeaa746c0f6fc",
+        "movements.csv": "75bc6e18b8fe7b81cade9dcdb03d4074435dc46d78f9fdd1882de7459420f959",
+        "order_results.csv": "7ed8c2faa5ca96af7b67b768f5f182556b9d1dbdbaefece706fb8210993d4517",
+        "item_completions.csv": "ad583968d6dfe51b090d10d5dced167c5f281be516b591902ef25c5db49d5775",
+        "driver_roster.csv": "0b93c4faf453771d8233c2fe79e723aca7b1099b4439dabf8d803e5526d61ef3",
+        "driver_activity.csv": "0ef572adce640c917956bb749cebf72cae137714521dd24eaa6a5be5f09e7876",
+        "journeys.json": "abd649863cc1b4a383b542f59a796e40cd68e27bcfaa26c947506acf4b148470"
+      }
+    },
+    {
+      "trial_id": "current_lateness_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2f39a02f50b80ceaa27bb1f8f7ab02083206bf44c19ca1280b2f6dbed005ef7a",
+        "movements.csv": "4d63697e1115bfba6fc2d1de6ef507c00e3a215b88b3cc5284a5bb36d081fac2",
+        "order_results.csv": "d02ebcffa0b003e6fef22969eae90dacab67fbdb2a3722215cefbd7b685e54bc",
+        "item_completions.csv": "c8ff608911eba2e8d6a00049be94a81fbe32c83d282b3ff39d926a304a354e1b",
+        "driver_roster.csv": "34f9db384a7d976d4f5f2d71a02be4bff69ec987fff19775a8469e8aa2e4b771",
+        "driver_activity.csv": "f953617506f756319169788066ba958c77513976d11beca493f8e7918b60f1a1",
+        "journeys.json": "b8e0c31f297b4f4ecd3261786ad7b2154bcd8ee12d68c5832b03bd203ae1d254"
+      }
+    },
+    {
+      "trial_id": "current_lateness_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "5183d221d03bc9505c6f79688292feab90203d1cdaa5f4ab89d9dec81a474e78",
+        "movements.csv": "f284228f6f2fd8e192ab73a2eb068d2ffdc19dc4c6cc4dca45a8f6ebb836b739",
+        "order_results.csv": "c94ce14f9891a403bb1ff3850afe944606585e25ce2e8be16bcd5b4c2ee14498",
+        "item_completions.csv": "cb1f54d1ad2eb90473e2e2200314a7b0047bdfb261265b32b2467639233cffcf",
+        "driver_roster.csv": "24392809a7e6351ec8b680ff6d3d60d9984b04cb64a37b845d53fa86b5f81f7b",
+        "driver_activity.csv": "e2c936a9053af151c380922de79a6afd4257a1a304cf7277157068012b4d6caf",
+        "journeys.json": "60050b02c3193462aa81042c40383aa80aa66116ae0619c2dd37cfda3415f230"
+      }
+    },
+    {
+      "trial_id": "current_lateness_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "db2b701f12cc15c04279aaa02654c34a3921b79f19f62a36e9ac98644ff7d7d4",
+        "movements.csv": "1362e0e7c774f6090458fdf9c2a0be03578d4a205b3fcad315447233fb3c407a",
+        "order_results.csv": "54690f691653355178e29b2105f15ca883fc5aa80cc920f349c6de7364cd434d",
+        "item_completions.csv": "b74988b5e699d36b987e98f63458a2eb49cc39602e1ec5692efc7d5aa27e9755",
+        "driver_roster.csv": "004e4037c76e87c7a802f01b4f32543f4efd567e145fa07787537d4342c2744a",
+        "driver_activity.csv": "9c6531a7df870b96bf2bec3c0f12b0429802686e1cc658e240e1354710d2d589",
+        "journeys.json": "a42d96752a0d77d1b686210b239033b905e0c7dd3fc2af6a8fdc24e58d3c1a33"
+      }
+    },
+    {
+      "trial_id": "current_lateness_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "9e488f0fa0a5bc19a6ce12afb424f89600b0c2157f9d137177aa016ca36b61d9",
+        "movements.csv": "6efd8be2451c6ced5ed3f4fd9ecb35d01db25f5c33d2ddd62909e10982af0644",
+        "order_results.csv": "47dd0154727e3cf6c2ece29ba1bed0a4ce82f76aa4fb9b95d73f8924295b0088",
+        "item_completions.csv": "67835b50fc6be152f366bc537249c4d6a2135f114ebcfbcb645ecc29ba1ff8c1",
+        "driver_roster.csv": "6dd72f6a327e54dadcf7e038a1928cec27eec200ce3bc7afa10c65f2faf9c2d2",
+        "driver_activity.csv": "ffcae729d3fbbeef5ba8491be39c84df9b3212afca764350164ca5a46dff1536",
+        "journeys.json": "c38069ad9f16da3dd7219573dee70be8fbe95c224bdd3ea0336f654c430874da"
+      }
+    },
+    {
+      "trial_id": "current_lateness_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2f39a02f50b80ceaa27bb1f8f7ab02083206bf44c19ca1280b2f6dbed005ef7a",
+        "movements.csv": "4d63697e1115bfba6fc2d1de6ef507c00e3a215b88b3cc5284a5bb36d081fac2",
+        "order_results.csv": "d02ebcffa0b003e6fef22969eae90dacab67fbdb2a3722215cefbd7b685e54bc",
+        "item_completions.csv": "c8ff608911eba2e8d6a00049be94a81fbe32c83d282b3ff39d926a304a354e1b",
+        "driver_roster.csv": "34f9db384a7d976d4f5f2d71a02be4bff69ec987fff19775a8469e8aa2e4b771",
+        "driver_activity.csv": "f953617506f756319169788066ba958c77513976d11beca493f8e7918b60f1a1",
+        "journeys.json": "b8e0c31f297b4f4ecd3261786ad7b2154bcd8ee12d68c5832b03bd203ae1d254"
+      }
+    },
+    {
+      "trial_id": "current_lateness_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b69ab5adc765ab69e32e48a22ee5aaca5cf34ea3b83d4e0003934bdee6138060",
+        "movements.csv": "ba5df6a1fc0498a7970cd24cc3caa55100afe82c1613e1c4f6764ef4f96daf30",
+        "order_results.csv": "4a9353f7916d0e0eafd07f8cdd6399f9c6aa7db0173572533a05d05778975f68",
+        "item_completions.csv": "49928375d1151cd67d7210265fcede028b1ccc6ebe9071bc8395194085b5277e",
+        "driver_roster.csv": "7379f02d59784b5ff3d11ad01a83f8988dc9c174ef6bfd6a3a4ba037da046c65",
+        "driver_activity.csv": "c0269fbcf49e4ae23ad68deb3f97a9fb9bcf8c6feadabf4c0675fb90f6339c90",
+        "journeys.json": "fd61b99cfcdca7304520fa65d7cda573ee8736c1258b042237c66cf5866ea53a"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "269980fd906167c22582c598b6b4489216a23c76641aea5a2a255eeb5067732c",
+        "movements.csv": "b80aa2c5c5cf7bf4b9e385808d7de8f3cf858e6a10f4fdb81e2d0b1c0810ecca",
+        "order_results.csv": "72ea19af4783bfbcd36f0f3fbcb83bf46e8d9b52095bf721ae0ca7544dd6ad46",
+        "item_completions.csv": "f3db521a93c1a15a44e5276b9139aded0b91614dbbb6ed0fa4114424e5e754fd",
+        "driver_roster.csv": "909f68c8d07688b4c29c1bee9da847c96b6e3c3f1f499171ae20923e9101edb5",
+        "driver_activity.csv": "cb7370849a93d51bc81112e9ab5a0e4f3f14c36516f89c56d688c9ced65c3985",
+        "journeys.json": "53186a38dd7f4fa7ed4247cdbcf1dc97ce1bab7781ff4458efe3c5a7c3044016"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "954a985448fa6414327495308b13f6cd39c92488ac32f140c5f154e005d74705",
+        "movements.csv": "9f12ef09ae27b2ace0f517e903436015c675a7d02cc59a00950bf4eadddf2220",
+        "order_results.csv": "181427f668aad22748aa5660a088405525238668899c6d47c513ebdeaccb3d7b",
+        "item_completions.csv": "b6979dfc1fbfbe983596569aa4b45e97b780bfee7d6ab685da7708bd0d6cfd34",
+        "driver_roster.csv": "0dc4ea957a22af9f4d9c9940efe08cfa885670622053c29d36a420914a3de52b",
+        "driver_activity.csv": "022ed96693fcb03942efe5c42376751a73fc4e77df6109dafd0abcf9073d02fd",
+        "journeys.json": "b0afc7d241a7dcb3e5f5febfe05515b5bee97c0c7d28d4bb2695243c8e412935"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "a808db37172037ef6ed4cb707546132f7055a88c375873bf2947c5f43e5d0624",
+        "movements.csv": "6851d857a80e17a806d3d3210ce2c778364fcf5aed11ac113c57b9f7a6fa9b99",
+        "order_results.csv": "4781f4abc2ed05e55eb1009de03404b89851f7f5f64accace75dc338c408fcdb",
+        "item_completions.csv": "7257712e36c41804f91b91dd2e8c9e8eb0e890b8876562b680a952c992186bb2",
+        "driver_roster.csv": "ce4d626c0dfb4c9ce0bac69ae27ca69c5a91bde65f4df922654cfa226750e972",
+        "driver_activity.csv": "2683776e5c8c3d337894af6bfc93198d1d82c526697ee12c24aa32d10435440b",
+        "journeys.json": "c6b3135a1e75ef04f14376f4c0ad674b7788979e22aea15f110f21cb2f20d936"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "1598ca98fce50dd35b6a39eeea2f6ef4ecf95073633f134bb833a9589bab2d6c",
+        "movements.csv": "a37dd8bdb41f8ced1b236b1d0246dc276eab9b670c84ca87b7e36c00d1701a58",
+        "order_results.csv": "4ada37650cd96099143283aa9dbdc4fadab685cf66da8d03526e5b43b9d5c751",
+        "item_completions.csv": "de16429f6c7c0fea452363d4aa36c49504549f495d73378edb8c1f5068ff052c",
+        "driver_roster.csv": "7be666813b01b6e64b0ec3357539c11bb664a8fd94b2e5a87449f8ed963f5612",
+        "driver_activity.csv": "d1bfbcf56d7ab0dc3799303a37848cb862cb38862ae0a231809e68ce65f990e1",
+        "journeys.json": "0eeb46e8993c96d535220bd98e4066a1ee61c483092a089b177ee0d2396bc17c"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "3a226f38102ba57adc4180b06c9f7faab6f9a4296a976d026b666ca7e94753c5",
+        "movements.csv": "a3f427d3a1564978cb426d43ec8411e66fd83dfc7535246c8e826b6638a14e79",
+        "order_results.csv": "b1f392d538495b2b5682ecfae85ac2cf13df9fc37bb889bd5420c1b52620eb99",
+        "item_completions.csv": "8e776c71dfffd628d379b50d8c2d274dcd5b474944999df1f04bbcc45960582c",
+        "driver_roster.csv": "2d5a72d593062ee4f7aa1c2909520898d16951c182c2c515fe1797f496b909e0",
+        "driver_activity.csv": "c6eebadedfea82cc2942bc644750cb918741172b0d541e002f3d51f0a5d805b2",
+        "journeys.json": "b290dee8536e0c3d1e5301d47e79fbde705e31bb50836d3504cc9b930f3d624c"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2d86c7e63af82d355b36da41b9f5c16dd9ba92433ed58ce61cb41095fe8d55e0",
+        "movements.csv": "38dfb1064c9d56dc7a276d1b3975747be14719604bd47ee2b1657954047b2d40",
+        "order_results.csv": "338ac95be8a6e58e7562dae19be8d3920decef61efc2495e6ba2de94c68f91e1",
+        "item_completions.csv": "2ea0852e4aa70388e7bc8afc47342c864c48233225fd396957abd108856dfa44",
+        "driver_roster.csv": "16353b3276a4f813c4eceb68361fa1abc199ce44f7783f29debb8900297abfca",
+        "driver_activity.csv": "d973f5536da4e7552c6d21b35b4361a8faf76c7a25c1801176e5a006cd8f8243",
+        "journeys.json": "5b7afca5fd94e0a5e2ce2e39b487a0eb29c8c7c9dbe80a27b0da4e1a4d5dcc48"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2d86c7e63af82d355b36da41b9f5c16dd9ba92433ed58ce61cb41095fe8d55e0",
+        "movements.csv": "38dfb1064c9d56dc7a276d1b3975747be14719604bd47ee2b1657954047b2d40",
+        "order_results.csv": "338ac95be8a6e58e7562dae19be8d3920decef61efc2495e6ba2de94c68f91e1",
+        "item_completions.csv": "2ea0852e4aa70388e7bc8afc47342c864c48233225fd396957abd108856dfa44",
+        "driver_roster.csv": "16353b3276a4f813c4eceb68361fa1abc199ce44f7783f29debb8900297abfca",
+        "driver_activity.csv": "d973f5536da4e7552c6d21b35b4361a8faf76c7a25c1801176e5a006cd8f8243",
+        "journeys.json": "5b7afca5fd94e0a5e2ce2e39b487a0eb29c8c7c9dbe80a27b0da4e1a4d5dcc48"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "6d9e2fa2c0f32c20a01c29b520d1fe9acf0eb41c0d216d09bc96e711f7a9f20c",
+        "movements.csv": "b0956406c0968b0201617cfe528fd28c6f0b9016872253a51a1af5c27f93eeb3",
+        "order_results.csv": "d405791c8f9a1a98d99d2a965d1e6a66a9a08b7de4bd765679a4bdc0753e1cec",
+        "item_completions.csv": "9add905b2bcd187ccf4d5a5d88fffe425230e3c34f34181b3621188a34449dae",
+        "driver_roster.csv": "24b9932aed4bab8affba8ab731fe98f3f0baffcf8801783b55414ee859959dfd",
+        "driver_activity.csv": "7e60da9d2cd3c2e909169786d5c22b248e82806fff1ac7f8bff3c2ff6e575119",
+        "journeys.json": "7e176068d3f3b24bc7aa2995c4dbb37e591cba2ebe5e096bd9e965d6c3d5ee05"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fe5cd6df8c0f4e96f3a5df06e52667a1e34468b2705bf62d9b096e50fb5ea72b",
+        "movements.csv": "24f7cc07d9dc1c999b804f362224deaf4946b63c3515929bbaeca9726c910fc8",
+        "order_results.csv": "03a8260c2a85bb9acab3c3d05e8fbd7bc587e9152c98162ea8d2f1c6f30ff5b4",
+        "item_completions.csv": "58aa59bed2ee6ee033a29c28a20163e9d4b8213d0b47c7fe4f3f141d6f333c02",
+        "driver_roster.csv": "9fe9b62b5e176ebd4974af730c0f59e763d3ca9455bb4e005eb158a5571b1952",
+        "driver_activity.csv": "107b34f47d6cebc8b5926d0d986f324b9a8974b3d57df8806d933a899f5d58b5",
+        "journeys.json": "2c9be65a175844e444fdf21e21a7411432f854c727b37b8fc08e8bed9bac57a7"
+      }
+    },
+    {
+      "trial_id": "Site71_equal_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "d4f7a95463193c0e748a98d4fb2b26017ddf892d2500e433beaff19fa5567fff",
+        "movements.csv": "ffd85fd82f92493ed47383292a4193b67f7ada0d92fdaead41c14cb34d42af4a",
+        "order_results.csv": "3c9d6525cbd2ade2967a14d705fefddd6bacccc7a5221023a123cc38a4b7306e",
+        "item_completions.csv": "cd073f13c4a271e542bd2a5a55ba09c6eea076fa8194aa4b4d0a98c0a083bc95",
+        "driver_roster.csv": "11cc7f619f31a58742f3506ac4408c60a17412912340c4043051aec75265be10",
+        "driver_activity.csv": "c3d2e5a8a3599d0db069c4b00dc9bfe92a8169718202d13428fba39ef176849e",
+        "journeys.json": "a7ea155db1170aa85d10ae07fec02d0a043b3614bfcf43957367b61b69d97885"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "269980fd906167c22582c598b6b4489216a23c76641aea5a2a255eeb5067732c",
+        "movements.csv": "b80aa2c5c5cf7bf4b9e385808d7de8f3cf858e6a10f4fdb81e2d0b1c0810ecca",
+        "order_results.csv": "72ea19af4783bfbcd36f0f3fbcb83bf46e8d9b52095bf721ae0ca7544dd6ad46",
+        "item_completions.csv": "f3db521a93c1a15a44e5276b9139aded0b91614dbbb6ed0fa4114424e5e754fd",
+        "driver_roster.csv": "909f68c8d07688b4c29c1bee9da847c96b6e3c3f1f499171ae20923e9101edb5",
+        "driver_activity.csv": "cb7370849a93d51bc81112e9ab5a0e4f3f14c36516f89c56d688c9ced65c3985",
+        "journeys.json": "53186a38dd7f4fa7ed4247cdbcf1dc97ce1bab7781ff4458efe3c5a7c3044016"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "954a985448fa6414327495308b13f6cd39c92488ac32f140c5f154e005d74705",
+        "movements.csv": "9f12ef09ae27b2ace0f517e903436015c675a7d02cc59a00950bf4eadddf2220",
+        "order_results.csv": "181427f668aad22748aa5660a088405525238668899c6d47c513ebdeaccb3d7b",
+        "item_completions.csv": "b6979dfc1fbfbe983596569aa4b45e97b780bfee7d6ab685da7708bd0d6cfd34",
+        "driver_roster.csv": "0dc4ea957a22af9f4d9c9940efe08cfa885670622053c29d36a420914a3de52b",
+        "driver_activity.csv": "022ed96693fcb03942efe5c42376751a73fc4e77df6109dafd0abcf9073d02fd",
+        "journeys.json": "b0afc7d241a7dcb3e5f5febfe05515b5bee97c0c7d28d4bb2695243c8e412935"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "6fe9dc80d4e40d3a59f940e3ce3ed0f93ff11ed10f2113a40c10e1bbea34355f",
+        "movements.csv": "ff88e06ec91247fc1d93bf4054802656940f5da5ce7e884ba2b2157eeee11c31",
+        "order_results.csv": "e38885b804297704cd0f1efe5cc9c52b496f361bbeea01d1c70835cdefd4deda",
+        "item_completions.csv": "83459c2a01c8f565d36e86711d8bfe29379da06c1ec120284292b6823adb672e",
+        "driver_roster.csv": "1e97981b48d79e0c9a57e6fc8794eeeddabf6e7287131f1acd60547134bba43f",
+        "driver_activity.csv": "79a3a53030d9b25b57e9d7891f3f43f49fceb927a3d73e8c24a6e730f708f06c",
+        "journeys.json": "61f4cfc00430bd3bfa9c88605997d914b185352f0bb35433afcb7bd9dcbab784"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "41a6d4f55d56f0fdfa5d5d538a9aa555fdf6604a9f1fe96d8ea5a853c1a09b7f",
+        "movements.csv": "e64292d45e2e8552c0216d908a630715d8a78574f28c3c0ffebff206bbe1f1b2",
+        "order_results.csv": "dc0f7e4b1f489ab8dd8f82a5c984d2ef9f51f65deb279bf54a0e7acdac380830",
+        "item_completions.csv": "77cc05196276df865808809b6bf320ec689d52af0eb8252334ee09af377a7be0",
+        "driver_roster.csv": "001d881b564db8db85fe11b590873294881675c7a3257627e44634a858591aef",
+        "driver_activity.csv": "d2e9da2e23141f3d87ac78b3268a570cc96702d1d1a37f4c06c6af845c284d30",
+        "journeys.json": "13c909327f611c9c084f8d9cb2f3f37d6bded53fd1d442e01ce512dfe91f01dc"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "440b0dc01368a05a7694be4d9ebe8bd1b80baaf3751e404c601d0b471c416410",
+        "movements.csv": "f0a82b81ac7f20ee86668df84a6478fddcab773da1994f111cfc9bf8d59ae78f",
+        "order_results.csv": "d606b9ad90f9fa985060233ea224f5bfcebc96422ceb03997de37b9901704043",
+        "item_completions.csv": "5e7c4a712b972e0f84617160c854b7dae3244de6e076f0c711f02d5707424e7b",
+        "driver_roster.csv": "2ed9b83c7d6e920f92e858da4b4f7a39d78c55cb8bb30d6ae8075397e818ae86",
+        "driver_activity.csv": "26c6885c004ff30b6c3cac1e0f8070bc2f50115bc3106dc750ff49f2341cf383",
+        "journeys.json": "cbad84f5f9ab29e992a6e29aa0e0ada25a232519b5dd5bdc4640b509d616e15d"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "cfb4991818bee15a9d65cbaae1425203c3671618fc30e24e8d66ad24816573c9",
+        "movements.csv": "623a76779056029b008ad5e93ca17698f507ce3aabadfb669d8b541d08b4c4d3",
+        "order_results.csv": "8d789482148b1ca0c75ffe001766b08f69027292a13e0f70da65da4c064a1dfa",
+        "item_completions.csv": "ed57184fa38d65d4dbaead8b40daa30ad29fee0477658e67d31a10a681e42273",
+        "driver_roster.csv": "630e208b62ea68e3bf487a6eaf4aab3534fb0e71771837b9c50ef7e1a1ab1f27",
+        "driver_activity.csv": "507b23865e5ce54672752d5767dccbc5972d033dc2e7a4e91d58b2437b478eb8",
+        "journeys.json": "29cddd73c7892fd6343fe9023c1dfdf6b0875c6df2602ced1ee598176d22c7c7"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2e24f1798a32b00b99d31d5422650f0a9d731e8a1064a5094a3235e81d3eea24",
+        "movements.csv": "1b1897f70428f01e2887d85980fdba6d784b32a1ff0b7d07f7515597e582a026",
+        "order_results.csv": "84250bc9a1d2f15e689619b7d7977b4e109a1110aaebc81e0e09d2fda4714cf9",
+        "item_completions.csv": "5b8224fef2f6139d1a7fb2beb42f0344847ff369f72973c8dcf2adf55b8b13a0",
+        "driver_roster.csv": "cf54d47cd333689c1710ec49c2cb7708662c339ebb458afd383cfdc9a0021526",
+        "driver_activity.csv": "3fa2ad3bef32910b7fe0b5d06b4c5880ab8d7db1da6246585343aad8f6f8a94d",
+        "journeys.json": "15ddd18f8977011c55c3cc7a80f5522512d23186a4283bd547fc17a7b42653ef"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "ea1e7efe102336a6bf3a7b05f39890f4fec74bbac7e2c0f32daac82714a59294",
+        "movements.csv": "8cfa0b2fb46364c598438f9afa3817ef2c7584ca006153c21e7cbedf30d94e22",
+        "order_results.csv": "e900fbdf9417b67d40a9c58544b07d456880bc0d294e40e56c1ae4c324834436",
+        "item_completions.csv": "66a3a2cca6bb50bcca1188cc9cd76461dcef9f6aa1b983cddf815a5fed40bd97",
+        "driver_roster.csv": "550148c3c071124633044b0876faf1aa8fbd3da172f79037d9c3256d1684d379",
+        "driver_activity.csv": "aca6162ba21e1aca08147c8f444e43a6ee9e092fa626879f9ff30b334c62a2b2",
+        "journeys.json": "90adaf58260816e5e3cc3da2386fd12bd6ccb82bfb55f698831161340d81fce7"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "27ebc1a5a9d7f1e847461f694da0943deab6a7d0698a893cdc89c540c7d65c64",
+        "movements.csv": "82c0fd62f744bebafb97eb5cfe8252c828049b569ad45d154dacb58f23e4b38c",
+        "order_results.csv": "fe6255b80c12dc6de4b465f7e941983e2e5e68cff5576a76dc5ff0bf89facea7",
+        "item_completions.csv": "624f769bad9122b811ba762da6d0cc4649803e85617afd095f0d7f5c0092130a",
+        "driver_roster.csv": "86deae411f2f9080fad4e548070e22b7d6dcb788525d98e8ff1d9cbede0b3114",
+        "driver_activity.csv": "1fb75a3bd33f4ed158bda92329c0910dcdb4e796694097370d491a233d16071b",
+        "journeys.json": "c57b308ba0c9bab226b8cf5fd3304f09f4f7d11051d59dddc96945e3c2d73444"
+      }
+    },
+    {
+      "trial_id": "Site71_distance_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c03f3034d2c021025bde9b342095643c9417f346a6477e95c4ddc8a1ad53fd40",
+        "movements.csv": "89f36684de94d3a8d5f7b0b65e6d5979341dc48145ff0407bbe1ca6a9184a64a",
+        "order_results.csv": "197e2770c8354bdf900bc4544bd3e073c8194e211b365a596c54a30d43e66b07",
+        "item_completions.csv": "a41db5f2e61fda7cf18a7006507b4a262193d36543c0f55e7c444fd482fc36bb",
+        "driver_roster.csv": "d6556583934ae290b5afddeeccd4228a7e5ed93d434470f49de8e7db0c5c375d",
+        "driver_activity.csv": "d913704a3697b3481a6265aeae4d200a938372fe8552768ac8ce5b28d915328b",
+        "journeys.json": "924ccd5b138e703c99b6bdd13212e7b2d5e762930ef805829cd705e7323d7ce8"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "269980fd906167c22582c598b6b4489216a23c76641aea5a2a255eeb5067732c",
+        "movements.csv": "b80aa2c5c5cf7bf4b9e385808d7de8f3cf858e6a10f4fdb81e2d0b1c0810ecca",
+        "order_results.csv": "72ea19af4783bfbcd36f0f3fbcb83bf46e8d9b52095bf721ae0ca7544dd6ad46",
+        "item_completions.csv": "f3db521a93c1a15a44e5276b9139aded0b91614dbbb6ed0fa4114424e5e754fd",
+        "driver_roster.csv": "909f68c8d07688b4c29c1bee9da847c96b6e3c3f1f499171ae20923e9101edb5",
+        "driver_activity.csv": "cb7370849a93d51bc81112e9ab5a0e4f3f14c36516f89c56d688c9ced65c3985",
+        "journeys.json": "53186a38dd7f4fa7ed4247cdbcf1dc97ce1bab7781ff4458efe3c5a7c3044016"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "954a985448fa6414327495308b13f6cd39c92488ac32f140c5f154e005d74705",
+        "movements.csv": "9f12ef09ae27b2ace0f517e903436015c675a7d02cc59a00950bf4eadddf2220",
+        "order_results.csv": "181427f668aad22748aa5660a088405525238668899c6d47c513ebdeaccb3d7b",
+        "item_completions.csv": "b6979dfc1fbfbe983596569aa4b45e97b780bfee7d6ab685da7708bd0d6cfd34",
+        "driver_roster.csv": "0dc4ea957a22af9f4d9c9940efe08cfa885670622053c29d36a420914a3de52b",
+        "driver_activity.csv": "022ed96693fcb03942efe5c42376751a73fc4e77df6109dafd0abcf9073d02fd",
+        "journeys.json": "b0afc7d241a7dcb3e5f5febfe05515b5bee97c0c7d28d4bb2695243c8e412935"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "55bfb25be81b0c935816fdb7952f2ee7dcf89026663084e5ec7ac880210883bc",
+        "movements.csv": "2f40b87babb1fdbfa9d8d35be2234fc627a8549cdeca62476023de6572539f60",
+        "order_results.csv": "db3de71255aff5c6e693e87048d4a7c894fac51df4b10671837df882f3e85f8e",
+        "item_completions.csv": "c0a0c6d5b94339cb8326c5dded1e00b4698fd8d2630e53efe410789a57bfd1ce",
+        "driver_roster.csv": "b75d196e385a347c25cd732519b9397a0ace4f76a1a71ab04aa29b35fb0d6399",
+        "driver_activity.csv": "9c6feeeefbb8c1e09c187f319e432360951ee2af85c6c22dfa3e350a5f1e2a17",
+        "journeys.json": "a577f946480ad048ff0c987bc100ef9f9149f5c4f8af244e58f5592a022c54ea"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "7ef043e2fe404525902bcc2a3c8510607505142be19987b9e98b1d2c3c2dfee1",
+        "movements.csv": "d22b049017192a8eefe14c20c06962b08e58778f4a68da93f286718453f49f0a",
+        "order_results.csv": "99f11299ac9bfb27f370dea5449a7f8d82c0cbcf8494e9148058c41b5cd0fb57",
+        "item_completions.csv": "69b53d79139c20fe4d60f30e519b9dfbc2bf3aa6a62d429a197de88106b5ef4b",
+        "driver_roster.csv": "cac2a640ea3d2e031683948844d38a6f35bbbc6ded8eb39a965443fffa703942",
+        "driver_activity.csv": "a8843d5ac438218d2f2e5609e5f29048fc2b0c2e324d5ecdd6e8bfdfea4a2fcc",
+        "journeys.json": "fe6833ffd1f7bbb2a7b17e4672a0793873aa6f93aeaedc68b4eec425254bb811"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "df827c4ad27901536f0ad332d488519499aa15a19bdd0da97276b3488f830106",
+        "movements.csv": "215cf6a0c69288c168c0c48ed106f9ccec5a0f8d08ba5383062f310e947c167a",
+        "order_results.csv": "7612211559a21010369f5b92d86901d1863b536ba350b0eff4602c6882c68e73",
+        "item_completions.csv": "6edab63dde1fe951f0ecb970c397729c8d1cb2154c33ae8ed00ce9499eb67627",
+        "driver_roster.csv": "95bf4eb7b5bd86eb5c22babcfc2fd46d2eb678e501e780918420cedb6e8916c5",
+        "driver_activity.csv": "3238f9ddc16683bf46b467c1119e564586dd7e00f439d31c232d7e934f28f534",
+        "journeys.json": "51f9b87a4375279b34c752598317e1316ffe65df902f87580974609657d0614e"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c1f699ed615c4c3151d6b495e602d445a414a88701681d94be542a22b13b6ea1",
+        "movements.csv": "14c3ac2878e88be7f79a3d32eb42d77640ed28fec7450b8e4f3489f2fc98dcb0",
+        "order_results.csv": "fbb4f026a8f2c0ff6d9c23742bbc4a70861cb01330e1aabb61f8fc8f1ac6042f",
+        "item_completions.csv": "f62707111fad6fca68c0ca9ca0f242ab0e896d9a0f002663f9914a72e0ed3d3b",
+        "driver_roster.csv": "3abd1bca6986d3d4ab1483019bafb0905653af3d81d02644be7f9e7af8ff7afa",
+        "driver_activity.csv": "516489bdf12a78eca0ce91b1686608b245240b055c7d7029c8c548fba3ba9484",
+        "journeys.json": "5988ade88b5de7bf59cec2bb1751292876a735f714debeda5964880586ed0396"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "52642c3086a3b88327180cb4dd775d22f16a1c8731fbf0e743463cf4ef85b1f2",
+        "movements.csv": "475e33cb1ea319240c81456a4084f0fe974498b62af78d34a0502d5d218eee51",
+        "order_results.csv": "b7b261c586a768e7baef508d60ef78c014b4df693709f22a0e007ec960c16996",
+        "item_completions.csv": "abc25487e73c888598f8566a99086f920d9d57409c97fdf7c254b730d8ca6abc",
+        "driver_roster.csv": "819ee7f05058890e14e3cfea9ba6d0485cd8a37781896ee2de345d8b39547cc3",
+        "driver_activity.csv": "65306a93ad4c3aa6843f590cbad9544691a4b507152bc66c4c04a24b9daf442c",
+        "journeys.json": "4a3aec94a5fba11604edfc0e49b820aaacf7c053032479cfc606011fc2037e65"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c1f699ed615c4c3151d6b495e602d445a414a88701681d94be542a22b13b6ea1",
+        "movements.csv": "14c3ac2878e88be7f79a3d32eb42d77640ed28fec7450b8e4f3489f2fc98dcb0",
+        "order_results.csv": "fbb4f026a8f2c0ff6d9c23742bbc4a70861cb01330e1aabb61f8fc8f1ac6042f",
+        "item_completions.csv": "f62707111fad6fca68c0ca9ca0f242ab0e896d9a0f002663f9914a72e0ed3d3b",
+        "driver_roster.csv": "3abd1bca6986d3d4ab1483019bafb0905653af3d81d02644be7f9e7af8ff7afa",
+        "driver_activity.csv": "516489bdf12a78eca0ce91b1686608b245240b055c7d7029c8c548fba3ba9484",
+        "journeys.json": "5988ade88b5de7bf59cec2bb1751292876a735f714debeda5964880586ed0396"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c1f699ed615c4c3151d6b495e602d445a414a88701681d94be542a22b13b6ea1",
+        "movements.csv": "14c3ac2878e88be7f79a3d32eb42d77640ed28fec7450b8e4f3489f2fc98dcb0",
+        "order_results.csv": "fbb4f026a8f2c0ff6d9c23742bbc4a70861cb01330e1aabb61f8fc8f1ac6042f",
+        "item_completions.csv": "f62707111fad6fca68c0ca9ca0f242ab0e896d9a0f002663f9914a72e0ed3d3b",
+        "driver_roster.csv": "3abd1bca6986d3d4ab1483019bafb0905653af3d81d02644be7f9e7af8ff7afa",
+        "driver_activity.csv": "516489bdf12a78eca0ce91b1686608b245240b055c7d7029c8c548fba3ba9484",
+        "journeys.json": "5988ade88b5de7bf59cec2bb1751292876a735f714debeda5964880586ed0396"
+      }
+    },
+    {
+      "trial_id": "Site71_fulfilment_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c1f699ed615c4c3151d6b495e602d445a414a88701681d94be542a22b13b6ea1",
+        "movements.csv": "14c3ac2878e88be7f79a3d32eb42d77640ed28fec7450b8e4f3489f2fc98dcb0",
+        "order_results.csv": "fbb4f026a8f2c0ff6d9c23742bbc4a70861cb01330e1aabb61f8fc8f1ac6042f",
+        "item_completions.csv": "f62707111fad6fca68c0ca9ca0f242ab0e896d9a0f002663f9914a72e0ed3d3b",
+        "driver_roster.csv": "3abd1bca6986d3d4ab1483019bafb0905653af3d81d02644be7f9e7af8ff7afa",
+        "driver_activity.csv": "516489bdf12a78eca0ce91b1686608b245240b055c7d7029c8c548fba3ba9484",
+        "journeys.json": "5988ade88b5de7bf59cec2bb1751292876a735f714debeda5964880586ed0396"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "269980fd906167c22582c598b6b4489216a23c76641aea5a2a255eeb5067732c",
+        "movements.csv": "b80aa2c5c5cf7bf4b9e385808d7de8f3cf858e6a10f4fdb81e2d0b1c0810ecca",
+        "order_results.csv": "72ea19af4783bfbcd36f0f3fbcb83bf46e8d9b52095bf721ae0ca7544dd6ad46",
+        "item_completions.csv": "f3db521a93c1a15a44e5276b9139aded0b91614dbbb6ed0fa4114424e5e754fd",
+        "driver_roster.csv": "909f68c8d07688b4c29c1bee9da847c96b6e3c3f1f499171ae20923e9101edb5",
+        "driver_activity.csv": "cb7370849a93d51bc81112e9ab5a0e4f3f14c36516f89c56d688c9ced65c3985",
+        "journeys.json": "53186a38dd7f4fa7ed4247cdbcf1dc97ce1bab7781ff4458efe3c5a7c3044016"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "954a985448fa6414327495308b13f6cd39c92488ac32f140c5f154e005d74705",
+        "movements.csv": "9f12ef09ae27b2ace0f517e903436015c675a7d02cc59a00950bf4eadddf2220",
+        "order_results.csv": "181427f668aad22748aa5660a088405525238668899c6d47c513ebdeaccb3d7b",
+        "item_completions.csv": "b6979dfc1fbfbe983596569aa4b45e97b780bfee7d6ab685da7708bd0d6cfd34",
+        "driver_roster.csv": "0dc4ea957a22af9f4d9c9940efe08cfa885670622053c29d36a420914a3de52b",
+        "driver_activity.csv": "022ed96693fcb03942efe5c42376751a73fc4e77df6109dafd0abcf9073d02fd",
+        "journeys.json": "b0afc7d241a7dcb3e5f5febfe05515b5bee97c0c7d28d4bb2695243c8e412935"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "a808db37172037ef6ed4cb707546132f7055a88c375873bf2947c5f43e5d0624",
+        "movements.csv": "6851d857a80e17a806d3d3210ce2c778364fcf5aed11ac113c57b9f7a6fa9b99",
+        "order_results.csv": "4781f4abc2ed05e55eb1009de03404b89851f7f5f64accace75dc338c408fcdb",
+        "item_completions.csv": "7257712e36c41804f91b91dd2e8c9e8eb0e890b8876562b680a952c992186bb2",
+        "driver_roster.csv": "ce4d626c0dfb4c9ce0bac69ae27ca69c5a91bde65f4df922654cfa226750e972",
+        "driver_activity.csv": "2683776e5c8c3d337894af6bfc93198d1d82c526697ee12c24aa32d10435440b",
+        "journeys.json": "c6b3135a1e75ef04f14376f4c0ad674b7788979e22aea15f110f21cb2f20d936"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "437c91bf7e0f3d8f02ae0194a84dcef87a5032b024215dc4ba7a19cd6f729d41",
+        "movements.csv": "091a4b148538315010e287e3cc06cd18ebe7ca09c65ad7560be623b55490106b",
+        "order_results.csv": "9d4443ac6f35d2c001726c88ec20f8a0f8a09d008002cfeaf63b30cf08132205",
+        "item_completions.csv": "26b194e8124e6ee89b4dc139e1bfe9a8d9a9e48dff0d702c1902868a0d04a73d",
+        "driver_roster.csv": "eacca017feace668d943f745ded8dd26a61b8fa6ca2034fe4da0aabaaa76ee40",
+        "driver_activity.csv": "fe3719da5cf91fce0355295c0bba2c152990142e2b08bddadd2835ed6390977a",
+        "journeys.json": "3aa0545733266de0f1b5a39296dd6acc5431d88775018fdfc5d94cd34ff9d3c3"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "d9b4f08ac1bac9422bc1862dcde396e7deb663dfea74b0c6b361d2c0a12de623",
+        "movements.csv": "6816a6c685919fb93a01c3b0168cdc729931dd5560d914aee415a5529ef4f2fc",
+        "order_results.csv": "98482312d2cb6f90ac713360e7e725119e148b19bfc53789bbb5976c6d737f9b",
+        "item_completions.csv": "0237d57cbbb984636e829a682f549a462e053cce12d66a57ccd1f8fd9c5e7f04",
+        "driver_roster.csv": "bfe154fc350ff2ebde8cc93f8225881c43934f799184dbab65930e77167d8fa6",
+        "driver_activity.csv": "1e0612e91d21a820a49a5ebaa4a87cfb6433a19d17da0ae5068421094773a1e8",
+        "journeys.json": "cc41f2fa6a279aaedfa28acad7b8089fc7f6a59beee82f1e9efcc996706dcbd5"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "d9b4f08ac1bac9422bc1862dcde396e7deb663dfea74b0c6b361d2c0a12de623",
+        "movements.csv": "6816a6c685919fb93a01c3b0168cdc729931dd5560d914aee415a5529ef4f2fc",
+        "order_results.csv": "98482312d2cb6f90ac713360e7e725119e148b19bfc53789bbb5976c6d737f9b",
+        "item_completions.csv": "0237d57cbbb984636e829a682f549a462e053cce12d66a57ccd1f8fd9c5e7f04",
+        "driver_roster.csv": "bfe154fc350ff2ebde8cc93f8225881c43934f799184dbab65930e77167d8fa6",
+        "driver_activity.csv": "1e0612e91d21a820a49a5ebaa4a87cfb6433a19d17da0ae5068421094773a1e8",
+        "journeys.json": "cc41f2fa6a279aaedfa28acad7b8089fc7f6a59beee82f1e9efcc996706dcbd5"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "5e5eac862dfd0381825a2338b571eb101319551410902e5ad806ea5c80b240ae",
+        "movements.csv": "cefbad2c3ed3586a7c79555aa5562648fd26ce6b6b2204353da5e48106c1ccd9",
+        "order_results.csv": "a6fdbde839f5668a13ad04647c690e050a6ead60e3b2c4f628266a2f9c7b0f2f",
+        "item_completions.csv": "a7eb2a5eb4bead45192ab3cbcf7961d6f139bfe9169ffb3837eab0942d2f27e2",
+        "driver_roster.csv": "54d872b19a0afb483cb4fd80462757370f3753b23628662c0a2cd5b21ef3769c",
+        "driver_activity.csv": "0a6645f7469f3e022838dd5ad2739a0a438759364fa61296539554a36e7f24dc",
+        "journeys.json": "986b146265452c25decdb80e96f0f45e073c48eb4cf07e913d1d1630227428a7"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "d9b4f08ac1bac9422bc1862dcde396e7deb663dfea74b0c6b361d2c0a12de623",
+        "movements.csv": "6816a6c685919fb93a01c3b0168cdc729931dd5560d914aee415a5529ef4f2fc",
+        "order_results.csv": "98482312d2cb6f90ac713360e7e725119e148b19bfc53789bbb5976c6d737f9b",
+        "item_completions.csv": "0237d57cbbb984636e829a682f549a462e053cce12d66a57ccd1f8fd9c5e7f04",
+        "driver_roster.csv": "bfe154fc350ff2ebde8cc93f8225881c43934f799184dbab65930e77167d8fa6",
+        "driver_activity.csv": "1e0612e91d21a820a49a5ebaa4a87cfb6433a19d17da0ae5068421094773a1e8",
+        "journeys.json": "cc41f2fa6a279aaedfa28acad7b8089fc7f6a59beee82f1e9efcc996706dcbd5"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "5e5eac862dfd0381825a2338b571eb101319551410902e5ad806ea5c80b240ae",
+        "movements.csv": "cefbad2c3ed3586a7c79555aa5562648fd26ce6b6b2204353da5e48106c1ccd9",
+        "order_results.csv": "a6fdbde839f5668a13ad04647c690e050a6ead60e3b2c4f628266a2f9c7b0f2f",
+        "item_completions.csv": "a7eb2a5eb4bead45192ab3cbcf7961d6f139bfe9169ffb3837eab0942d2f27e2",
+        "driver_roster.csv": "54d872b19a0afb483cb4fd80462757370f3753b23628662c0a2cd5b21ef3769c",
+        "driver_activity.csv": "0a6645f7469f3e022838dd5ad2739a0a438759364fa61296539554a36e7f24dc",
+        "journeys.json": "986b146265452c25decdb80e96f0f45e073c48eb4cf07e913d1d1630227428a7"
+      }
+    },
+    {
+      "trial_id": "Site71_lateness_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "682be9a2443fd34aea1d5cc62321f2fe8a2153953141234b4a02dda29f247529",
+        "movements.csv": "d820664471ad62a60eb4af80f36e972bab1a31daa07668ef16fc5ac692701235",
+        "order_results.csv": "e9b472d8e308dc761e3612f91e28bef8d6a081e3c2087efb15fbf3ea8085f82b",
+        "item_completions.csv": "cff35e9d08f7ce7004632de163f35d5474e0683bb0b15c76a777bbcf064275fb",
+        "driver_roster.csv": "09ece11064579d2064f731d4031f93328fab1fbcb2a6a995c051450dd6a5638c",
+        "driver_activity.csv": "2d6312785a866a3ccb9b69fde226b89d15975f3a0c1dbdc9994d0da20ce19292",
+        "journeys.json": "8bb508aee4ff00e3f1b0e2317e6e871910ed592d8c3d351c3bce9b944e48c607"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fad5f80bfc4b10b2a71f6ea453748100acd46aada8597756489179abbfbe6fc4",
+        "movements.csv": "1ff9264d71010b7ee58fa3c94f2a2fd9d82bfd0be6591e5c6e887ed03f50ba6c",
+        "order_results.csv": "d8c3aaff984ee718d0e1c946425b677a69c5fbd5e3127ecfc003fb92d375d5b3",
+        "item_completions.csv": "561cab29f6b127434d216b79c3f718b1437cbf740f43a60f9d8c265102c11309",
+        "driver_roster.csv": "beb8ed22f5d7f6edfe96a16fa7ac45e8c78f5d5d411d2ec72037e99b66fdf7bc",
+        "driver_activity.csv": "629e9886d28be95b475f883acf5fd92c2ada1fb3938d33a8fff3a5ee36ea591b",
+        "journeys.json": "834a116a43d6d6da3059d0cf7f0a7936f43424e5ae54b77da84e06163f7da12a"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "80ab32db7e93eecddcb4321a3b4703da58359416052901beca48a8d7eab78967",
+        "movements.csv": "853deacfb6e3891787cecf89403d497bbcf13380690ac0d3c19fdfab010dc93a",
+        "order_results.csv": "7bcadb6cb54636e74bd68d9adc79cfa83750c68aab81eacac7158b05ce1472f0",
+        "item_completions.csv": "b01b6f5c1e7f6c8709cd655fb137b5fd0fb74d3c825ac5f250b305748274c0d5",
+        "driver_roster.csv": "9c5a4eec17283615912a97d4fe4b665dfd8688424d0e5170649490c71bebde7f",
+        "driver_activity.csv": "f999b6f4c15171a311613fae5c7c71786e67281bbfe81a2c84d5da65a08f7e68",
+        "journeys.json": "273d2f2045e822c597c963c02459ddebb8fb708b89937e2651d9cef63ef0bef6"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "24243d9b8cd582c4e1cf52312a3e1972fa642ca84d1a3035043c59678a651dd7",
+        "movements.csv": "92485262a99160d2d5a31fbf18dce5cfa890c1f6183a8da3fe8e31640844eb2d",
+        "order_results.csv": "41f9b11032d6bfc1580fd31f9337e18468c05d89a88a4d22775cde5e4e77f682",
+        "item_completions.csv": "5a6997e37ae9075c4fabfffbe1d9c674cef8153e2ce9fd1bfa4c0673aef21924",
+        "driver_roster.csv": "896090dfa2c2dcf33b7bd81c5a713d1ab3ed700204c05960457d9b40581888ab",
+        "driver_activity.csv": "4ff03cd06fd88279f4c5a6bf3fa2552d4a8b51d43403926e4e8af97e2ef18c72",
+        "journeys.json": "56cfc01962ac5bb92e9599272da19872f2030fdadbf9a3254510280eceff3ae8"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "9bc5cd9333557d69e206b7102f6b2f2736526b33f24672e155b6ab63a35099cb",
+        "movements.csv": "8171926a924d441e6710fd740b175620df27439aa8a2ff27dddc02161a3238d3",
+        "order_results.csv": "fd8e958cd741ac01712d31120ab01173116f07b3d22f11638dc3461342bb7022",
+        "item_completions.csv": "e36c0f9bd31d1cd0c80bcd28b4c31280e0ae606ef510b4cde8a3bf2544a887a3",
+        "driver_roster.csv": "a4fafbf2c804759d094bf415560235eb20b42a2258322fc8b8143713ba21cab2",
+        "driver_activity.csv": "c61e69441d7ed6aaecd011111bef9d12968a99d8512860b544403999db6ef10f",
+        "journeys.json": "6e37cf1ff671962e28b6a37a246f083b639391dd82f9a60eb3b2d8d592e5f4e0"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "e8e4a4ae9fb2ce0cdceccab7e04042a6fb8c9169330962dd03cad9abe482d812",
+        "movements.csv": "1d1f57aea17e363812f8023c8b92c1d64570a115c3954a8f470e025ad2ca675d",
+        "order_results.csv": "1f1c7ce04f8d7b4d492698a1259367a45035d033e2ef9d3f38f933433ce83051",
+        "item_completions.csv": "bdd068d0083701f241f852eb2534b779fa48f7889bb82577045e4da6608271f1",
+        "driver_roster.csv": "662b0926c72366ae0f9845fa064de38bdf9c8cf11dbaa6ce49ced5e03a292eb8",
+        "driver_activity.csv": "591eced75f3bdce31914086278ad28f3d2e62021df1df657f1f81c7d389dcc72",
+        "journeys.json": "ebd4152d19316785b220a7a3f92b1f51870e2e964cba731c3ca91ca36c0be84e"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "cb88106b7177fac10a7bd164c1425627a06d8d8a55142683fd4f07fbc8cb85cc",
+        "movements.csv": "8ca9ee1a67d9ef3c264678b79ce2cc58125f391e8ffdd5bcad4b1126cc2b217b",
+        "order_results.csv": "0ab1f50f0b0e9cd50ae59b599ada1ccd13e74dfb8c255b1b1d99f5209f9335eb",
+        "item_completions.csv": "d050f75dfd82c8b624b5d7b9450fd9aa5d57d544d3ebe2d8a0f859eb2d59e521",
+        "driver_roster.csv": "94805efaa125d070f6a507ad6671dcac102a30f0f99a751fbaf0d2ff4628f219",
+        "driver_activity.csv": "7b26820db7a7751edc288b1790d1bde1e98307afaab933b135cbf66adbebffb5",
+        "journeys.json": "a8203113b0cf345c8d8b0f044f68d798b6a2ef5ba3f25f5920fc7ecdf0a0fac3"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "cb88106b7177fac10a7bd164c1425627a06d8d8a55142683fd4f07fbc8cb85cc",
+        "movements.csv": "8ca9ee1a67d9ef3c264678b79ce2cc58125f391e8ffdd5bcad4b1126cc2b217b",
+        "order_results.csv": "0ab1f50f0b0e9cd50ae59b599ada1ccd13e74dfb8c255b1b1d99f5209f9335eb",
+        "item_completions.csv": "d050f75dfd82c8b624b5d7b9450fd9aa5d57d544d3ebe2d8a0f859eb2d59e521",
+        "driver_roster.csv": "94805efaa125d070f6a507ad6671dcac102a30f0f99a751fbaf0d2ff4628f219",
+        "driver_activity.csv": "7b26820db7a7751edc288b1790d1bde1e98307afaab933b135cbf66adbebffb5",
+        "journeys.json": "a8203113b0cf345c8d8b0f044f68d798b6a2ef5ba3f25f5920fc7ecdf0a0fac3"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "0036a062bc0c0e1fd4733e809425a3fe129db3168cef24760ce623d0c769c5f9",
+        "movements.csv": "9fbf28d145d1d13e553fb039365d9820df705f35a9a95ceb8523f563a8600117",
+        "order_results.csv": "26438345a528c9d1a2a0f5cd377d24c0a8c5a1b324afa03ea1701fc51236adc3",
+        "item_completions.csv": "46e47e5501b75557b4849165e9e3b251c17f5920035ff6f41a00fb384137afb9",
+        "driver_roster.csv": "f3cfc2f82286a2017ce8689ba24996921cc292246287b05d34801e7a4a3ecdb3",
+        "driver_activity.csv": "d5ffcc71cd05f97eb61dfa8400cfe3edefea34fa078ba94aef62e9237b87960a",
+        "journeys.json": "bb0d4e640be503517336a4c7474b0afdebae66bdb02717b31507978e9229d38b"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "b11b0863767f0a05380d14ceb71ecdea9fbdfff2805b4af8a41a1d99bae706f0",
+        "movements.csv": "9f38a8a2108961824bdd9bdb935f1331297e29966beda974f8eb32947ecc77e9",
+        "order_results.csv": "55146b39b55c3a63b9eacbb1235da6be0029f276885cada7539e6106a639f71e",
+        "item_completions.csv": "ccef54d403bc4b9e63eebdae872693766521b6135da9d6814148f025476258b6",
+        "driver_roster.csv": "02932370664a6f6308d239af939b6c93b417416f67c6546606dc35afc417e812",
+        "driver_activity.csv": "c1cf20ab9924b98a5cd19b4402511f76e7fed2f309a4e7ec22885194d8c5b404",
+        "journeys.json": "18d63f51d2343a0f1587f45af641a44a6c3b85ff1f8db31e04fe511334686532"
+      }
+    },
+    {
+      "trial_id": "Site04_equal_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "959b40dd51eafade39c403e9b899bdef2bd1883afdd87c9cb3b9a338eec1b271",
+        "movements.csv": "e85927f6c04d30ff3fe7210a337b83f7b8b305f3eb8c13b1427d0d3792a62e6a",
+        "order_results.csv": "c0313dfdbe17b8f677e30ee65cf571c393db52f7462ffa2b14e6d182e38066d3",
+        "item_completions.csv": "d8fb9b73f673e4c29cdbd890b84f517d852de4d35ab5505d1ce245fd4cb2be0d",
+        "driver_roster.csv": "18fb5baf7c0b303ce587ddd3f0d9604f8fd631aae7c3fdc9b6d1dfeb3185ec17",
+        "driver_activity.csv": "bae61f4c667bc3937c1d37da1d071b7d12904d993bce329ff6a1684111cb6602",
+        "journeys.json": "600c680a613544b7027d9def6c9abcafc8ad0712aa0a677c1e0a5f3c0692db0d"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fad5f80bfc4b10b2a71f6ea453748100acd46aada8597756489179abbfbe6fc4",
+        "movements.csv": "1ff9264d71010b7ee58fa3c94f2a2fd9d82bfd0be6591e5c6e887ed03f50ba6c",
+        "order_results.csv": "d8c3aaff984ee718d0e1c946425b677a69c5fbd5e3127ecfc003fb92d375d5b3",
+        "item_completions.csv": "561cab29f6b127434d216b79c3f718b1437cbf740f43a60f9d8c265102c11309",
+        "driver_roster.csv": "beb8ed22f5d7f6edfe96a16fa7ac45e8c78f5d5d411d2ec72037e99b66fdf7bc",
+        "driver_activity.csv": "629e9886d28be95b475f883acf5fd92c2ada1fb3938d33a8fff3a5ee36ea591b",
+        "journeys.json": "834a116a43d6d6da3059d0cf7f0a7936f43424e5ae54b77da84e06163f7da12a"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "80ab32db7e93eecddcb4321a3b4703da58359416052901beca48a8d7eab78967",
+        "movements.csv": "853deacfb6e3891787cecf89403d497bbcf13380690ac0d3c19fdfab010dc93a",
+        "order_results.csv": "7bcadb6cb54636e74bd68d9adc79cfa83750c68aab81eacac7158b05ce1472f0",
+        "item_completions.csv": "b01b6f5c1e7f6c8709cd655fb137b5fd0fb74d3c825ac5f250b305748274c0d5",
+        "driver_roster.csv": "9c5a4eec17283615912a97d4fe4b665dfd8688424d0e5170649490c71bebde7f",
+        "driver_activity.csv": "f999b6f4c15171a311613fae5c7c71786e67281bbfe81a2c84d5da65a08f7e68",
+        "journeys.json": "273d2f2045e822c597c963c02459ddebb8fb708b89937e2651d9cef63ef0bef6"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "f9f27db61a190a6203119ca02d183a226da8bcbc36989e376246948a1cbb3f94",
+        "movements.csv": "763f8fdf87a6ce7f243c82b861027d5e30f7b1cc959cdc5b1d051a7851cd628d",
+        "order_results.csv": "0ae34334c7ae20d39fd325903ea2c7ad28d069ce7a5c669c7da39f9929d672e3",
+        "item_completions.csv": "417c979d3781f26cdb05a252ecc73c42c7a2bab03e5fe06906851eb748afd853",
+        "driver_roster.csv": "e163bc5866c92d3abe60224ac90f0320cbdee5a824b5e005c755153bcd1fcfec",
+        "driver_activity.csv": "f04d8ad0bfd9c5a19f6de5ed258c308f78cd756cf6d5ef41fb7bb881cf6e4282",
+        "journeys.json": "aea20284ac9357b7e9ee62c57f1d851d43361d9503f13dd1b34f2f18a6ff982d"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "f787ff045be77df0451a0ad7dc56de60b22f72ad7a1e71845ba57ed1523e6ba5",
+        "movements.csv": "beac4f66306810ceffa299b10af956ff9d3658a1ba3bf0c1ffc7d76ddcdc0fda",
+        "order_results.csv": "cebd1412d48cf009471c2d2c9a4d502322e48438d8198294e3d76f1612fa31be",
+        "item_completions.csv": "b3fd3a148e338e0f6f7e6ebed482770fa64fde40c6748fd11954b53396fbffc7",
+        "driver_roster.csv": "a97d5bb99e8227e453fd7b0312290c1d401a6328f706cd9edc306545192a6196",
+        "driver_activity.csv": "31e54f82cb277b0a5f5441bcd09c8b4754133eca0ab8c0502d1edee88f086dc3",
+        "journeys.json": "a1c1cc3c43123aad087d0a2a750c638d31684cea11ecacbbfd3335f2d6c65cef"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "1d693137a101a317c78c056fa32d20f85ea0505776f4986205ed3ffde905f90d",
+        "movements.csv": "9259b1aed09af9c2663d21846a065b8c31e737fc9e215a3c7e9c60fc56c9b1db",
+        "order_results.csv": "cc5750c03dcd51ae0f88a1a1614e1fca51381ebd3421a274aeff8577c9bd2da5",
+        "item_completions.csv": "257fc095c7be49374f23d5ab5d0ae3c749c79fc6a7715ef96682416837c1af26",
+        "driver_roster.csv": "3f358dfb769098bbc21e8714e61590c0afd50923acb9b6aa266bc9dd56aaf9ab",
+        "driver_activity.csv": "9ba39702818818dcf8b49a51ee5c7f16bac152505e2a0a337a860c347dc8bfd6",
+        "journeys.json": "0d2c5ec819eccfbf422ddf4cc1a6d938f8008cfec5a4ec434cf3fa8ae04cfbb4"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "dca30706e19b2ed5f57f1b780471e8a6c9519bb56ae6f7fe94ec5c37d0c607cf",
+        "movements.csv": "2e9b202035d1c6f0f9a748eb5e5c7a7c962eaf964fcd9cefb8fd8bb8d415c962",
+        "order_results.csv": "90bcf2982ed55f810165cfa7e683b27e96f9f662378ac76ce16d5025bfb76e72",
+        "item_completions.csv": "36d11d8af7f624528f6bff8ab508adec28e128b769ba2d662b1e3debf4caa47e",
+        "driver_roster.csv": "5e596e6fa7bb87ea2b5090e28d4f4716efe2366b2ee020fad18a5114d78631d7",
+        "driver_activity.csv": "045b6a870b8d59b5054efdfa66bd2b9daffa47af60be04748d358c9ef03c1eb8",
+        "journeys.json": "7ba798ada80f7857b7af08ded526e0d7741e5f0391d83f010f75ecd96dcef8d5"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "6d2019800de507c60bf7f57d3f09c13581de19f8c35725e2fb794470ff5bd5a5",
+        "movements.csv": "d47321aa5d237cf3ecfb2d0ca3386040bcb8b56dcf4c9f3b606afccb4d1ad98e",
+        "order_results.csv": "5b88ef2df35eaec50e3fe7605f33fd8294969324541d9040c754cdb5a638b136",
+        "item_completions.csv": "bb5241c50a1815463570e49f14fea9195ea1c51aeacfe3b221aa3712ddb287d0",
+        "driver_roster.csv": "f70812a0abf8ded0ce3f993c6d9c90ea15a7fefc2fb405b9df3bd3e577308353",
+        "driver_activity.csv": "8f84a0741a1097a9e8b5fcc7c2f5f830fc8d29891589993c964eddbb50a63dc4",
+        "journeys.json": "ba5dec513f01256ed291812ba29ffa2ea30f1d5dd8309b6895350fa791565bb1"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "489cba9bdcb4997856cb52f4bef417f859ae654a714b43f7ca9c533a305c5e90",
+        "movements.csv": "5b15a717b72b76db745a80b0397548cce5047cf386379527f2c4f93267cd395e",
+        "order_results.csv": "e5c8832a0df2c979c8a2b38c8fc6de98cfe5d287daf83124656bc4b7ce4515c1",
+        "item_completions.csv": "c396d627f0ee51496f0cc0d56ba836cdd61ee6691007adbc40f5496c2aab1ba5",
+        "driver_roster.csv": "88a8805f77a989b1e628063b6503dce1ee23f293e309d8cf0a1ffd6456967ff6",
+        "driver_activity.csv": "3425d15a400a1578b14398a5a15e3e73cafee3ea16de2ca1ca1c3bf471b09c2a",
+        "journeys.json": "ce9933211ce7c7dd611da6b47e7bb21e9820f3465cd6ecfed3039bd21a413c15"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c6ec498794c4ffe7f1a6bdba43d36866cea1aa42964ed149690223dc995aefb9",
+        "movements.csv": "edab92982d2380c51f991c15edcf777ed65eca64b40feaab62a26c035bb33aad",
+        "order_results.csv": "dd39ab48c8a137077c4a7195a11e0b5a9bb52ad9da5667383de635a72619a6a6",
+        "item_completions.csv": "e888db43f5766154c2e22b26e582d4bcfb36ef0936e9d9822719c9eb67548898",
+        "driver_roster.csv": "0f5e38fdbdab762c7bb0d94cb1bf6b5fe8b0ec75138458223b56be4b0287e495",
+        "driver_activity.csv": "f94074ff0736e7574281535df8775c7bdaba63408fcf106d5d92facf58ff3bcf",
+        "journeys.json": "f99905b3dd0579b5a2efc4c0d4079bc53b425cba48407d55784a482b24312105"
+      }
+    },
+    {
+      "trial_id": "Site04_distance_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "a59b529bf65ff681cdadfdc1779b10a8b8650ae0b604f6c62f137480616f7a71",
+        "movements.csv": "ec669c0a01f75ad9a43d99b0705563f5a07714a274184512b57c01a4fd221d56",
+        "order_results.csv": "a9df83df8d31090696e16143a42013015335ac1d38945f3838c7ae3847c6f462",
+        "item_completions.csv": "66d919383746337018c5467fe44199c2a03992d92ee2ab7030c5b069cf82f788",
+        "driver_roster.csv": "c7dadbc7ec78c431d0969915d54018f19c521592b6bbd433a99c440ee9d8aa16",
+        "driver_activity.csv": "b2b5405a1bb897f5192c81c724f430ff54be85cdb50010b10da37f5a7dfc6d41",
+        "journeys.json": "41dfcf37314834478dac1bb330f05a7511f49791db5dd9498a28de1cbc5015bb"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fad5f80bfc4b10b2a71f6ea453748100acd46aada8597756489179abbfbe6fc4",
+        "movements.csv": "1ff9264d71010b7ee58fa3c94f2a2fd9d82bfd0be6591e5c6e887ed03f50ba6c",
+        "order_results.csv": "d8c3aaff984ee718d0e1c946425b677a69c5fbd5e3127ecfc003fb92d375d5b3",
+        "item_completions.csv": "561cab29f6b127434d216b79c3f718b1437cbf740f43a60f9d8c265102c11309",
+        "driver_roster.csv": "beb8ed22f5d7f6edfe96a16fa7ac45e8c78f5d5d411d2ec72037e99b66fdf7bc",
+        "driver_activity.csv": "629e9886d28be95b475f883acf5fd92c2ada1fb3938d33a8fff3a5ee36ea591b",
+        "journeys.json": "834a116a43d6d6da3059d0cf7f0a7936f43424e5ae54b77da84e06163f7da12a"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "80ab32db7e93eecddcb4321a3b4703da58359416052901beca48a8d7eab78967",
+        "movements.csv": "853deacfb6e3891787cecf89403d497bbcf13380690ac0d3c19fdfab010dc93a",
+        "order_results.csv": "7bcadb6cb54636e74bd68d9adc79cfa83750c68aab81eacac7158b05ce1472f0",
+        "item_completions.csv": "b01b6f5c1e7f6c8709cd655fb137b5fd0fb74d3c825ac5f250b305748274c0d5",
+        "driver_roster.csv": "9c5a4eec17283615912a97d4fe4b665dfd8688424d0e5170649490c71bebde7f",
+        "driver_activity.csv": "f999b6f4c15171a311613fae5c7c71786e67281bbfe81a2c84d5da65a08f7e68",
+        "journeys.json": "273d2f2045e822c597c963c02459ddebb8fb708b89937e2651d9cef63ef0bef6"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "4a095bda5935883b91061eede6ef7e3187e277bf9d80890f78301004034a9cff",
+        "movements.csv": "2bcabe5a6ea4abb0a315d93db19721a04acd9a2c9f405e4c6228320bab3a5814",
+        "order_results.csv": "2540bda53f31c80664bb00f96092b14f48f81f3318d1a27092399e138b614adb",
+        "item_completions.csv": "59fd47ea9c96a99563e785e76e1150b1d1237f58d6015d8aedd2037a140a01e1",
+        "driver_roster.csv": "4c1f00ec292371af30d3fae8ac172229b87fa7083b3acc8f84c80520796f950a",
+        "driver_activity.csv": "9733e20de41dbe5d1216f176179c48f885a69e3ec34158eb8fe4899d15b16aa4",
+        "journeys.json": "30239bb49ba481cade078844306b3e8942b2c0f8ab0f9abe911caee97c6f207a"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "91dfdf32288d35d3ecf26913b1babc1c92958d3198579b746a38cc4d1b87731a",
+        "movements.csv": "622d4d73362382a3de860c53ed66b838172d346cb799b3f5ed473cded44a0f76",
+        "order_results.csv": "e6166b3a305dc157ccaa7d4c69fd9d3cae5827a429811e5607c01dee82f68e16",
+        "item_completions.csv": "efac062ced0c105d543a189ba8f94be9cf7a6e1db20be3b69d757fa51459a9cf",
+        "driver_roster.csv": "48c9c28ca59b460ae9dc3288ffcfa5515145fa5843013f22487071747d250125",
+        "driver_activity.csv": "ac7d4d036ac1cd033db355572f20b47399af6d69704b4e1f89caec514c9a1f7d",
+        "journeys.json": "910f2cbba2c038404de74351e8ae8d6319156046e31663b0f80a7227313e93b1"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "c1f405a6c962ad417e29951bdce7b8c651a344f90b1b1d2eea007c97384d01a0",
+        "movements.csv": "3aee85c65d96cf9b778c4c284909c27db85e6f01233478f9b291685956d29121",
+        "order_results.csv": "eedbe20dc6186df93a5b2622d1d3d8322db4c624a2b4555b80b62d4b1ae8d05c",
+        "item_completions.csv": "746168ced8bfab7d392d03ec53cc56d2d160632e4344f877a6a65ac470088cb3",
+        "driver_roster.csv": "604a6f88c51f7ce91e935ac77e271aaa669905638d2ae8e93f8a542302c08958",
+        "driver_activity.csv": "0af3b5ae4bab1cecf552f8375eff219a9dd001627c9fca9ffa187a84d68b533b",
+        "journeys.json": "cf4f90aa6018ec4ecfb6a3b7390f3d31de2beba6c2604873b26689fb53221384"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "7dbc039059604a1e44da9aa075b4f50490930e769a7d5f8b8bc76ec6fd31a67a",
+        "movements.csv": "698ad1fb302584dc040299447abc9c82957320e8146d138da065ebee2bbf78c4",
+        "order_results.csv": "3131f87e00fe985f644c130f8f0c4f82b58f5939e53f03bfbf9321b29e69e7b1",
+        "item_completions.csv": "67795c80affc61a78904d9903cc7db6d06427c4c20c7254ee4487a6b60b56e38",
+        "driver_roster.csv": "dd4a1e10b72531ae9ff872d01f06c8ca68057c6b673a0bc642245ad0ec6642de",
+        "driver_activity.csv": "2ed443b1da932dc07169e2b62dc1e68a4e3fbf86edce7ac358ca552b16c952e6",
+        "journeys.json": "d8daeaedd2792c734b90fa63d5a82fda574d2c9e48f0da20735fde212f3a0a8a"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "df653b169bb1442084c8c51069d3f15d40b78cabbe5512b2d2175052e37a3ab8",
+        "movements.csv": "63dfdc2756d5fedda017796552cc9646c5d7fa1c5c1d67e0ef7ba63595d04f02",
+        "order_results.csv": "f2638da901ee674a8716f85d415fde9163cc04d3be2c2dc7669157d6e8e096f0",
+        "item_completions.csv": "bf0fdf02977c3b4143fc22d72a12ba85df039df96de64955c9a3cad268f638e3",
+        "driver_roster.csv": "b81a076472ad6fd8e6a8b2df0af493d8f8f425d755f6c136154b15eb24b152b1",
+        "driver_activity.csv": "cc7271b21a6d8aa0b9687e3beba21e41b5ce8e52be2b95e6391d81f0104adebc",
+        "journeys.json": "082f25ee45494dda0f5c6b8c4e25c98090cd29c0df38d99792038ffc1fc5115b"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "7dbc039059604a1e44da9aa075b4f50490930e769a7d5f8b8bc76ec6fd31a67a",
+        "movements.csv": "698ad1fb302584dc040299447abc9c82957320e8146d138da065ebee2bbf78c4",
+        "order_results.csv": "3131f87e00fe985f644c130f8f0c4f82b58f5939e53f03bfbf9321b29e69e7b1",
+        "item_completions.csv": "67795c80affc61a78904d9903cc7db6d06427c4c20c7254ee4487a6b60b56e38",
+        "driver_roster.csv": "dd4a1e10b72531ae9ff872d01f06c8ca68057c6b673a0bc642245ad0ec6642de",
+        "driver_activity.csv": "2ed443b1da932dc07169e2b62dc1e68a4e3fbf86edce7ac358ca552b16c952e6",
+        "journeys.json": "d8daeaedd2792c734b90fa63d5a82fda574d2c9e48f0da20735fde212f3a0a8a"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "7dbc039059604a1e44da9aa075b4f50490930e769a7d5f8b8bc76ec6fd31a67a",
+        "movements.csv": "698ad1fb302584dc040299447abc9c82957320e8146d138da065ebee2bbf78c4",
+        "order_results.csv": "3131f87e00fe985f644c130f8f0c4f82b58f5939e53f03bfbf9321b29e69e7b1",
+        "item_completions.csv": "67795c80affc61a78904d9903cc7db6d06427c4c20c7254ee4487a6b60b56e38",
+        "driver_roster.csv": "dd4a1e10b72531ae9ff872d01f06c8ca68057c6b673a0bc642245ad0ec6642de",
+        "driver_activity.csv": "2ed443b1da932dc07169e2b62dc1e68a4e3fbf86edce7ac358ca552b16c952e6",
+        "journeys.json": "d8daeaedd2792c734b90fa63d5a82fda574d2c9e48f0da20735fde212f3a0a8a"
+      }
+    },
+    {
+      "trial_id": "Site04_fulfilment_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "7dbc039059604a1e44da9aa075b4f50490930e769a7d5f8b8bc76ec6fd31a67a",
+        "movements.csv": "698ad1fb302584dc040299447abc9c82957320e8146d138da065ebee2bbf78c4",
+        "order_results.csv": "3131f87e00fe985f644c130f8f0c4f82b58f5939e53f03bfbf9321b29e69e7b1",
+        "item_completions.csv": "67795c80affc61a78904d9903cc7db6d06427c4c20c7254ee4487a6b60b56e38",
+        "driver_roster.csv": "dd4a1e10b72531ae9ff872d01f06c8ca68057c6b673a0bc642245ad0ec6642de",
+        "driver_activity.csv": "2ed443b1da932dc07169e2b62dc1e68a4e3fbf86edce7ac358ca552b16c952e6",
+        "journeys.json": "d8daeaedd2792c734b90fa63d5a82fda574d2c9e48f0da20735fde212f3a0a8a"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_conventional_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "fad5f80bfc4b10b2a71f6ea453748100acd46aada8597756489179abbfbe6fc4",
+        "movements.csv": "1ff9264d71010b7ee58fa3c94f2a2fd9d82bfd0be6591e5c6e887ed03f50ba6c",
+        "order_results.csv": "d8c3aaff984ee718d0e1c946425b677a69c5fbd5e3127ecfc003fb92d375d5b3",
+        "item_completions.csv": "561cab29f6b127434d216b79c3f718b1437cbf740f43a60f9d8c265102c11309",
+        "driver_roster.csv": "beb8ed22f5d7f6edfe96a16fa7ac45e8c78f5d5d411d2ec72037e99b66fdf7bc",
+        "driver_activity.csv": "629e9886d28be95b475f883acf5fd92c2ada1fb3938d33a8fff3a5ee36ea591b",
+        "journeys.json": "834a116a43d6d6da3059d0cf7f0a7936f43424e5ae54b77da84e06163f7da12a"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_same_pickup_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "80ab32db7e93eecddcb4321a3b4703da58359416052901beca48a8d7eab78967",
+        "movements.csv": "853deacfb6e3891787cecf89403d497bbcf13380690ac0d3c19fdfab010dc93a",
+        "order_results.csv": "7bcadb6cb54636e74bd68d9adc79cfa83750c68aab81eacac7158b05ce1472f0",
+        "item_completions.csv": "b01b6f5c1e7f6c8709cd655fb137b5fd0fb74d3c825ac5f250b305748274c0d5",
+        "driver_roster.csv": "9c5a4eec17283615912a97d4fe4b665dfd8688424d0e5170649490c71bebde7f",
+        "driver_activity.csv": "f999b6f4c15171a311613fae5c7c71786e67281bbfe81a2c84d5da65a08f7e68",
+        "journeys.json": "273d2f2045e822c597c963c02459ddebb8fb708b89937e2651d9cef63ef0bef6"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_standard_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "24243d9b8cd582c4e1cf52312a3e1972fa642ca84d1a3035043c59678a651dd7",
+        "movements.csv": "92485262a99160d2d5a31fbf18dce5cfa890c1f6183a8da3fe8e31640844eb2d",
+        "order_results.csv": "41f9b11032d6bfc1580fd31f9337e18468c05d89a88a4d22775cde5e4e77f682",
+        "item_completions.csv": "5a6997e37ae9075c4fabfffbe1d9c674cef8153e2ce9fd1bfa4c0673aef21924",
+        "driver_roster.csv": "896090dfa2c2dcf33b7bd81c5a713d1ab3ed700204c05960457d9b40581888ab",
+        "driver_activity.csv": "4ff03cd06fd88279f4c5a6bf3fa2552d4a8b51d43403926e4e8af97e2ef18c72",
+        "journeys.json": "56cfc01962ac5bb92e9599272da19872f2030fdadbf9a3254510280eceff3ae8"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_relocate_swap_0",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "22cf0ddf562652ac55386525ffe3a545a8c6f87223dc7a4bc1383431ee366bea",
+        "movements.csv": "98bc04f09e2507f98afbb21259438e43e4f0c988008c2a8e0e3206f7534eb5af",
+        "order_results.csv": "3919b55667fda6a64e66b21bf2316d158971eae0609353dcc229741cc825cb75",
+        "item_completions.csv": "62ff0ef9cbc5fdaa3b297b10e9bee35fa3df8b5bcb4ea0a087c9a504ba256a81",
+        "driver_roster.csv": "d426f47601a8030f9a9234af67ea08a7c47b615d712d1c53a7e0c5ec2c59870e",
+        "driver_activity.csv": "7beba775f709db79182be32a0d443ad1e5ed66029ab830cb781cfc1e2ea9f730",
+        "journeys.json": "884f8a897fc3b7ee24227a0fda71fa4b9985a59bd4d04a73af8698c8c38bb84b"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_uniform_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "8bf2b6a0a49e39c669904d05a0414b479e894340f7d432ed205202b6b8670617",
+        "movements.csv": "894da5211f49abe4d8ad26fd3729b1aa207e8c02ad07bc0ceafec8cf718f82c5",
+        "order_results.csv": "43222fa8fd7a7c982cf339211eb481978ed8315bf09ab5fe10fee57fa3490132",
+        "item_completions.csv": "63d064c37514c1650a8691f40ee907fa7070d592c17dadbb201b68b790bfcd41",
+        "driver_roster.csv": "4f2e6646fccc8f1464ffb12d3616ec210a263bb89fc0aa0a3dd7f3e47599fefe",
+        "driver_activity.csv": "4ca8bf4cf9756de081c291565c3ac0125fec53f656f507463bc032eab1c948bc",
+        "journeys.json": "e6619a0a2d97afdbc2a987fdd736eb3e2e6c831947faa23268b1e32885e09857"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_uniform_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "8bf2b6a0a49e39c669904d05a0414b479e894340f7d432ed205202b6b8670617",
+        "movements.csv": "894da5211f49abe4d8ad26fd3729b1aa207e8c02ad07bc0ceafec8cf718f82c5",
+        "order_results.csv": "43222fa8fd7a7c982cf339211eb481978ed8315bf09ab5fe10fee57fa3490132",
+        "item_completions.csv": "63d064c37514c1650a8691f40ee907fa7070d592c17dadbb201b68b790bfcd41",
+        "driver_roster.csv": "4f2e6646fccc8f1464ffb12d3616ec210a263bb89fc0aa0a3dd7f3e47599fefe",
+        "driver_activity.csv": "4ca8bf4cf9756de081c291565c3ac0125fec53f656f507463bc032eab1c948bc",
+        "journeys.json": "e6619a0a2d97afdbc2a987fdd736eb3e2e6c831947faa23268b1e32885e09857"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_uniform_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2877b68fe6469d7197cba70019a3f02e146961a804e40bfdbb15b7b0fb337229",
+        "movements.csv": "84c0f742a6f778c6a90cdccc155653d4e90ba33f8a62a24dcbe9be448aa5ac69",
+        "order_results.csv": "974eec8150635e9266c6764aa2412e2929c89d848e540bec3a40e3ea98a79330",
+        "item_completions.csv": "3627c75198b6c9fe348f85f96e852ac096df8f945ff467850091d1a99354b4fd",
+        "driver_roster.csv": "bbed2319dae34258cd85cf55a6fe0d62267fca0a8158bab4b213590a15cd9b1b",
+        "driver_activity.csv": "9ced191932e57106593f3f5f9c479121491404dff4cf69b296d0017049ccb6cb",
+        "journeys.json": "c643925b8824b967e8accbd88d19a2fff33f11eedca6a561c143bf2b9ffcbafb"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_adaptive_11",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "8bf2b6a0a49e39c669904d05a0414b479e894340f7d432ed205202b6b8670617",
+        "movements.csv": "894da5211f49abe4d8ad26fd3729b1aa207e8c02ad07bc0ceafec8cf718f82c5",
+        "order_results.csv": "43222fa8fd7a7c982cf339211eb481978ed8315bf09ab5fe10fee57fa3490132",
+        "item_completions.csv": "63d064c37514c1650a8691f40ee907fa7070d592c17dadbb201b68b790bfcd41",
+        "driver_roster.csv": "4f2e6646fccc8f1464ffb12d3616ec210a263bb89fc0aa0a3dd7f3e47599fefe",
+        "driver_activity.csv": "4ca8bf4cf9756de081c291565c3ac0125fec53f656f507463bc032eab1c948bc",
+        "journeys.json": "e6619a0a2d97afdbc2a987fdd736eb3e2e6c831947faa23268b1e32885e09857"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_adaptive_29",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "2877b68fe6469d7197cba70019a3f02e146961a804e40bfdbb15b7b0fb337229",
+        "movements.csv": "84c0f742a6f778c6a90cdccc155653d4e90ba33f8a62a24dcbe9be448aa5ac69",
+        "order_results.csv": "974eec8150635e9266c6764aa2412e2929c89d848e540bec3a40e3ea98a79330",
+        "item_completions.csv": "3627c75198b6c9fe348f85f96e852ac096df8f945ff467850091d1a99354b4fd",
+        "driver_roster.csv": "bbed2319dae34258cd85cf55a6fe0d62267fca0a8158bab4b213590a15cd9b1b",
+        "driver_activity.csv": "9ced191932e57106593f3f5f9c479121491404dff4cf69b296d0017049ccb6cb",
+        "journeys.json": "c643925b8824b967e8accbd88d19a2fff33f11eedca6a561c143bf2b9ffcbafb"
+      }
+    },
+    {
+      "trial_id": "Site04_lateness_adaptive_47",
+      "identical_plan_file_hashes": {
+        "schedule.csv": "5169ba5f9cd510b3342e14fe5c2fec17b14b52d7b4994b039303539d29d60457",
+        "movements.csv": "b7d807727f8461d4ee9706a5ea7b8f9db89ff5136968e08d0e49cd00898d8c0c",
+        "order_results.csv": "aaee3e8d3ea5b0f8f01f097018a483cd66085ae3a3c8602fede541b307478064",
+        "item_completions.csv": "e8577eeb6e137df97214cac8d4148a5fecdf6ff926818974ce53a47f7eff5f34",
+        "driver_roster.csv": "a5058249c5200d8e3d56ea0774bf2cceee5c2b583f9e3ca361abc544dd7a9ad6",
+        "driver_activity.csv": "5de4c3bda90b100c3f2a9b5de71cd56418f63fe52aa122766a10b96adc2f58ff",
+        "journeys.json": "17f1b0b29b069762b51d77e3911b5f40d5317814dfe821254faad95c0ee249a4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "trial_id": "016089a0103aee85",
+  "role": "Fixed non-selected export verification, not an added optimization run",
+  "item_count": 182,
+  "action_count": 364,
+  "all_items_loaded_and_unloaded_once": true,
+  "LIFO_capacity_service_clock_checks_passed": true
+}

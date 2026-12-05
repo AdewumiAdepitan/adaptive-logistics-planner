@@ -1,0 +1,13 @@
+{
+  "trial_id": "f3c9f4153b9c5e03",
+  "case": "100_3",
+  "profile": "one_dock_vehicle_A",
+  "preference": "lateness",
+  "method": "lns_adaptive",
+  "seed": 29,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "dock_stress"
+  ]
+}

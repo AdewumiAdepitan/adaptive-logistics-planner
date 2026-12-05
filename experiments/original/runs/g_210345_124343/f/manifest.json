@@ -1,0 +1,45 @@
+{
+  "completed": true,
+  "package_version": "1.2.0-preference-comparison",
+  "model_version": "optional_waiting_dispatch_v4",
+  "source_hashes": {
+    "planner.py": "5f42ffd1784c29eceb3229451d75dc3429dbfec82d24e7677047dcfec4d0f4de",
+    "routing_engine.py": "f162d3b4751c5a644a95bcf1566932e9bf9a6dcf98b9d19b702b93f3617beab0",
+    "model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
+    "dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "engine\\adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "engine\\driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "engine\\driver_shift_scenario_v2.py": "f19342888aa770819c13e5b37cff1c90d9b8db1f9e5e95a202c0cf178a326d88",
+    "engine\\notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "engine\\standard_reversal_search_v2.py": "45e7f0c9dacdb962aac9d85feb93489905a61c203067246ef2334682e259b5a0",
+    "company_workflow.py": "568d7081f9505db206f4ceb4cbb2a705d879821ef1ec3069e39c656248a6b55e"
+  },
+  "original_input_hashes": {
+    "factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "orders.csv": "00a542f0f569e4a11d7371ad56842dd9a108e1135dcf8f65845595d7938104f3",
+    "items.csv": "eeafda356b0e6b1ddffe4c135d99fe487b1aecfbbd0e37e0f1114cb967253ceb",
+    "travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+    "initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35"
+  },
+  "python": "3.11.13",
+  "pandas": "3.1.0",
+  "equal_search_budgets": false,
+  "budget_or_prices": false,
+  "calibration": null,
+  "input_snapshot_hashes": {
+    "factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "orders.csv": "00a542f0f569e4a11d7371ad56842dd9a108e1135dcf8f65845595d7938104f3",
+    "items.csv": "eeafda356b0e6b1ddffe4c135d99fe487b1aecfbbd0e37e0f1114cb967253ceb",
+    "travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+    "initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35"
+  },
+  "baseline_source": null,
+  "routing_executions": 6,
+  "dispatch_checks": 265,
+  "new_routing_executions": 6,
+  "reused_baseline_executions": 0,
+  "elapsed_seconds": 77.5109201001469
+}

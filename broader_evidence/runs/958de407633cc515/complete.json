@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "utc": "2026-12-04T23:30:34.774598+00:00",
+  "protocol_sha256": "f618e5001c5e4d030389b611a165a16c616a5bbeca0872e3045c77432e8e558a",
+  "adapter": "publication-bounded-search-0.2",
+  "files": {
+    "decision_log.csv": "c11dffcf881ae36c401130b92f231b63f56465d69445e938f24837386efb1dcf",
+    "dispatch_consistency.csv": "8bff61aabcfee6cbf768ff6b2fb3031577d45ff1aceefb60ebe06a3027a38aa4",
+    "driver_activity.csv": "6064570e2c0d68ae8b6245cfe2477cd67d3dd13e68c2c22353be1458e37415b6",
+    "driver_reuse_links.csv": "970ccd02839f1c8009c6ae1579beebb8085a332d9bbdaa877fa46c58bba3a90f",
+    "driver_roster.csv": "22a15538a3583175a8b9ff7a76b1e9ea9ba4346c8382e0fef83d13961bfcbf44",
+    "item_completions.csv": "583eb1da191ae3800d90f00faaf3dffea2ecce5633af40e774a2d2d97f19b0bd",
+    "journeys.json": "e0c13d7b7db4bcbe2fb42822c39f475fbfcdca47698b878185649f35f40ccc51",
+    "movements.csv": "01f73386c8490e419c798a9a49d395757d16ebc96df05a6c0c6c0a0dd2095a44",
+    "operator_log.csv": "e3e19a13741e97f8783714ac74ea7981afa4e107f2bd8176a476c9ebd8859dc5",
+    "order_results.csv": "0da7e47ca65174fb8bdbb1f649fd5c14951ad2818d32d257a2507992aeed09f6",
+    "request.json": "78c690661b41d21f23f716ce3c45b9ef7ecfd0fcf15fa6210ea05a004a63b7f4",
+    "schedule.csv": "12721359a50c52e25fededa9e7a3b444325d62396cc42c323b93b03b2655845d",
+    "summary.json": "0fcd6e7015a9ab4b0c93fe0c122b6d261febb4459aba8a36502391b67104f14c"
+  }
+}

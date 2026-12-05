@@ -1,0 +1,33 @@
+{
+  "request": {
+    "trial_id": "50_2_vehicle_A_lateness_conventional",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "conventional",
+    "seed": 0,
+    "scales": [
+      1019.4,
+      146.89933333333332,
+      240.0
+    ]
+  },
+  "summary": {
+    "Scenario": "Before",
+    "Method": "Conventional",
+    "Seed": null,
+    "Total_distance_km": 699.2,
+    "Mean_fulfilment_minutes": 139.5146666666667,
+    "Mean_lateness_minutes": 3.8063333333333276,
+    "Objective_score": 0.3366405153014314,
+    "Late_orders": 4,
+    "Distinct_drivers": 16,
+    "Driver_shifts": 19,
+    "Runtime_seconds": 4.441682500000752,
+    "Intentional_wait_epochs": 0,
+    "Dispatch_checks": 0,
+    "Forecast_check": "Not applicable: direct dispatch rule",
+    "Reused_baseline_execution": false,
+    "Execution_folder": "c/b"
+  }
+}

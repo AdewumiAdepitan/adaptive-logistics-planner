@@ -1,0 +1,15 @@
+test_allowance_exhaustion_preserves_service (test_matched_search.ValidationTests.test_allowance_exhaustion_preserves_service) ... ok
+test_analytical_two_job_shared_journey (test_matched_search.ValidationTests.test_analytical_two_job_shared_journey) ... ok
+test_break_enforced_before_unloading (test_matched_search.ValidationTests.test_break_enforced_before_unloading) ... ok
+test_dock_congestion_has_analytical_effect (test_matched_search.ValidationTests.test_dock_congestion_has_analytical_effect) ... ok
+test_forecast_clone_keeps_live_state_private (test_matched_search.ValidationTests.test_forecast_clone_keeps_live_state_private) ... ok
+test_no_future_jobs_in_search (test_matched_search.ValidationTests.test_no_future_jobs_in_search) ... ok
+test_uniform_control_removes_learning_only (test_matched_search.ValidationTests.test_uniform_control_removes_learning_only) ... ok
+test_adaptive_probabilities_really_change (test_matched_controls.AdditionalControls.test_adaptive_probabilities_really_change) ... ok
+test_copy_optimization_preserves_complete_execution (test_matched_controls.AdditionalControls.test_copy_optimization_preserves_complete_execution) ... ok
+test_uniform_probabilities_stay_exactly_uniform (test_matched_controls.AdditionalControls.test_uniform_probabilities_stay_exactly_uniform) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.309s
+
+OK

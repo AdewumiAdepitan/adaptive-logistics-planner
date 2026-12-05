@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Uniform LNS seed 47,0.7323229631751309,0.7323229631751309,0.0,Baseline only,872.2,157.25099999999998,5.842333333333322,0.7323229631751309,7,15,17,0.0,u47/k

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite this repository using the authors below. Cite the associated article as well when it is published. Academic citation is requested separately from the MIT licence conditions."
+type: software
+title: "Adaptive Logistics Planner: Delivery Routing and Capacity Planning"
+authors:
+  - family-names: "Adepitan"
+    given-names: "Adewumi Augustine"
+  - family-names: "Tashin"
+    given-names: "Mohammad"
+  - family-names: "Barua"
+    given-names: "Sumitro"
+repository-code: "https://github.com/AdewumiAdepitan/adaptive-logistics-planner"
+url: "https://github.com/AdewumiAdepitan/adaptive-logistics-planner"
+date-released: 2026-12-02
+license: MIT

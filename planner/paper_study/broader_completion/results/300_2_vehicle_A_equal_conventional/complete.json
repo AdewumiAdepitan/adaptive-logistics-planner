@@ -1,0 +1,33 @@
+{
+  "request": {
+    "trial_id": "300_2_vehicle_A_equal_conventional",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "conventional",
+    "seed": 0,
+    "scales": [
+      4365.9,
+      265.49527777777774,
+      240.0
+    ]
+  },
+  "summary": {
+    "Scenario": "Before",
+    "Method": "Conventional",
+    "Seed": null,
+    "Total_distance_km": 4646.8,
+    "Mean_fulfilment_minutes": 212.49705555555556,
+    "Mean_lateness_minutes": 17.537166666666664,
+    "Objective_score": 0.645930287209694,
+    "Late_orders": 98,
+    "Distinct_drivers": 68,
+    "Driver_shifts": 84,
+    "Runtime_seconds": 27.599868999997852,
+    "Intentional_wait_epochs": 0,
+    "Dispatch_checks": 0,
+    "Forecast_check": "Not applicable: direct dispatch rule",
+    "Reused_baseline_execution": false,
+    "Execution_folder": "c/b"
+  }
+}

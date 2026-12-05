@@ -1,0 +1,13 @@
+{
+  "trial_id": "8b38988864bdd378",
+  "case": "50_2",
+  "profile": "one_dock_vehicle_A",
+  "preference": "equal",
+  "method": "reversal",
+  "seed": 0,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "dock_stress"
+  ]
+}

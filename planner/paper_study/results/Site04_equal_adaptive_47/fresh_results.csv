@@ -1,0 +1,2 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Adaptive LNS seed 47,47,706.1,141.88733333333332,1.6170000000000095,0.5550937492134052,5,16,16,19.73114109999733,34,73,Checked,False,a47/b

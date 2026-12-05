@@ -1,0 +1,13 @@
+resource,preference,method,trial_id,objective_score,assignments,handling_actions,extra_vehicle_used,directory
+current,equal,Adaptive LNS seed 11,current_equal_adaptive_11,0.5942546166742394,51,190,False,selected_decisions\current_equal
+current,distance,Uniform LNS seed 47,current_distance_uniform_47,0.6522688092789105,51,190,False,selected_decisions\current_distance
+current,fulfilment,Matched reversal,current_fulfilment_standard_0,0.7380016113700902,51,190,False,selected_decisions\current_fulfilment
+current,lateness,Uniform LNS seed 29,current_lateness_uniform_29,0.3639542325201223,51,190,False,selected_decisions\current_lateness
+Site71,equal,Adaptive LNS seed 47,Site71_equal_adaptive_47,0.5548848717949199,51,190,True,selected_decisions\Site71_equal
+Site71,distance,Adaptive LNS seed 47,Site71_distance_adaptive_47,0.6071303942159866,51,190,True,selected_decisions\Site71_distance
+Site71,fulfilment,Relocation/swap,Site71_fulfilment_relocate_swap_0,0.6934001826807527,51,190,True,selected_decisions\Site71_fulfilment
+Site71,lateness,Uniform LNS seed 11,Site71_lateness_uniform_11,0.3367918979988777,51,190,True,selected_decisions\Site71_lateness
+Site04,equal,Adaptive LNS seed 47,Site04_equal_adaptive_47,0.5550937492134052,51,190,True,selected_decisions\Site04_equal
+Site04,distance,Adaptive LNS seed 47,Site04_distance_adaptive_47,0.6074519145065911,51,190,True,selected_decisions\Site04_distance
+Site04,fulfilment,Relocation/swap,Site04_fulfilment_relocate_swap_0,0.6937237966055204,51,190,True,selected_decisions\Site04_fulfilment
+Site04,lateness,Uniform LNS seed 11,Site04_lateness_uniform_11,0.33691722444996886,51,190,True,selected_decisions\Site04_lateness

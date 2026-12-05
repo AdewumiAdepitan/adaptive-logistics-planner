@@ -1,0 +1,591 @@
+{
+  "upstream_commit": "e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04",
+  "raw_csv_files_match_pinned_download_manifest": 130,
+  "selected_streams": [
+    {
+      "case": "50_1",
+      "role": "calibration",
+      "orders": 50,
+      "items": 95,
+      "checks_passed": true
+    },
+    {
+      "case": "100_1",
+      "role": "calibration",
+      "orders": 100,
+      "items": 175,
+      "checks_passed": true
+    },
+    {
+      "case": "300_1",
+      "role": "calibration",
+      "orders": 300,
+      "items": 592,
+      "checks_passed": true
+    },
+    {
+      "case": "50_2",
+      "role": "evaluation",
+      "orders": 50,
+      "items": 110,
+      "checks_passed": true
+    },
+    {
+      "case": "50_3",
+      "role": "evaluation",
+      "orders": 50,
+      "items": 78,
+      "checks_passed": true
+    },
+    {
+      "case": "50_4",
+      "role": "evaluation",
+      "orders": 50,
+      "items": 88,
+      "checks_passed": true
+    },
+    {
+      "case": "100_3",
+      "role": "evaluation",
+      "orders": 100,
+      "items": 182,
+      "checks_passed": true
+    },
+    {
+      "case": "100_4",
+      "role": "evaluation",
+      "orders": 100,
+      "items": 253,
+      "checks_passed": true
+    },
+    {
+      "case": "100_5",
+      "role": "evaluation",
+      "orders": 100,
+      "items": 157,
+      "checks_passed": true
+    },
+    {
+      "case": "300_2",
+      "role": "evaluation",
+      "orders": 300,
+      "items": 563,
+      "checks_passed": true
+    },
+    {
+      "case": "300_5",
+      "role": "evaluation",
+      "orders": 300,
+      "items": 643,
+      "checks_passed": true
+    }
+  ],
+  "identical_full_request_records": [],
+  "identical_physical_records_ignoring_order_ID": [
+    [
+      "50_1",
+      "100_1",
+      "1713590070"
+    ],
+    [
+      "100_1",
+      "300_1",
+      "0457450057"
+    ],
+    [
+      "50_1",
+      "300_1",
+      "0625250073"
+    ],
+    [
+      "300_1",
+      "300_1",
+      "0806050089"
+    ],
+    [
+      "100_1",
+      "300_1",
+      "1936210240"
+    ],
+    [
+      "300_1",
+      "50_2",
+      "1642180030"
+    ],
+    [
+      "100_1",
+      "50_2",
+      "1713590038"
+    ],
+    [
+      "300_1",
+      "50_3",
+      "0619130011"
+    ],
+    [
+      "50_3",
+      "50_3",
+      "1118580022"
+    ],
+    [
+      "300_1",
+      "50_3",
+      "1137210023"
+    ],
+    [
+      "100_1",
+      "50_3",
+      "2129500046"
+    ],
+    [
+      "50_1",
+      "50_3",
+      "2210010047"
+    ],
+    [
+      "300_1",
+      "50_4",
+      "0644040008"
+    ],
+    [
+      "50_1",
+      "50_4",
+      "0946040015"
+    ],
+    [
+      "100_1",
+      "50_4",
+      "1652540036"
+    ],
+    [
+      "100_3",
+      "100_4",
+      "0449060016"
+    ],
+    [
+      "300_1",
+      "100_4",
+      "0606110019"
+    ],
+    [
+      "300_1",
+      "100_4",
+      "1110310045"
+    ],
+    [
+      "50_4",
+      "100_4",
+      "2049480089"
+    ],
+    [
+      "300_1",
+      "100_5",
+      "0058420005"
+    ],
+    [
+      "100_4",
+      "100_5",
+      "0449060017"
+    ],
+    [
+      "50_1",
+      "100_5",
+      "1142590044"
+    ],
+    [
+      "300_1",
+      "100_5",
+      "2018160085"
+    ],
+    [
+      "300_1",
+      "100_5",
+      "2117470089"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "0214510024"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "0542310073"
+    ],
+    [
+      "100_1",
+      "300_2",
+      "0926560108"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "0935510112"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "0949330114"
+    ],
+    [
+      "50_4",
+      "300_2",
+      "1131550134"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "1137210138"
+    ],
+    [
+      "100_3",
+      "300_2",
+      "1240230146"
+    ],
+    [
+      "100_3",
+      "300_2",
+      "1307330148"
+    ],
+    [
+      "100_5",
+      "300_2",
+      "1513520186"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "1636090202"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "1659380209"
+    ],
+    [
+      "300_1",
+      "300_2",
+      "1936210236"
+    ],
+    [
+      "100_1",
+      "300_2",
+      "2038250254"
+    ],
+    [
+      "50_3",
+      "300_2",
+      "2129500264"
+    ],
+    [
+      "300_2",
+      "300_2",
+      "2258040285"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "0033560010"
+    ],
+    [
+      "100_1",
+      "300_5",
+      "0425020046"
+    ],
+    [
+      "300_5",
+      "300_5",
+      "0433010052"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "0908020093"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "0935110098"
+    ],
+    [
+      "300_1",
+      "300_5",
+      "1001200104"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "1124570123"
+    ],
+    [
+      "100_3",
+      "300_5",
+      "1411200156"
+    ],
+    [
+      "100_5",
+      "300_5",
+      "1453220175"
+    ],
+    [
+      "300_1",
+      "300_5",
+      "1631140197"
+    ],
+    [
+      "50_2",
+      "300_5",
+      "1644080206"
+    ],
+    [
+      "100_4",
+      "300_5",
+      "1730050229"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "2115310266"
+    ],
+    [
+      "100_5",
+      "300_5",
+      "2117470267"
+    ],
+    [
+      "300_1",
+      "300_5",
+      "2134240268"
+    ],
+    [
+      "300_1",
+      "300_5",
+      "2202530275"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "2222140280"
+    ],
+    [
+      "300_2",
+      "300_5",
+      "2341230292"
+    ]
+  ],
+  "size_matched_calibration_overlap": [
+    {
+      "case": "50_2",
+      "size_matched_training_case": "50_1",
+      "unique_physical_shipments": 50,
+      "matching_size_matched_training_shipments": 1
+    },
+    {
+      "case": "50_3",
+      "size_matched_training_case": "50_1",
+      "unique_physical_shipments": 49,
+      "matching_size_matched_training_shipments": 1
+    },
+    {
+      "case": "50_4",
+      "size_matched_training_case": "50_1",
+      "unique_physical_shipments": 50,
+      "matching_size_matched_training_shipments": 1
+    },
+    {
+      "case": "100_3",
+      "size_matched_training_case": "100_1",
+      "unique_physical_shipments": 100,
+      "matching_size_matched_training_shipments": 0
+    },
+    {
+      "case": "100_4",
+      "size_matched_training_case": "100_1",
+      "unique_physical_shipments": 100,
+      "matching_size_matched_training_shipments": 0
+    },
+    {
+      "case": "100_5",
+      "size_matched_training_case": "100_1",
+      "unique_physical_shipments": 100,
+      "matching_size_matched_training_shipments": 0
+    },
+    {
+      "case": "300_2",
+      "size_matched_training_case": "300_1",
+      "unique_physical_shipments": 299,
+      "matching_size_matched_training_shipments": 8
+    },
+    {
+      "case": "300_5",
+      "size_matched_training_case": "300_1",
+      "unique_physical_shipments": 299,
+      "matching_size_matched_training_shipments": 5
+    }
+  ],
+  "pairwise_physical_overlap": [
+    {
+      "case_A": "50_1",
+      "case_B": "100_1",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_1",
+      "case_B": "300_1",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_1",
+      "case_B": "50_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_1",
+      "case_B": "50_3",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_1",
+      "case_B": "50_4",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_1",
+      "case_B": "100_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "300_1",
+      "shared_physical_shipments": 2
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "50_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "50_3",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "50_4",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "300_2",
+      "shared_physical_shipments": 4
+    },
+    {
+      "case_A": "100_1",
+      "case_B": "300_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "50_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "50_3",
+      "shared_physical_shipments": 2
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "50_4",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "100_4",
+      "shared_physical_shipments": 2
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "100_5",
+      "shared_physical_shipments": 3
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "300_2",
+      "shared_physical_shipments": 8
+    },
+    {
+      "case_A": "300_1",
+      "case_B": "300_5",
+      "shared_physical_shipments": 5
+    },
+    {
+      "case_A": "50_2",
+      "case_B": "300_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_3",
+      "case_B": "300_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_4",
+      "case_B": "100_4",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "50_4",
+      "case_B": "300_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_3",
+      "case_B": "100_4",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_3",
+      "case_B": "100_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_3",
+      "case_B": "300_2",
+      "shared_physical_shipments": 2
+    },
+    {
+      "case_A": "100_3",
+      "case_B": "300_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_4",
+      "case_B": "100_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_4",
+      "case_B": "300_5",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_5",
+      "case_B": "300_2",
+      "shared_physical_shipments": 1
+    },
+    {
+      "case_A": "100_5",
+      "case_B": "300_5",
+      "shared_physical_shipments": 2
+    },
+    {
+      "case_A": "300_2",
+      "case_B": "300_5",
+      "shared_physical_shipments": 7
+    }
+  ],
+  "interpretation": "Selection used full raw records including order_ID. Physical shipment details can recur under different IDs. These are distinct benchmark files, not fully independent shipment-disjoint samples. No cases were replaced after evaluation began.",
+  "all_prepared_files_and_transformations_passed": true,
+  "utc": "2026-12-04T22:50:04.732615+00:00"
+}

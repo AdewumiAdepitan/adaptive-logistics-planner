@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Relocation/swap,0.6937237966055204,0.6937237966055204,0.0,Baseline only,831.8,129.8073333333333,0.40900000000000775,0.6937237966055204,2,16,17,0.0,rs/k

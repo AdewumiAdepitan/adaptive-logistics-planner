@@ -1,0 +1,13 @@
+{
+  "trial_id": "c6d0ca7439c79b65",
+  "case": "100_3",
+  "profile": "current",
+  "preference": "equal",
+  "method": "same_pickup",
+  "seed": 0,
+  "budget": 0,
+  "lref": 240.0,
+  "cohorts": [
+    "primary"
+  ]
+}

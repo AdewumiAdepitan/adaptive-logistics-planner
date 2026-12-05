@@ -1,0 +1,10 @@
+{
+  "case": "300_2",
+  "profile": "vehicle_A",
+  "base_manifest_sha256": "4d1914d6db4ee613d83086ae7b93ab5bcb8c0839b836b002b9b741e5a323a8e8",
+  "files": {
+    "factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "initial_vehicle_states.csv": "faaca53f5a563486c3793f8342831a6793473a49b3ca5293032934cb0c54b9b2",
+    "vehicles.csv": "37b18695a81605d3b402b1ed4e997506e56eb37ff90f7f2d1b053e87265b01c4"
+  }
+}

@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Conventional,0.5774919462532769,0.5774919462532769,0.0,Baseline only,735.1,145.48666666666668,5.035666666666666,0.5774919462532769,5,16,19,0.0,c/k

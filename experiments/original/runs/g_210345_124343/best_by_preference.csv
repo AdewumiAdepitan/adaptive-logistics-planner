@@ -1,0 +1,5 @@
+Preference,Best_objective,Tied_methods,Representative_method,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Late_orders,Distinct_drivers,Schedule_folder
+Equal importance,0.6018910865325213,Standard reversal,Standard reversal,Baseline only,895.8999999999997,135.89933333333335,0.40900000000000547,2,16,e\s\k
+Distance focused,0.6363389348978047,Adaptive seed 11,Adaptive seed 11,Baseline only,657.9,173.92333333333332,14.782333333333336,9,15,d\a11\k
+Fulfilment focused,0.7311821674516913,Standard reversal,Standard reversal,Baseline only,895.8999999999997,135.89933333333335,0.40900000000000547,2,16,f\s\k
+Lateness focused,0.36181631858617946,Standard reversal,Standard reversal,Baseline only,895.8999999999997,135.89933333333335,0.40900000000000547,2,16,l\s\k

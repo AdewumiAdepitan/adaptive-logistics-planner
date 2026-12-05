@@ -1,0 +1,24 @@
+{
+  "scenario_name": "Unified main study: Site71_equal_adaptive_47",
+  "data_directory": "inputs",
+  "method": "adaptive",
+  "dispatch_policy": "optional_waiting",
+  "objective_preference": "equal",
+  "extra_docks": {},
+  "extra_vehicles": {},
+  "new_vehicle_available_minutes": 0,
+  "adaptive_seeds": [
+    47
+  ],
+  "normalization_scales": [
+    1019.4,
+    146.89933333333332,
+    240.0
+  ],
+  "search": {
+    "standard_passes": 50,
+    "adaptive_iterations": 30
+  },
+  "search_variant": "matched_v2",
+  "forecast_allowance": 64
+}

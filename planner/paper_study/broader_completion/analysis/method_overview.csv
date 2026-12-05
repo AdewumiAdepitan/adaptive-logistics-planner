@@ -1,0 +1,11 @@
+preference,comparator,mean_percent,positive_cases
+equal,conventional,35.63837561913344,8
+equal,lns_uniform,0.43153592415071323,4
+equal,relocate_swap,-2.96386327711875,3
+equal,reversal,1.2107345780304946,6
+equal,same_pickup,4.588184632612731,7
+lateness,conventional,42.0830741755478,8
+lateness,lns_uniform,2.002940545745197,6
+lateness,relocate_swap,-2.3653412034393746,1
+lateness,reversal,1.5290061375296338,5
+lateness,same_pickup,5.4525283766600285,7

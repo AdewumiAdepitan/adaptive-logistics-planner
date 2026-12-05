@@ -1,0 +1,21 @@
+{
+  "instance": 9,
+  "case": "100_1",
+  "role": "calibration",
+  "upstream_commit": "e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04",
+  "raw_order_sha256": "6e7225d59b26f955166591beebf575a8fd97e10fd719a0762a851a393cda1962",
+  "raw_vehicle_sha256": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+  "transformation": "Same item units, 4 min/unit handling, day rollover and Random(0) initial-site convention as the original paper; no request inflation or resampling.",
+  "files": {
+    "factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "items.csv": "651c577723d0065bfc15d7e2ff736a5b87fe6b0bff6ec0af45094ccd75ac3006",
+    "orders.csv": "6ed4ac362a941bbcd54da3e9bca1e338abe25d68aa3c71105198df12dc7f1753",
+    "travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430"
+  },
+  "orders": 100,
+  "items": 175,
+  "vehicles": 5,
+  "initial_sites_seed": 0
+}

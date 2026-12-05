@@ -1,0 +1,14 @@
+{
+  "trial_id": "efda260d830f0919",
+  "case": "50_3",
+  "profile": "current",
+  "preference": "lateness",
+  "method": "lns_adaptive",
+  "seed": 47,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "primary",
+    "capacity"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "fulfilment_same_pickup",
+  "preference": "fulfilment",
+  "weights": [
+    0.2,
+    0.6,
+    0.2
+  ],
+  "method": "same_pickup",
+  "seed": null,
+  "adaptive_iterations": 30
+}

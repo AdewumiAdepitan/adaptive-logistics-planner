@@ -1,0 +1,2 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Same-pickup consolidation,,1229.0,194.96383333333335,11.650666666666675,0.41877531339040225,26,22,24,7.52131460000237,0,0,Not applicable: direct dispatch rule,False,p/b

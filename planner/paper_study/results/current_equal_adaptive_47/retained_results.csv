@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Adaptive LNS seed 47,0.6011632967448604,0.6011632967448604,0.0,Baseline only,739.0,155.28333333333333,5.155333333333335,0.6011632967448604,6,14,16,0.0,a47/k

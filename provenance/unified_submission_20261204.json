@@ -1,0 +1,10 @@
+{
+  "updated_utc": "2026-12-05T03:40:34.694922+00:00",
+  "main_executions": 120,
+  "broader_executions": 504,
+  "fresh_main_replay_matches": 120,
+  "tests_passed": 64,
+  "portable_packaged_case": "current_equal_adaptive_11",
+  "historical_records_preserved": true,
+  "manuscripts_in_public_repository": false
+}

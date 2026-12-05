@@ -1,0 +1,10 @@
+{
+  "rule": "Conventional distance and mean fulfilment; floors of 1; lateness reference 240 minutes",
+  "normalization_scales": [
+    1019.4,
+    146.89933333333335,
+    240.0
+  ],
+  "runtime_seconds": 1.0735355000942945,
+  "routing_executions": 1
+}

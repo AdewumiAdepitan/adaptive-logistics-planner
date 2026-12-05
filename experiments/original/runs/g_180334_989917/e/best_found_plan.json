@@ -1,0 +1,16 @@
+{
+  "Method": "Adaptive seed 47",
+  "Baseline_objective": 0.605586706359376,
+  "Fresh_after_objective": 0.5530036677618707,
+  "Fresh_improvement_percent": 8.682990898796358,
+  "Selected_plan": "Fresh added-resource plan",
+  "Total_distance_km": 716.1999999999997,
+  "Mean_fulfilment_minutes": 140.07533333333333,
+  "Mean_lateness_minutes": 0.694666666666667,
+  "Objective_score": 0.5530036677618707,
+  "Late_orders": 4,
+  "Distinct_drivers": 16,
+  "Driver_shifts": 19,
+  "Retained_improvement_percent": 8.682990898796358,
+  "Selected_execution_folder": "a47/k"
+}

@@ -1,0 +1,33 @@
+{
+  "request": {
+    "trial_id": "50_3_vehicle_A_equal_same_pickup",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "same_pickup",
+    "seed": 0,
+    "scales": [
+      1019.4,
+      146.89933333333332,
+      240.0
+    ]
+  },
+  "summary": {
+    "Scenario": "Before",
+    "Method": "Same-pickup consolidation",
+    "Seed": null,
+    "Total_distance_km": 781.7,
+    "Mean_fulfilment_minutes": 118.26433333333333,
+    "Mean_lateness_minutes": 0.0,
+    "Objective_score": 0.5239647380994206,
+    "Late_orders": 0,
+    "Distinct_drivers": 17,
+    "Driver_shifts": 18,
+    "Runtime_seconds": 4.96473479999986,
+    "Intentional_wait_epochs": 0,
+    "Dispatch_checks": 0,
+    "Forecast_check": "Not applicable: direct dispatch rule",
+    "Reused_baseline_execution": false,
+    "Execution_folder": "p/b"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "trial_id": "dbb5f6a00aabc3d8",
+  "case": "100_3",
+  "profile": "one_dock",
+  "preference": "equal",
+  "method": "lns_adaptive",
+  "seed": 11,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "dock_stress"
+  ]
+}

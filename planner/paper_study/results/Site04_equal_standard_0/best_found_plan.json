@@ -1,0 +1,16 @@
+{
+  "Method": "Matched reversal",
+  "Baseline_objective": 0.6102338582388563,
+  "Fresh_after_objective": 0.6102338582388563,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 953.5,
+  "Mean_fulfilment_minutes": 130.90733333333333,
+  "Mean_lateness_minutes": 1.0106666666666684,
+  "Objective_score": 0.6102338582388563,
+  "Late_orders": 3,
+  "Distinct_drivers": 18,
+  "Driver_shifts": 20,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "s/k"
+}

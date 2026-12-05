@@ -1,0 +1,6075 @@
+{
+  "journey_0001": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "0007200003_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0007200003_001",
+          "0007200003_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0007200003_002",
+          "0007200003_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 10.0
+  },
+  "journey_0002": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "0002100001_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0002100001_001",
+          "0002100001_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0002100001_002",
+          "0002100001_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 10.0
+  },
+  "journey_0003": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "0006420002_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0006420002_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0006420002_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 10.0
+  },
+  "journey_0004": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "0018000004_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0018000004_001",
+          "0018000004_002"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0018000004_002",
+          "0018000004_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 20.0
+  },
+  "journey_0005": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0020380005_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0020380005_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0020380005_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 30.0
+  },
+  "journey_0006": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "0024230006_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "0024230006_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0024230006_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 30.0
+  },
+  "journey_0007": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "0024490007_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [],
+        "Load_items": [
+          "0024490007_001"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [
+          "0024490007_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 30.0
+  },
+  "journey_0008": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "0036170011_load_01",
+      "0031120008_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0036170011_001",
+          "0031120008_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0031120008_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "0036170011_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 40.0
+  },
+  "journey_0009": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "0033560010_load_01",
+      "0039020012_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0033560010_001",
+          "0039020012_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0039020012_001",
+          "0033560010_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 40.0
+  },
+  "journey_0010": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "0031230009_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0031230009_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0031230009_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 40.0
+  },
+  "journey_0011": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "0040050013_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0040050013_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0040050013_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 50.0
+  },
+  "journey_0012": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "0048270014_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0048270014_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0048270014_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 50.0
+  },
+  "journey_0013": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "0053470016_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "0053470016_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0053470016_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 60.0
+  },
+  "journey_0014": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "0103450018_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "0103450018_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0103450018_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 70.0
+  },
+  "journey_0015": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "0101360017_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "0101360017_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0101360017_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 70.0
+  },
+  "journey_0016": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "0151200019_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0151200019_001",
+          "0151200019_002",
+          "0151200019_003"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0151200019_003",
+          "0151200019_002",
+          "0151200019_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 120.0
+  },
+  "journey_0017": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "0049520015_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0049520015_001",
+          "0049520015_002",
+          "0049520015_003",
+          "0049520015_004",
+          "0049520015_005",
+          "0049520015_006",
+          "0049520015_007",
+          "0049520015_008",
+          "0049520015_009",
+          "0049520015_010",
+          "0049520015_011"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0049520015_011",
+          "0049520015_010",
+          "0049520015_009",
+          "0049520015_008",
+          "0049520015_007",
+          "0049520015_006",
+          "0049520015_005",
+          "0049520015_004",
+          "0049520015_003",
+          "0049520015_002",
+          "0049520015_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 130.0
+  },
+  "journey_0018": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0225350021_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0225350021_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0225350021_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 150.0
+  },
+  "journey_0019": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "0256060023_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0256060023_001",
+          "0256060023_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0256060023_002",
+          "0256060023_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 180.0
+  },
+  "journey_0020": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "0209320020_load_01",
+      "0248300022_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "0209320020_001",
+          "0209320020_002"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0248300022_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0248300022_001",
+          "0209320020_002",
+          "0209320020_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 190.0
+  },
+  "journey_0021": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "0300430024_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0300430024_001",
+          "0300430024_002",
+          "0300430024_003",
+          "0300430024_004",
+          "0300430024_005",
+          "0300430024_006",
+          "0300430024_007",
+          "0300430024_008",
+          "0300430024_009",
+          "0300430024_010",
+          "0300430024_011",
+          "0300430024_012"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0300430024_012",
+          "0300430024_011",
+          "0300430024_010",
+          "0300430024_009",
+          "0300430024_008",
+          "0300430024_007",
+          "0300430024_006",
+          "0300430024_005",
+          "0300430024_004",
+          "0300430024_003",
+          "0300430024_002",
+          "0300430024_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 190.0
+  },
+  "journey_0022": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "0315120026_load_01",
+      "0318030027_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0315120026_001",
+          "0315120026_002",
+          "0315120026_003",
+          "0318030027_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0318030027_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0315120026_003",
+          "0315120026_002",
+          "0315120026_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 200.0
+  },
+  "journey_0023": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "0319070030_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0319070030_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0319070030_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 200.0
+  },
+  "journey_0024": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "0313540025_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0313540025_001",
+          "0313540025_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0313540025_002",
+          "0313540025_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 200.0
+  },
+  "journey_0025": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "0318400029_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0318400029_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0318400029_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 200.0
+  },
+  "journey_0026": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "0318150028_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0318150028_001"
+        ]
+      },
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [
+          "0318150028_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 200.0
+  },
+  "journey_0027": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "0324000032_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0324000032_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0324000032_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 210.0
+  },
+  "journey_0028": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "0326580033_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0326580033_001"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "0326580033_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 210.0
+  },
+  "journey_0029": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "0327030034_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0327030034_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0327030034_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 210.0
+  },
+  "journey_0030": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "0344540037_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [],
+        "Load_items": [
+          "0344540037_001"
+        ]
+      },
+      {
+        "Factory_ID": "62cbdc8fbbc5452da72e83705b4e19af",
+        "Unload_items": [
+          "0344540037_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 230.0
+  },
+  "journey_0031": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "0348220039_load_01",
+      "0346180038_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0348220039_001",
+          "0346180038_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0346180038_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0348220039_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 230.0
+  },
+  "journey_0032": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0340310036_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0340310036_001",
+          "0340310036_002",
+          "0340310036_003"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "0340310036_003",
+          "0340310036_002",
+          "0340310036_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 230.0
+  },
+  "journey_0033": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "0340310035_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0340310035_001",
+          "0340310035_002",
+          "0340310035_003",
+          "0340310035_004",
+          "0340310035_005",
+          "0340310035_006"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0340310035_006",
+          "0340310035_005",
+          "0340310035_004",
+          "0340310035_003",
+          "0340310035_002",
+          "0340310035_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 230.0
+  },
+  "journey_0034": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "0401310041_load_01",
+      "0322240031_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "0401310041_001",
+          "0401310041_002",
+          "0322240031_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0322240031_001",
+          "0401310041_002",
+          "0401310041_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 250.0
+  },
+  "journey_0035": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "0407400042_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [],
+        "Load_items": [
+          "0407400042_001"
+        ]
+      },
+      {
+        "Factory_ID": "7b84670cf4164cccba22ebb17a2c290a",
+        "Unload_items": [
+          "0407400042_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 250.0
+  },
+  "journey_0036": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "0359460040_load_01",
+      "0429180048_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0359460040_001",
+          "0429180048_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0429180048_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0359460040_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 270.0
+  },
+  "journey_0037": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "0411040043_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0411040043_001",
+          "0411040043_002",
+          "0411040043_003",
+          "0411040043_004",
+          "0411040043_005",
+          "0411040043_006"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0411040043_006",
+          "0411040043_005",
+          "0411040043_004",
+          "0411040043_003",
+          "0411040043_002",
+          "0411040043_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 270.0
+  },
+  "journey_0038": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "0440020058_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "99f05d5e71104b04838cff91b231a002",
+        "Unload_items": [],
+        "Load_items": [
+          "0440020058_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0440020058_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 290.0
+  },
+  "journey_0039": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "0413110045_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "0413110045_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0413110045_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 310.0
+  },
+  "journey_0040": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "0437150055_load_01",
+      "0430340049_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0437150055_001",
+          "0437150055_002",
+          "0437150055_003",
+          "0437150055_004",
+          "0437150055_005",
+          "0437150055_006",
+          "0437150055_007",
+          "0437150055_008",
+          "0437150055_009",
+          "0437150055_010",
+          "0437150055_011",
+          "0437150055_012",
+          "0437150055_013",
+          "0437150055_014",
+          "0430340049_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0430340049_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0437150055_014",
+          "0437150055_013",
+          "0437150055_012",
+          "0437150055_011",
+          "0437150055_010",
+          "0437150055_009",
+          "0437150055_008",
+          "0437150055_007",
+          "0437150055_006",
+          "0437150055_005",
+          "0437150055_004",
+          "0437150055_003",
+          "0437150055_002",
+          "0437150055_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 310.0
+  },
+  "journey_0041": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "0425020046_load_01",
+      "0433010051_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0425020046_001",
+          "0433010051_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0433010051_001",
+          "0425020046_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 310.0
+  },
+  "journey_0042": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "0439080057_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0439080057_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0439080057_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 310.0
+  },
+  "journey_0043": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "0430500050_load_01",
+      "0434230054_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0430500050_001",
+          "0434230054_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0434230054_001",
+          "0430500050_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 330.0
+  },
+  "journey_0044": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "0437150056_load_01",
+      "0433010052_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0437150056_001",
+          "0437150056_002",
+          "0433010052_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0433010052_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0437150056_002",
+          "0437150056_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 330.0
+  },
+  "journey_0045": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "0433320053_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0433320053_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0433320053_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 340.0
+  },
+  "journey_0046": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "0445540059_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "0445540059_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0445540059_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 340.0
+  },
+  "journey_0047": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "0426150047_load_01",
+      "0549270070_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0426150047_001",
+          "0549270070_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0549270070_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0426150047_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 350.0
+  },
+  "journey_0048": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "0504120061_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0504120061_001",
+          "0504120061_002",
+          "0504120061_003",
+          "0504120061_004",
+          "0504120061_005",
+          "0504120061_006",
+          "0504120061_007"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "0504120061_007",
+          "0504120061_006",
+          "0504120061_005",
+          "0504120061_004",
+          "0504120061_003",
+          "0504120061_002",
+          "0504120061_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 350.0
+  },
+  "journey_0049": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "0550560072_load_01",
+      "0411560044_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0550560072_001",
+          "0411560044_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0411560044_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "0550560072_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 370.0
+  },
+  "journey_0050": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "0448570060_load_01",
+      "0516250062_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "0448570060_001",
+          "0516250062_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0516250062_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0448570060_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 370.0
+  },
+  "journey_0051": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "0538320065_load_01",
+      "0528300063_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "0538320065_001",
+          "0538320065_002",
+          "0538320065_003",
+          "0528300063_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0528300063_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0538320065_003",
+          "0538320065_002",
+          "0538320065_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 370.0
+  },
+  "journey_0052": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "0540480067_load_01",
+      "0549550071_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0540480067_001",
+          "0549550071_001",
+          "0549550071_002",
+          "0549550071_003"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0549550071_003",
+          "0549550071_002",
+          "0549550071_001",
+          "0540480067_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 380.0
+  },
+  "journey_0053": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0540480066_load_01",
+      "0533220064_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "0540480066_001",
+          "0533220064_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0533220064_001",
+          "0540480066_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 380.0
+  },
+  "journey_0054": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "0558480073_load_01",
+      "0547360069_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0558480073_001",
+          "0547360069_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0547360069_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0558480073_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 380.0
+  },
+  "journey_0055": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "0607080075_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0607080075_001",
+          "0607080075_002"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0607080075_002",
+          "0607080075_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 380.0
+  },
+  "journey_0056": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "0542590068_load_01",
+      "0600380074_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0542590068_001",
+          "0542590068_002",
+          "0542590068_003",
+          "0600380074_001",
+          "0600380074_002"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0600380074_002",
+          "0600380074_001",
+          "0542590068_003",
+          "0542590068_002",
+          "0542590068_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 380.0
+  },
+  "journey_0057": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "0612200078_load_01",
+      "0616390080_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0612200078_001",
+          "0616390080_001"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "0616390080_001",
+          "0612200078_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 410.0
+  },
+  "journey_0058": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "0644260085_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0644260085_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0644260085_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 410.0
+  },
+  "journey_0059": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "0611540077_load_01",
+      "0607240076_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "0611540077_001"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "0607240076_001",
+          "0607240076_002"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "0607240076_002",
+          "0607240076_001",
+          "0611540077_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 410.0
+  },
+  "journey_0060": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "0615040079_load_01",
+      "0635000083_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0615040079_001",
+          "0615040079_002",
+          "0635000083_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0635000083_001",
+          "0615040079_002",
+          "0615040079_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 430.0
+  },
+  "journey_0061": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "0630300082_load_01",
+      "0653350087_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0630300082_001",
+          "0653350087_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0653350087_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0630300082_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 440.0
+  },
+  "journey_0062": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "0624110081_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "0624110081_001",
+          "0624110081_002",
+          "0624110081_003",
+          "0624110081_004",
+          "0624110081_005",
+          "0624110081_006",
+          "0624110081_007",
+          "0624110081_008"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0624110081_008",
+          "0624110081_007",
+          "0624110081_006",
+          "0624110081_005",
+          "0624110081_004",
+          "0624110081_003",
+          "0624110081_002",
+          "0624110081_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 440.0
+  },
+  "journey_0063": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "0638010084_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7b84670cf4164cccba22ebb17a2c290a",
+        "Unload_items": [],
+        "Load_items": [
+          "0638010084_001"
+        ]
+      },
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [
+          "0638010084_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 450.0
+  },
+  "journey_0064": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "0647540086_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "0647540086_001",
+          "0647540086_002",
+          "0647540086_003"
+        ]
+      },
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [
+          "0647540086_003",
+          "0647540086_002",
+          "0647540086_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 450.0
+  },
+  "journey_0065": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "0749180089_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "0749180089_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0749180089_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 470.0
+  },
+  "journey_0066": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "0758180090_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0758180090_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0758180090_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 480.0
+  },
+  "journey_0067": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0748190088_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0748190088_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0748190088_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 490.0
+  },
+  "journey_0068": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "0838300092_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0838300092_001",
+          "0838300092_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0838300092_002",
+          "0838300092_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 520.0
+  },
+  "journey_0069": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "0805250091_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "0805250091_001",
+          "0805250091_002",
+          "0805250091_003",
+          "0805250091_004"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0805250091_004",
+          "0805250091_003",
+          "0805250091_002",
+          "0805250091_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 550.0
+  },
+  "journey_0070": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "0908140094_load_01",
+      "0908020093_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0908140094_001",
+          "0908140094_002",
+          "0908140094_003",
+          "0908140094_004",
+          "0908020093_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0908020093_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "0908140094_004",
+          "0908140094_003",
+          "0908140094_002",
+          "0908140094_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 550.0
+  },
+  "journey_0071": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "0927290095_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0927290095_001",
+          "0927290095_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0927290095_002",
+          "0927290095_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 570.0
+  },
+  "journey_0072": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "0930180096_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0930180096_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0930180096_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 580.0
+  },
+  "journey_0073": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "0949190099_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0949190099_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0949190099_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 590.0
+  },
+  "journey_0074": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "0935110098_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "0935110098_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "0935110098_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 590.0
+  },
+  "journey_0075": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "0949330100_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0949330100_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0949330100_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 590.0
+  },
+  "journey_0076": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "0959220103_load_01",
+      "0955440101_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "0959220103_001",
+          "0959220103_002",
+          "0955440101_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "0955440101_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0959220103_002",
+          "0959220103_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 600.0
+  },
+  "journey_0077": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "0956220102_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "0956220102_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0956220102_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 600.0
+  },
+  "journey_0078": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "0931090097_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "0931090097_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "0931090097_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 600.0
+  },
+  "journey_0079": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "1001200104_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1001200104_001",
+          "1001200104_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1001200104_002",
+          "1001200104_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 610.0
+  },
+  "journey_0080": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "1018470105_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7b84670cf4164cccba22ebb17a2c290a",
+        "Unload_items": [],
+        "Load_items": [
+          "1018470105_001"
+        ]
+      },
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [
+          "1018470105_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 620.0
+  },
+  "journey_0081": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1020330106_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1020330106_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1020330106_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 630.0
+  },
+  "journey_0082": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "1028310108_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1028310108_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1028310108_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 630.0
+  },
+  "journey_0083": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1021380107_load_01",
+      "1029210109_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1021380107_001",
+          "1029210109_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1029210109_001",
+          "1021380107_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 630.0
+  },
+  "journey_0084": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1030290110_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1030290110_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1030290110_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 640.0
+  },
+  "journey_0085": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "1048590112_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1048590112_001"
+        ]
+      },
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [
+          "1048590112_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 650.0
+  },
+  "journey_0086": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "1043400111_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1043400111_001",
+          "1043400111_002",
+          "1043400111_003",
+          "1043400111_004",
+          "1043400111_005",
+          "1043400111_006",
+          "1043400111_007",
+          "1043400111_008",
+          "1043400111_009",
+          "1043400111_010",
+          "1043400111_011",
+          "1043400111_012",
+          "1043400111_013",
+          "1043400111_014",
+          "1043400111_015",
+          "1043400111_016",
+          "1043400111_017"
+        ]
+      },
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [
+          "1043400111_017",
+          "1043400111_016",
+          "1043400111_015",
+          "1043400111_014",
+          "1043400111_013",
+          "1043400111_012",
+          "1043400111_011",
+          "1043400111_010",
+          "1043400111_009",
+          "1043400111_008",
+          "1043400111_007",
+          "1043400111_006",
+          "1043400111_005",
+          "1043400111_004",
+          "1043400111_003",
+          "1043400111_002",
+          "1043400111_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 650.0
+  },
+  "journey_0087": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "1056320114_load_01",
+      "1059480115_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "1056320114_001"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1059480115_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1059480115_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1056320114_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 660.0
+  },
+  "journey_0088": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "1053250113_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1053250113_001",
+          "1053250113_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1053250113_002",
+          "1053250113_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 660.0
+  },
+  "journey_0089": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1106240117_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1106240117_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1106240117_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 670.0
+  },
+  "journey_0090": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "1114000121_load_01",
+      "1110300118_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1114000121_001",
+          "1110300118_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1110300118_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1114000121_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 680.0
+  },
+  "journey_0091": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "1100390116_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1100390116_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1100390116_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 680.0
+  },
+  "journey_0092": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "1113480120_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1113480120_001",
+          "1113480120_002"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1113480120_002",
+          "1113480120_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 680.0
+  },
+  "journey_0093": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1111440119_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1111440119_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1111440119_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 680.0
+  },
+  "journey_0094": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "1124570123_load_01",
+      "1126450124_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1124570123_001",
+          "1124570123_002",
+          "1126450124_001",
+          "1126450124_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1126450124_002",
+          "1126450124_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1124570123_002",
+          "1124570123_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 690.0
+  },
+  "journey_0095": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "1121120122_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1121120122_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1121120122_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 690.0
+  },
+  "journey_0096": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "1127340125_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1127340125_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1127340125_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 700.0
+  },
+  "journey_0097": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1129180126_load_01",
+      "1129250127_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1129180126_001",
+          "1129250127_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1129250127_001",
+          "1129180126_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 700.0
+  },
+  "journey_0098": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "1134530128_load_01",
+      "1135120129_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1134530128_001",
+          "1134530128_002",
+          "1134530128_003",
+          "1134530128_004",
+          "1135120129_001",
+          "1135120129_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1135120129_002",
+          "1135120129_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1134530128_004",
+          "1134530128_003",
+          "1134530128_002",
+          "1134530128_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 700.0
+  },
+  "journey_0099": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "1141110131_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1141110131_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1141110131_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 710.0
+  },
+  "journey_0100": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1136150130_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1136150130_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1136150130_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 710.0
+  },
+  "journey_0101": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "1142170132_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1142170132_001",
+          "1142170132_002"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "1142170132_002",
+          "1142170132_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 720.0
+  },
+  "journey_0102": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1143420133_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1143420133_001",
+          "1143420133_002"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1143420133_002",
+          "1143420133_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 750.0
+  },
+  "journey_0103": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1207030137_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1207030137_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1207030137_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 750.0
+  },
+  "journey_0104": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "1151240135_load_01",
+      "1150140134_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "1151240135_001",
+          "1151240135_002",
+          "1151240135_003",
+          "1151240135_004",
+          "1151240135_005",
+          "1151240135_006",
+          "1151240135_007",
+          "1151240135_008",
+          "1151240135_009",
+          "1151240135_010",
+          "1151240135_011",
+          "1151240135_012",
+          "1151240135_013",
+          "1151240135_014",
+          "1151240135_015"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "1150140134_001",
+          "1150140134_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1150140134_002",
+          "1150140134_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1151240135_015",
+          "1151240135_014",
+          "1151240135_013",
+          "1151240135_012",
+          "1151240135_011",
+          "1151240135_010",
+          "1151240135_009",
+          "1151240135_008",
+          "1151240135_007",
+          "1151240135_006",
+          "1151240135_005",
+          "1151240135_004",
+          "1151240135_003",
+          "1151240135_002",
+          "1151240135_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 760.0
+  },
+  "journey_0105": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1207530138_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1207530138_001",
+          "1207530138_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1207530138_002",
+          "1207530138_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 770.0
+  },
+  "journey_0106": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "1241460139_load_01",
+      "1247550140_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1241460139_001",
+          "1241460139_002",
+          "1241460139_003",
+          "1241460139_004",
+          "1241460139_005",
+          "1241460139_006",
+          "1247550140_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1247550140_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1241460139_006",
+          "1241460139_005",
+          "1241460139_004",
+          "1241460139_003",
+          "1241460139_002",
+          "1241460139_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 770.0
+  },
+  "journey_0107": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "1258280141_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1258280141_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1258280141_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 780.0
+  },
+  "journey_0108": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1317220143_load_01",
+      "1312400142_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1317220143_001",
+          "1312400142_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1312400142_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1317220143_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 800.0
+  },
+  "journey_0109": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "1325260145_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1325260145_001",
+          "1325260145_002",
+          "1325260145_003"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "1325260145_003",
+          "1325260145_002",
+          "1325260145_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 810.0
+  },
+  "journey_0110": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "1325140144_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1325140144_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1325140144_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 810.0
+  },
+  "journey_0111": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "1327520146_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1327520146_001",
+          "1327520146_002",
+          "1327520146_003",
+          "1327520146_004"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1327520146_004",
+          "1327520146_003",
+          "1327520146_002",
+          "1327520146_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 810.0
+  },
+  "journey_0112": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "1329280147_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1329280147_001",
+          "1329280147_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1329280147_002",
+          "1329280147_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 820.0
+  },
+  "journey_0113": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1345470149_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1345470149_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1345470149_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 830.0
+  },
+  "journey_0114": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1341520148_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1341520148_001",
+          "1341520148_002",
+          "1341520148_003",
+          "1341520148_004",
+          "1341520148_005"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1341520148_005",
+          "1341520148_004",
+          "1341520148_003",
+          "1341520148_002",
+          "1341520148_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 830.0
+  },
+  "journey_0115": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "1345590150_load_01",
+      "1349090151_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1345590150_001",
+          "1349090151_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1349090151_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1345590150_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 840.0
+  },
+  "journey_0116": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "1206370136_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1206370136_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1206370136_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 840.0
+  },
+  "journey_0117": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "1358060153_load_01",
+      "1351230152_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1358060153_001",
+          "1351230152_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1351230152_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1358060153_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 860.0
+  },
+  "journey_0118": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1358460154_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [],
+        "Load_items": [
+          "1358460154_001"
+        ]
+      },
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [
+          "1358460154_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 860.0
+  },
+  "journey_0119": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "1411200156_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1411200156_001",
+          "1411200156_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1411200156_002",
+          "1411200156_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 870.0
+  },
+  "journey_0120": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "1434200167_load_01",
+      "1414000159_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1434200167_001",
+          "1414000159_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1414000159_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1434200167_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 880.0
+  },
+  "journey_0121": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "1413310158_load_01",
+      "1411390157_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1413310158_001",
+          "1411390157_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1411390157_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1413310158_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 880.0
+  },
+  "journey_0122": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1408220155_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1408220155_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1408220155_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 880.0
+  },
+  "journey_0123": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "1414470160_load_01",
+      "1426450163_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1414470160_001",
+          "1426450163_001",
+          "1426450163_002",
+          "1426450163_003"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1426450163_003",
+          "1426450163_002",
+          "1426450163_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1414470160_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 890.0
+  },
+  "journey_0124": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "1504090181_load_01",
+      "1415520161_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1504090181_001",
+          "1415520161_001",
+          "1415520161_002",
+          "1415520161_003",
+          "1415520161_004"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1415520161_004",
+          "1415520161_003",
+          "1415520161_002",
+          "1415520161_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "1504090181_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 920.0
+  },
+  "journey_0125": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "1426310162_load_01",
+      "1433260166_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1426310162_001",
+          "1433260166_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1433260166_001",
+          "1426310162_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 930.0
+  },
+  "journey_0126": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "1528350187_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1528350187_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1528350187_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 930.0
+  },
+  "journey_0127": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1428570164_load_01",
+      "1440250171_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1428570164_001",
+          "1440250171_001",
+          "1440250171_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1440250171_002",
+          "1440250171_001",
+          "1428570164_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 930.0
+  },
+  "journey_0128": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1435000168_load_01",
+      "1446160173_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1435000168_001",
+          "1446160173_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1446160173_001",
+          "1435000168_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 940.0
+  },
+  "journey_0129": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "1439380170_load_01",
+      "1533040189_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "1439380170_001",
+          "1533040189_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1533040189_001",
+          "1439380170_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 940.0
+  },
+  "journey_0130": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1514270185_load_01",
+      "1435140169_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1514270185_001",
+          "1514270185_002",
+          "1435140169_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1435140169_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "1514270185_002",
+          "1514270185_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 940.0
+  },
+  "journey_0131": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "1442170172_load_01",
+      "1503530180_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1442170172_001",
+          "1442170172_002",
+          "1503530180_001",
+          "1503530180_002",
+          "1503530180_003"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1503530180_003",
+          "1503530180_002",
+          "1503530180_001",
+          "1442170172_002",
+          "1442170172_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 940.0
+  },
+  "journey_0132": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1431340165_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [],
+        "Load_items": [
+          "1431340165_001"
+        ]
+      },
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [
+          "1431340165_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 940.0
+  },
+  "journey_0133": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "1451120174_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [],
+        "Load_items": [
+          "1451120174_001",
+          "1451120174_002",
+          "1451120174_003",
+          "1451120174_004",
+          "1451120174_005",
+          "1451120174_006",
+          "1451120174_007"
+        ]
+      },
+      {
+        "Factory_ID": "7b84670cf4164cccba22ebb17a2c290a",
+        "Unload_items": [
+          "1451120174_007",
+          "1451120174_006",
+          "1451120174_005",
+          "1451120174_004",
+          "1451120174_003",
+          "1451120174_002",
+          "1451120174_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 950.0
+  },
+  "journey_0134": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1453220175_load_01",
+      "1512480184_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1453220175_001",
+          "1512480184_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1512480184_001",
+          "1453220175_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 980.0
+  },
+  "journey_0135": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "1455240176_load_01",
+      "1631140197_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1455240176_001",
+          "1631140197_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1631140197_001",
+          "1455240176_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1000.0
+  },
+  "journey_0136": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "1456130177_load_01",
+      "1639380205_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1456130177_001",
+          "1639380205_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1639380205_001",
+          "1456130177_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1010.0
+  },
+  "journey_0137": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "1509410182_load_01",
+      "1612240192_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1509410182_001",
+          "1509410182_002",
+          "1509410182_003",
+          "1509410182_004",
+          "1509410182_005",
+          "1612240192_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1612240192_001",
+          "1509410182_005",
+          "1509410182_004",
+          "1509410182_003",
+          "1509410182_002",
+          "1509410182_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1010.0
+  },
+  "journey_0138": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1500030178_load_01",
+      "1509470183_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1500030178_001",
+          "1509470183_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1509470183_001",
+          "1500030178_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1010.0
+  },
+  "journey_0139": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "1516360186_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1516360186_001",
+          "1516360186_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1516360186_002",
+          "1516360186_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1010.0
+  },
+  "journey_0140": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1500170179_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [],
+        "Load_items": [
+          "1500170179_001"
+        ]
+      },
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [
+          "1500170179_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1010.0
+  },
+  "journey_0141": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "1530010188_load_01",
+      "1658320213_load_02"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1530010188_001",
+          "1658320213_016",
+          "1658320213_017",
+          "1658320213_018"
+        ]
+      },
+      {
+        "Factory_ID": "c4e793f5dc5a4026b54f5b9925de1196",
+        "Unload_items": [
+          "1658320213_018",
+          "1658320213_017",
+          "1658320213_016"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1530010188_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1020.0
+  },
+  "journey_0142": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "1702080216_load_01",
+      "1554570191_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1702080216_001",
+          "1702080216_002",
+          "1702080216_003",
+          "1702080216_004",
+          "1702080216_005",
+          "1702080216_006",
+          "1554570191_001",
+          "1554570191_002",
+          "1554570191_003",
+          "1554570191_004"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "1554570191_004",
+          "1554570191_003",
+          "1554570191_002",
+          "1554570191_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [
+          "1702080216_006",
+          "1702080216_005",
+          "1702080216_004",
+          "1702080216_003",
+          "1702080216_002",
+          "1702080216_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1030.0
+  },
+  "journey_0143": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "1550200190_load_01",
+      "1631180198_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1550200190_001",
+          "1550200190_002",
+          "1631180198_001",
+          "1631180198_002",
+          "1631180198_003",
+          "1631180198_004",
+          "1631180198_005"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1631180198_005",
+          "1631180198_004",
+          "1631180198_003",
+          "1631180198_002",
+          "1631180198_001",
+          "1550200190_002",
+          "1550200190_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1030.0
+  },
+  "journey_0144": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "1614380194_load_01",
+      "1645300207_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1614380194_001",
+          "1645300207_001",
+          "1645300207_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1645300207_002",
+          "1645300207_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1614380194_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1030.0
+  },
+  "journey_0145": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "1634310200_load_01",
+      "1614310193_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1634310200_001",
+          "1614310193_001",
+          "1614310193_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1614310193_002",
+          "1614310193_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1634310200_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1030.0
+  },
+  "journey_0146": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "1615230195_load_01",
+      "1636330203_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1615230195_001",
+          "1615230195_002",
+          "1615230195_003",
+          "1615230195_004",
+          "1636330203_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1636330203_001",
+          "1615230195_004",
+          "1615230195_003",
+          "1615230195_002",
+          "1615230195_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1050.0
+  },
+  "journey_0147": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1620440196_load_01",
+      "1649160208_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1620440196_001",
+          "1649160208_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1649160208_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1620440196_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1050.0
+  },
+  "journey_0148": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1632010199_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "99f05d5e71104b04838cff91b231a002",
+        "Unload_items": [],
+        "Load_items": [
+          "1632010199_001",
+          "1632010199_002",
+          "1632010199_003",
+          "1632010199_004"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1632010199_004",
+          "1632010199_003",
+          "1632010199_002",
+          "1632010199_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1060.0
+  },
+  "journey_0149": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "1635180201_load_01",
+      "1655430210_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1635180201_001",
+          "1655430210_001",
+          "1655430210_002",
+          "1655430210_003",
+          "1655430210_004",
+          "1655430210_005"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1655430210_005",
+          "1655430210_004",
+          "1655430210_003",
+          "1655430210_002",
+          "1655430210_001",
+          "1635180201_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1060.0
+  },
+  "journey_0150": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "1635270202_load_01",
+      "1740290232_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1635270202_001",
+          "1740290232_001"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "1740290232_001",
+          "1635270202_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1070.0
+  },
+  "journey_0151": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "1638000204_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1638000204_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1638000204_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1070.0
+  },
+  "journey_0152": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1712070220_load_01",
+      "1644080206_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "1712070220_001",
+          "1644080206_001",
+          "1644080206_002",
+          "1644080206_003",
+          "1644080206_004"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1644080206_004",
+          "1644080206_003",
+          "1644080206_002",
+          "1644080206_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1712070220_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1080.0
+  },
+  "journey_0153": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "1712210221_load_01",
+      "1658000212_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1712210221_001",
+          "1658000212_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1658000212_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1712210221_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1090.0
+  },
+  "journey_0154": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1653010209_load_01",
+      "1657380211_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1653010209_001",
+          "1657380211_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1657380211_001",
+          "1653010209_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1090.0
+  },
+  "journey_0155": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "1659380214_load_01",
+      "1702320217_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1659380214_001",
+          "1702320217_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1702320217_001",
+          "1659380214_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1110.0
+  },
+  "journey_0156": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "1658320213_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1658320213_001",
+          "1658320213_002",
+          "1658320213_003",
+          "1658320213_004",
+          "1658320213_005",
+          "1658320213_006",
+          "1658320213_007",
+          "1658320213_008",
+          "1658320213_009",
+          "1658320213_010",
+          "1658320213_011",
+          "1658320213_012",
+          "1658320213_013",
+          "1658320213_014",
+          "1658320213_015"
+        ]
+      },
+      {
+        "Factory_ID": "c4e793f5dc5a4026b54f5b9925de1196",
+        "Unload_items": [
+          "1658320213_015",
+          "1658320213_014",
+          "1658320213_013",
+          "1658320213_012",
+          "1658320213_011",
+          "1658320213_010",
+          "1658320213_009",
+          "1658320213_008",
+          "1658320213_007",
+          "1658320213_006",
+          "1658320213_005",
+          "1658320213_004",
+          "1658320213_003",
+          "1658320213_002",
+          "1658320213_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1110.0
+  },
+  "journey_0157": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "1700300215_load_01",
+      "1724050226_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "1700300215_001",
+          "1724050226_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1724050226_001",
+          "1700300215_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1120.0
+  },
+  "journey_0158": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "1710170219_load_01",
+      "1720040224_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1710170219_001",
+          "1720040224_001",
+          "1720040224_002"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1720040224_002",
+          "1720040224_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1710170219_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1140.0
+  },
+  "journey_0159": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "1729320228_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1729320228_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1729320228_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1140.0
+  },
+  "journey_0160": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "1714210222_load_01",
+      "1731530230_load_01",
+      "1704430218_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1714210222_001",
+          "1731530230_001",
+          "1731530230_002",
+          "1704430218_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1704430218_001",
+          "1731530230_002",
+          "1731530230_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1714210222_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1150.0
+  },
+  "journey_0161": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "1717500223_load_01",
+      "1730050229_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1717500223_001",
+          "1730050229_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1730050229_001",
+          "1717500223_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1150.0
+  },
+  "journey_0162": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "1722270225_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "1722270225_001",
+          "1722270225_002",
+          "1722270225_003"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1722270225_003",
+          "1722270225_002",
+          "1722270225_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1160.0
+  },
+  "journey_0163": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "1725140227_load_01",
+      "1919050240_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1725140227_001",
+          "1919050240_001",
+          "1919050240_002",
+          "1919050240_003",
+          "1919050240_004",
+          "1919050240_005",
+          "1919050240_006",
+          "1919050240_007",
+          "1919050240_008",
+          "1919050240_009",
+          "1919050240_010"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "1919050240_010",
+          "1919050240_009",
+          "1919050240_008",
+          "1919050240_007",
+          "1919050240_006",
+          "1919050240_005",
+          "1919050240_004",
+          "1919050240_003",
+          "1919050240_002",
+          "1919050240_001",
+          "1725140227_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1160.0
+  },
+  "journey_0164": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "1737400231_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1737400231_001",
+          "1737400231_002",
+          "1737400231_003",
+          "1737400231_004",
+          "1737400231_005",
+          "1737400231_006",
+          "1737400231_007",
+          "1737400231_008",
+          "1737400231_009",
+          "1737400231_010",
+          "1737400231_011",
+          "1737400231_012",
+          "1737400231_013",
+          "1737400231_014",
+          "1737400231_015"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [
+          "1737400231_015",
+          "1737400231_014",
+          "1737400231_013",
+          "1737400231_012",
+          "1737400231_011",
+          "1737400231_010",
+          "1737400231_009",
+          "1737400231_008",
+          "1737400231_007",
+          "1737400231_006",
+          "1737400231_005",
+          "1737400231_004",
+          "1737400231_003",
+          "1737400231_002",
+          "1737400231_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1170.0
+  },
+  "journey_0165": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "1741230233_load_01",
+      "1741300234_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ee187c7680604a9fa1f3d3837610c11a",
+        "Unload_items": [],
+        "Load_items": [
+          "1741230233_001",
+          "1741300234_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1741300234_001",
+          "1741230233_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1170.0
+  },
+  "journey_0166": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "1934140245_load_01",
+      "1737400231_load_02"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "1934140245_001",
+          "1737400231_016",
+          "1737400231_017",
+          "1737400231_018"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [
+          "1737400231_018",
+          "1737400231_017",
+          "1737400231_016"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1934140245_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1180.0
+  },
+  "journey_0167": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "1743460235_load_01",
+      "1925240244_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "1743460235_001",
+          "1743460235_002",
+          "1743460235_003",
+          "1925240244_001",
+          "1925240244_002",
+          "1925240244_003",
+          "1925240244_004"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1925240244_004",
+          "1925240244_003",
+          "1925240244_002",
+          "1925240244_001",
+          "1743460235_003",
+          "1743460235_002",
+          "1743460235_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1180.0
+  },
+  "journey_0168": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "1923500242_load_01",
+      "1744210236_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1923500242_001",
+          "1744210236_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1744210236_001",
+          "1923500242_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1200.0
+  },
+  "journey_0169": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "1813540239_load_01",
+      "1751410238_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "1813540239_001",
+          "1813540239_002",
+          "1813540239_003",
+          "1813540239_004",
+          "1813540239_005",
+          "1751410238_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1751410238_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [
+          "1813540239_005",
+          "1813540239_004",
+          "1813540239_003",
+          "1813540239_002",
+          "1813540239_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1220.0
+  },
+  "journey_0170": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "2004180248_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2004180248_001",
+          "2004180248_002",
+          "2004180248_003",
+          "2004180248_004"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "2004180248_004",
+          "2004180248_003",
+          "2004180248_002",
+          "2004180248_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1220.0
+  },
+  "journey_0171": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "1952350247_load_01",
+      "1921450241_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "1952350247_001",
+          "1952350247_002",
+          "1952350247_003",
+          "1952350247_004",
+          "1952350247_005",
+          "1952350247_006",
+          "1952350247_007",
+          "1952350247_008",
+          "1952350247_009",
+          "1952350247_010"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "1921450241_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "1921450241_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "1952350247_010",
+          "1952350247_009",
+          "1952350247_008",
+          "1952350247_007",
+          "1952350247_006",
+          "1952350247_005",
+          "1952350247_004",
+          "1952350247_003",
+          "1952350247_002",
+          "1952350247_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1220.0
+  },
+  "journey_0172": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "1747110237_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "1747110237_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "1747110237_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1230.0
+  },
+  "journey_0173": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "1923500243_load_01",
+      "1940300246_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "1923500243_001",
+          "1940300246_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "1940300246_001",
+          "1923500243_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1240.0
+  },
+  "journey_0174": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "2008050249_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "2008050249_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2008050249_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1240.0
+  },
+  "journey_0175": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "2021190251_load_01",
+      "2025280253_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2021190251_001",
+          "2021190251_002",
+          "2021190251_003",
+          "2021190251_004",
+          "2021190251_005",
+          "2025280253_001",
+          "2025280253_002",
+          "2025280253_003",
+          "2025280253_004"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "2025280253_004",
+          "2025280253_003",
+          "2025280253_002",
+          "2025280253_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "2021190251_005",
+          "2021190251_004",
+          "2021190251_003",
+          "2021190251_002",
+          "2021190251_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1250.0
+  },
+  "journey_0176": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "2030300254_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2030300254_001",
+          "2030300254_002",
+          "2030300254_003",
+          "2030300254_004"
+        ]
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "2030300254_004",
+          "2030300254_003",
+          "2030300254_002",
+          "2030300254_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1250.0
+  },
+  "journey_0177": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "2022320252_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2022320252_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2022320252_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1260.0
+  },
+  "journey_0178": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "2102590264_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "2102590264_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "2102590264_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1270.0
+  },
+  "journey_0179": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "2034040257_load_01",
+      "2032110255_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2034040257_001",
+          "2034040257_002",
+          "2034040257_003",
+          "2034040257_004",
+          "2032110255_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2032110255_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "2034040257_004",
+          "2034040257_003",
+          "2034040257_002",
+          "2034040257_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1290.0
+  },
+  "journey_0180": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "2020080250_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5920212e6b0b46b198b9677bfe74f35d",
+        "Unload_items": [],
+        "Load_items": [
+          "2020080250_001",
+          "2020080250_002",
+          "2020080250_003",
+          "2020080250_004"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2020080250_004",
+          "2020080250_003",
+          "2020080250_002",
+          "2020080250_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1290.0
+  },
+  "journey_0181": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "2033360256_load_01",
+      "2101350263_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "2033360256_001",
+          "2101350263_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2101350263_001",
+          "2033360256_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1290.0
+  },
+  "journey_0182": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "2038290259_load_01",
+      "2115260265_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "2038290259_001",
+          "2038290259_002",
+          "2115260265_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2115260265_001",
+          "2038290259_002",
+          "2038290259_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1300.0
+  },
+  "journey_0183": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "2049480261_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2049480261_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2049480261_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1300.0
+  },
+  "journey_0184": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "2034440258_load_01",
+      "2049530262_load_01",
+      "2115310266_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2034440258_001",
+          "2049530262_001",
+          "2115310266_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2115310266_001",
+          "2049530262_001",
+          "2034440258_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1310.0
+  },
+  "journey_0185": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "2038500260_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "2038500260_001",
+          "2038500260_002",
+          "2038500260_003"
+        ]
+      },
+      {
+        "Factory_ID": "3ad35edbd14b4dae8e5808d0b7e82a1a",
+        "Unload_items": [
+          "2038500260_003",
+          "2038500260_002",
+          "2038500260_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1310.0
+  },
+  "journey_0186": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "2117470267_load_01",
+      "2134240268_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2117470267_001",
+          "2134240268_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2134240268_001",
+          "2117470267_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1330.0
+  },
+  "journey_0187": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "2220250279_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2220250279_001"
+        ]
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "2220250279_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1350.0
+  },
+  "journey_0188": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "2146440270_load_01",
+      "2153190273_load_02"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2146440270_001",
+          "2153190273_018",
+          "2153190273_019",
+          "2153190273_020",
+          "2153190273_021",
+          "2153190273_022",
+          "2153190273_023"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2153190273_023",
+          "2153190273_022",
+          "2153190273_021",
+          "2153190273_020",
+          "2153190273_019",
+          "2153190273_018",
+          "2146440270_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1350.0
+  },
+  "journey_0189": {
+    "Vehicle_ID": "V_1",
+    "Job_IDs": [
+      "2148390271_load_01",
+      "2219320278_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "2148390271_001",
+          "2148390271_002",
+          "2219320278_001",
+          "2219320278_002",
+          "2219320278_003"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2219320278_003",
+          "2219320278_002",
+          "2219320278_001",
+          "2148390271_002",
+          "2148390271_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1360.0
+  },
+  "journey_0190": {
+    "Vehicle_ID": "V_16",
+    "Job_IDs": [
+      "2246150285_load_01",
+      "2152270272_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "2246150285_001",
+          "2246150285_002",
+          "2246150285_003",
+          "2246150285_004",
+          "2246150285_005",
+          "2246150285_006",
+          "2246150285_007",
+          "2246150285_008"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2152270272_001"
+        ]
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "2152270272_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [
+          "2246150285_008",
+          "2246150285_007",
+          "2246150285_006",
+          "2246150285_005",
+          "2246150285_004",
+          "2246150285_003",
+          "2246150285_002",
+          "2246150285_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1370.0
+  },
+  "journey_0191": {
+    "Vehicle_ID": "V_17",
+    "Job_IDs": [
+      "2153190273_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2153190273_001",
+          "2153190273_002",
+          "2153190273_003",
+          "2153190273_004",
+          "2153190273_005",
+          "2153190273_006",
+          "2153190273_007",
+          "2153190273_008",
+          "2153190273_009",
+          "2153190273_010",
+          "2153190273_011",
+          "2153190273_012",
+          "2153190273_013",
+          "2153190273_014",
+          "2153190273_015",
+          "2153190273_016",
+          "2153190273_017"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2153190273_017",
+          "2153190273_016",
+          "2153190273_015",
+          "2153190273_014",
+          "2153190273_013",
+          "2153190273_012",
+          "2153190273_011",
+          "2153190273_010",
+          "2153190273_009",
+          "2153190273_008",
+          "2153190273_007",
+          "2153190273_006",
+          "2153190273_005",
+          "2153190273_004",
+          "2153190273_003",
+          "2153190273_002",
+          "2153190273_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1390.0
+  },
+  "journey_0192": {
+    "Vehicle_ID": "V_2",
+    "Job_IDs": [
+      "2202020274_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "7fb0acc4e2634440ba26a7ebc0040dc2",
+        "Unload_items": [],
+        "Load_items": [
+          "2202020274_001",
+          "2202020274_002"
+        ]
+      },
+      {
+        "Factory_ID": "7b84670cf4164cccba22ebb17a2c290a",
+        "Unload_items": [
+          "2202020274_002",
+          "2202020274_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1410.0
+  },
+  "journey_0193": {
+    "Vehicle_ID": "V_4",
+    "Job_IDs": [
+      "2139040269_load_01",
+      "2316460286_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "32ab2049f3fb437881ff3912470d7840",
+        "Unload_items": [],
+        "Load_items": [
+          "2139040269_001",
+          "2139040269_002",
+          "2139040269_003",
+          "2316460286_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2316460286_001",
+          "2139040269_003",
+          "2139040269_002",
+          "2139040269_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1410.0
+  },
+  "journey_0194": {
+    "Vehicle_ID": "V_15",
+    "Job_IDs": [
+      "2227110282_load_01",
+      "2212550276_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "2227110282_001",
+          "2212550276_001",
+          "2212550276_002"
+        ]
+      },
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [
+          "2212550276_002",
+          "2212550276_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "2227110282_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1420.0
+  },
+  "journey_0195": {
+    "Vehicle_ID": "V_18",
+    "Job_IDs": [
+      "2229020283_load_01",
+      "2202530275_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2229020283_001",
+          "2229020283_002",
+          "2229020283_003",
+          "2202530275_001"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2202530275_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "2229020283_003",
+          "2229020283_002",
+          "2229020283_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1420.0
+  },
+  "journey_0196": {
+    "Vehicle_ID": "V_20",
+    "Job_IDs": [
+      "2319380287_load_01",
+      "2222140280_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [],
+        "Load_items": [
+          "2319380287_001",
+          "2222140280_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2222140280_001",
+          "2319380287_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1430.0
+  },
+  "journey_0197": {
+    "Vehicle_ID": "V_9",
+    "Job_IDs": [
+      "2214540277_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "2214540277_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "2214540277_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1430.0
+  },
+  "journey_0198": {
+    "Vehicle_ID": "V_7",
+    "Job_IDs": [
+      "2239430284_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "2239430284_001",
+          "2239430284_002",
+          "2239430284_003",
+          "2239430284_004",
+          "2239430284_005"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2239430284_005",
+          "2239430284_004",
+          "2239430284_003",
+          "2239430284_002",
+          "2239430284_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1450.0
+  },
+  "journey_0199": {
+    "Vehicle_ID": "V_8",
+    "Job_IDs": [
+      "2224510281_load_01",
+      "2354040296_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [],
+        "Load_items": [
+          "2224510281_001",
+          "2354040296_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2354040296_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [
+          "2224510281_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1450.0
+  },
+  "journey_0200": {
+    "Vehicle_ID": "V_14",
+    "Job_IDs": [
+      "2325370288_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "206128e3ee9a458d9cfd053cedc0fad6",
+        "Unload_items": [],
+        "Load_items": [
+          "2325370288_001"
+        ]
+      },
+      {
+        "Factory_ID": "ffd0ed8719f54294a452ed3e3b6a986c",
+        "Unload_items": [
+          "2325370288_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1460.0
+  },
+  "journey_0201": {
+    "Vehicle_ID": "V_3",
+    "Job_IDs": [
+      "2345510294_load_01",
+      "2330260289_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [],
+        "Load_items": [
+          "2345510294_001",
+          "2345510294_002",
+          "2345510294_003",
+          "2330260289_001",
+          "2330260289_002"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2330260289_002",
+          "2330260289_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [
+          "2345510294_003",
+          "2345510294_002",
+          "2345510294_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1460.0
+  },
+  "journey_0202": {
+    "Vehicle_ID": "V_12",
+    "Job_IDs": [
+      "2330590290_load_01",
+      "2358360298_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2330590290_001",
+          "2330590290_002",
+          "2330590290_003",
+          "2330590290_004",
+          "2358360298_001",
+          "2358360298_002",
+          "2358360298_003",
+          "2358360298_004"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "2358360298_004",
+          "2358360298_003",
+          "2358360298_002",
+          "2358360298_001",
+          "2330590290_004",
+          "2330590290_003",
+          "2330590290_002",
+          "2330590290_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1470.0
+  },
+  "journey_0203": {
+    "Vehicle_ID": "V_5",
+    "Job_IDs": [
+      "2332320291_load_01",
+      "2342570293_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2332320291_001",
+          "2342570293_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2342570293_001"
+        ],
+        "Load_items": []
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2332320291_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1470.0
+  },
+  "journey_0204": {
+    "Vehicle_ID": "V_10",
+    "Job_IDs": [
+      "2354440297_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [],
+        "Load_items": [
+          "2354440297_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2354440297_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1480.0
+  },
+  "journey_0205": {
+    "Vehicle_ID": "V_11",
+    "Job_IDs": [
+      "2341230292_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "9b40bfd6ca1c432498685540652a5a8b",
+        "Unload_items": [],
+        "Load_items": [
+          "2341230292_001"
+        ]
+      },
+      {
+        "Factory_ID": "5e2e9efa5ade4984bb18af66028bc0c8",
+        "Unload_items": [
+          "2341230292_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1480.0
+  },
+  "journey_0206": {
+    "Vehicle_ID": "V_19",
+    "Job_IDs": [
+      "2359020299_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "d1f8de642d734931be957336196d996d",
+        "Unload_items": [],
+        "Load_items": [
+          "2359020299_001"
+        ]
+      },
+      {
+        "Factory_ID": "b6dd694ae05541dba369a2a759d2c2b9",
+        "Unload_items": [
+          "2359020299_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1480.0
+  },
+  "journey_0207": {
+    "Vehicle_ID": "V_6",
+    "Job_IDs": [
+      "2347580295_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "99f05d5e71104b04838cff91b231a002",
+        "Unload_items": [],
+        "Load_items": [
+          "2347580295_001",
+          "2347580295_002",
+          "2347580295_003",
+          "2347580295_004",
+          "2347580295_005",
+          "2347580295_006"
+        ]
+      },
+      {
+        "Factory_ID": "f6faef4b36e743328800b961aced4a2c",
+        "Unload_items": [
+          "2347580295_006",
+          "2347580295_005",
+          "2347580295_004",
+          "2347580295_003",
+          "2347580295_002",
+          "2347580295_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1480.0
+  },
+  "journey_0208": {
+    "Vehicle_ID": "V_13",
+    "Job_IDs": [
+      "2359370300_load_01"
+    ],
+    "Visits": [
+      {
+        "Factory_ID": "2445d4bd004c457d95957d6ecf77f759",
+        "Unload_items": [],
+        "Load_items": [
+          "2359370300_001"
+        ]
+      },
+      {
+        "Factory_ID": "9f1a09c368584eba9e7f10a53d55caae",
+        "Unload_items": [
+          "2359370300_001"
+        ],
+        "Load_items": []
+      }
+    ],
+    "Dispatch_minutes": 1540.0
+  }
+}

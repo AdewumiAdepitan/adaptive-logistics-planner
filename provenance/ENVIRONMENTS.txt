@@ -1,0 +1,11 @@
+NUMERICAL ENVIRONMENTS AND RELEASE CHECKS
+Original manifests record Python3.11.13 and pandas3.1.0; they are preserved.
+Fresh budget study: Python3.12.14/pandas3.0.1/NumPy2.3.5; see frozen protocol.
+Clean Windows Python3.12 environment: same numerical versions,54 tests passing,
+96 original saved plans validated, three representative original replays plus
+one budget control matching all four metrics within4e-13. JSON/logs and an exact
+transitive lock accompany these checks. These are functional checks, not new
+research replicates or recreated historical timings. No original hardware claim.
+A fresh public clone passed the reviewed4460-file snapshot and record checks.
+The original Python3.11 environment was not reinstalled. Notebook/plotting
+dependencies are optional and separate from the tested numerical environment.

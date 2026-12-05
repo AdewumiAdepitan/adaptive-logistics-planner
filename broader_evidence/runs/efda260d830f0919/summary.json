@@ -1,0 +1,42 @@
+{
+  "trial_id": "efda260d830f0919",
+  "case": "50_3",
+  "profile": "current",
+  "preference": "lateness",
+  "method": "lns_adaptive",
+  "seed": 47,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "primary",
+    "capacity"
+  ],
+  "Total_distance_km": 612.1,
+  "Mean_fulfilment_minutes": 139.92433333333332,
+  "Mean_lateness_minutes": 0.0,
+  "Objective_score": 0.31059395011331004,
+  "runtime_seconds": 27.929748700000346,
+  "orders_completed": 50,
+  "late_orders": 0,
+  "drivers": 13,
+  "driver_shifts": 14,
+  "visits": 93,
+  "total_service_wait_minutes": 250.00000000000006,
+  "decisions": 68,
+  "forecast_calls": 1865,
+  "validation_forecasts": 136,
+  "allowance_stops": 9,
+  "operator_trials": 1099,
+  "weight_updates": 219,
+  "all_original_validators_passed": true,
+  "scales": [
+    1019.4,
+    146.89933333333332,
+    240.0
+  ],
+  "weights": [
+    0.2,
+    0.2,
+    0.6
+  ]
+}

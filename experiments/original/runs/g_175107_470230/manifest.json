@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "comparison_type": "all_preferences",
+  "phase": "baseline",
+  "preferences": [
+    "equal",
+    "distance",
+    "fulfilment",
+    "lateness"
+  ],
+  "normalization_scales": [
+    1019.4,
+    146.89933333333335,
+    240.0
+  ],
+  "child_runs": {
+    "equal": "e",
+    "distance": "d",
+    "fulfilment": "f",
+    "lateness": "l"
+  },
+  "new_routing_executions": 24,
+  "reused_baseline_executions": 0,
+  "calibration_executions": 1
+}

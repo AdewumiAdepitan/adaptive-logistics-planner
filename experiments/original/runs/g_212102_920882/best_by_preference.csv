@@ -1,0 +1,5 @@
+Preference,Best_objective,Tied_methods,Representative_method,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Late_orders,Distinct_drivers,Schedule_folder
+Equal importance,0.5533796471151442,Adaptive seed 47,Adaptive seed 47,Fresh added-resource plan,717.0999999999997,140.11133333333336,0.694666666666667,4,16,e\a47\k
+Distance focused,0.6175316132364693,Adaptive seed 29,Adaptive seed 29,Fresh added-resource plan,680.6999999999997,156.79933333333327,4.086666666666665,6,14,d\a29\k
+Fulfilment focused,0.6964436859492354,Adaptive seed 11,Adaptive seed 11,Fresh added-resource plan,748.3999999999999,134.47933333333336,0.40900000000000547,2,15,f\a11\k
+Lateness focused,0.33504313144896064,Adaptive seed 11,Adaptive seed 11,Fresh added-resource plan,715.6999999999997,141.6713333333333,0.6980000000000064,3,16,l\a11\k

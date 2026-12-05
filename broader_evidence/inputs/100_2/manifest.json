@@ -1,0 +1,21 @@
+{
+  "instance": 10,
+  "case": "100_2",
+  "role": "evaluation",
+  "upstream_commit": "e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04",
+  "raw_order_sha256": "afe4fb32865d95056a90ef8b9aad4c137cf7bc1aa76f701a78274091704e025c",
+  "raw_vehicle_sha256": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+  "transformation": "Same item units, 4 min/unit handling, day rollover and Random(0) initial-site convention as the original paper; no request inflation or resampling.",
+  "files": {
+    "factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "items.csv": "c9e30e3065eb42bb43399820a94ee9f655cac8f2f66fd2e6fed34794ea77db9a",
+    "orders.csv": "5fa5c019f734a28f3a5e5899e34ef36db2878032b90fdbc3a597f829c8e8f9e6",
+    "travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430"
+  },
+  "orders": 100,
+  "items": 295,
+  "vehicles": 5,
+  "initial_sites_seed": 0
+}

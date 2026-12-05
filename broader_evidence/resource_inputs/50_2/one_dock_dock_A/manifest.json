@@ -1,0 +1,10 @@
+{
+  "case": "50_2",
+  "profile": "one_dock_dock_A",
+  "base_manifest_sha256": "f50964ea99ee34f6857bf4fd06efae94308f7fec92ff0bb8d8cd779221801f24",
+  "files": {
+    "factories.csv": "bfb5fec621bd198480fbfd470abd0fbe7ce7bbf17dda4c5aec5f532bc2753215",
+    "initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430"
+  }
+}

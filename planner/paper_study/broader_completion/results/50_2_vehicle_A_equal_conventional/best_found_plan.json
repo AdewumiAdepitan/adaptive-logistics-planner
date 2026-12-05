@@ -1,0 +1,16 @@
+{
+  "Method": "Conventional",
+  "Baseline_objective": 0.5504943773542375,
+  "Fresh_after_objective": 0.5504943773542375,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 699.2,
+  "Mean_fulfilment_minutes": 139.5146666666667,
+  "Mean_lateness_minutes": 3.8063333333333276,
+  "Objective_score": 0.5504943773542375,
+  "Late_orders": 4,
+  "Distinct_drivers": 16,
+  "Driver_shifts": 19,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "c/k"
+}

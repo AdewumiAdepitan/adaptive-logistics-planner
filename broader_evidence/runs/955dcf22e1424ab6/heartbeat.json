@@ -1,0 +1,7 @@
+{
+  "state": "running",
+  "utc": "2026-12-04T23:30:05.616166+00:00",
+  "decisions": 39,
+  "simulation_minutes": 1440.0,
+  "forecast_calls": 265
+}

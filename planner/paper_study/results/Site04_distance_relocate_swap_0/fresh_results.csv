@@ -1,0 +1,2 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Relocation/swap,,766.8,142.9993333333333,2.826666666666674,0.6483701053620666,4,16,17,13.79081889999361,28,67,Checked,False,rs/b

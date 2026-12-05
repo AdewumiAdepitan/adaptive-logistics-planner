@@ -1,0 +1,38 @@
+[
+  {
+    "case": "50_1",
+    "allowance": 64,
+    "seconds": 6.184914199999184,
+    "all_saved_frames_equal": true,
+    "metrics": {
+      "Total_distance_km": 744.1,
+      "Mean_fulfilment_minutes": 151.43133333333333,
+      "Mean_lateness_minutes": 5.273666666666674,
+      "Objective_score": 0.5942546166742394
+    }
+  },
+  {
+    "case": "100_1",
+    "allowance": 128,
+    "seconds": 25.648596400002134,
+    "all_saved_frames_equal": true,
+    "metrics": {
+      "Total_distance_km": 1000.9,
+      "Mean_fulfilment_minutes": 216.77799999999996,
+      "Mean_lateness_minutes": 25.84533333333332,
+      "Objective_score": 0.4037045097113719
+    }
+  },
+  {
+    "case": "300_1",
+    "allowance": 128,
+    "seconds": 174.9179626999976,
+    "all_saved_frames_equal": true,
+    "metrics": {
+      "Total_distance_km": 2858.0,
+      "Mean_fulfilment_minutes": 138.90599999999998,
+      "Mean_lateness_minutes": 1.1901666666666666,
+      "Objective_score": 0.39425784131647484
+    }
+  }
+]

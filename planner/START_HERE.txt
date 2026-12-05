@@ -1,0 +1,13 @@
+OPEN THIS FOLDER IN VS CODE
+
+1. Select a Python 3.12 environment and install requirements.txt.
+2. Open Reproduce_Article.ipynb to check the exact saved paper results.
+3. Run python reproduce_paper.py --run for a fresh complete rerun.
+4. Open Reusable_Logistics_Planner.ipynb for the interactive company workflow.
+
+The company notebook now includes ALL SIX method variants, ten executions per
+preference and forty for all four. Data/example and entered upgrades use the
+same numerical search implementation as the unified main paper study.
+
+Read README.md for the numerical assumptions and reproduction details.
+Keep this whole folder together when sharing with Professor Zhang.

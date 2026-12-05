@@ -1,0 +1,33 @@
+{
+  "main": {
+    "pages": 15,
+    "corrected_text_pages": {
+      "48 fresh": [
+        7
+      ]
+    },
+    "rendered_pages": [
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_main_page_1.png",
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_main_page_7.png",
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_main_page_12.png",
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_main_page_14.png",
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_main_page_15.png"
+    ],
+    "overfull_box": false,
+    "undefined_references": false
+  },
+  "supplement": {
+    "pages": 22,
+    "corrected_text_pages": {
+      "Fresh Iteration-Budget Experiment": [
+        21
+      ]
+    },
+    "rendered_pages": [
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_supplement_page_21.png",
+      "C:\\Users\\User\\OneDrive - Texas A&M University - Kingsville\\1st Semeter\\Adv Eng math PHEN6313\\tmp\\pdfs\\equation_audit\\phase4_supplement_page_22.png"
+    ],
+    "overfull_box": false,
+    "undefined_references": false
+  }
+}

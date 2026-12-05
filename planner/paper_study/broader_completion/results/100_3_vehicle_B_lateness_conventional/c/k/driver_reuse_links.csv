@@ -1,0 +1,8 @@
+Driver_ID,Previous_shift_ID,Next_shift_ID,Factory_ID,Off_duty_minutes
+driver_001,shift_001,shift_023,2445d4bd004c457d95957d6ecf77f759,940.4000000000001
+driver_003,shift_003,shift_022,b6dd694ae05541dba369a2a759d2c2b9,922.4
+driver_005,shift_005,shift_019,5e2e9efa5ade4984bb18af66028bc0c8,914.4
+driver_006,shift_006,shift_020,9b40bfd6ca1c432498685540652a5a8b,907.2
+driver_008,shift_008,shift_028,2445d4bd004c457d95957d6ecf77f759,930.5999999999999
+driver_010,shift_010,shift_026,f6faef4b36e743328800b961aced4a2c,924.2
+driver_012,shift_012,shift_030,5e2e9efa5ade4984bb18af66028bc0c8,960.1999999999999

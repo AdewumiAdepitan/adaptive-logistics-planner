@@ -1,0 +1,7 @@
+Scenario,Method,Seed,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Runtime_seconds,Intentional_wait_epochs,Dispatch_checks,Forecast_check,Reused_baseline_execution,Execution_folder
+Before,Conventional,,1019.4,146.89933333333335,4.12166666666667,0.4103041666666667,5,18,20,1.4292689999565482,0,0,Not applicable: direct dispatch rule,False,c/b
+Before,Same-pickup consolidation,,925.5000000000001,138.83133333333336,2.9373333333333402,0.37793633886273126,4,16,19,1.0252966000698507,0,0,Not applicable: direct dispatch rule,False,p/b
+Before,Standard reversal,,895.8999999999997,135.89933333333335,0.40900000000000547,0.36181631858617946,2,16,18,6.060032400069758,0,42,Checked,False,s/b
+Before,Adaptive seed 11,11.0,801.1999999999998,151.27133333333327,2.9549999999999956,0.37053037976786357,4,15,16,34.82913120021112,39,80,Checked,False,a11/b
+Before,Adaptive seed 29,29.0,784.2999999999997,152.09533333333337,3.2126666666666712,0.36898072723772984,4,15,16,27.060736800078303,37,78,Checked,False,a29/b
+Before,Adaptive seed 47,47.0,766.8,159.22733333333338,4.954000000000005,0.3796107192534191,6,14,16,32.2485753998626,37,77,Checked,False,a47/b

@@ -1,0 +1,16 @@
+{
+  "Method": "Adaptive LNS seed 47",
+  "Baseline_objective": 0.6011632967448604,
+  "Fresh_after_objective": 0.6011632967448604,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 739.0,
+  "Mean_fulfilment_minutes": 155.28333333333333,
+  "Mean_lateness_minutes": 5.155333333333335,
+  "Objective_score": 0.6011632967448604,
+  "Late_orders": 6,
+  "Distinct_drivers": 14,
+  "Driver_shifts": 16,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "a47/k"
+}

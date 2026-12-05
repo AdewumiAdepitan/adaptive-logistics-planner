@@ -1,0 +1,16 @@
+{
+  "Method": "Uniform LNS seed 47",
+  "Baseline_objective": 0.6089469732542363,
+  "Fresh_after_objective": 0.6089469732542363,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 756.2,
+  "Mean_fulfilment_minutes": 156.23499999999999,
+  "Mean_lateness_minutes": 5.155333333333335,
+  "Objective_score": 0.6089469732542363,
+  "Late_orders": 6,
+  "Distinct_drivers": 14,
+  "Driver_shifts": 17,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "u47/k"
+}

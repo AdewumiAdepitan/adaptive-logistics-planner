@@ -1,0 +1,842 @@
+[
+  {
+    "trial_id": "current_equal_conventional_0",
+    "resource": "current",
+    "preference": "equal",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_equal_same_pickup_0",
+    "resource": "current",
+    "preference": "equal",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_equal_standard_0",
+    "resource": "current",
+    "preference": "equal",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_equal_relocate_swap_0",
+    "resource": "current",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_equal_uniform_11",
+    "resource": "current",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_equal_uniform_29",
+    "resource": "current",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_equal_uniform_47",
+    "resource": "current",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_equal_adaptive_11",
+    "resource": "current",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_equal_adaptive_29",
+    "resource": "current",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_equal_adaptive_47",
+    "resource": "current",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_distance_conventional_0",
+    "resource": "current",
+    "preference": "distance",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_distance_same_pickup_0",
+    "resource": "current",
+    "preference": "distance",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_distance_standard_0",
+    "resource": "current",
+    "preference": "distance",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_distance_relocate_swap_0",
+    "resource": "current",
+    "preference": "distance",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_distance_uniform_11",
+    "resource": "current",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_distance_uniform_29",
+    "resource": "current",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_distance_uniform_47",
+    "resource": "current",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_distance_adaptive_11",
+    "resource": "current",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_distance_adaptive_29",
+    "resource": "current",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_distance_adaptive_47",
+    "resource": "current",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_fulfilment_conventional_0",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_fulfilment_same_pickup_0",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_fulfilment_standard_0",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_fulfilment_relocate_swap_0",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_fulfilment_uniform_11",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_fulfilment_uniform_29",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_fulfilment_uniform_47",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_fulfilment_adaptive_11",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_fulfilment_adaptive_29",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_fulfilment_adaptive_47",
+    "resource": "current",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_lateness_conventional_0",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_lateness_same_pickup_0",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_lateness_standard_0",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_lateness_relocate_swap_0",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "current_lateness_uniform_11",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_lateness_uniform_29",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_lateness_uniform_47",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "current_lateness_adaptive_11",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "current_lateness_adaptive_29",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "current_lateness_adaptive_47",
+    "resource": "current",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_equal_conventional_0",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_equal_same_pickup_0",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_equal_standard_0",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_equal_relocate_swap_0",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_equal_uniform_11",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_equal_uniform_29",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_equal_uniform_47",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_equal_adaptive_11",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_equal_adaptive_29",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_equal_adaptive_47",
+    "resource": "Site71",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_distance_conventional_0",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_distance_same_pickup_0",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_distance_standard_0",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_distance_relocate_swap_0",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_distance_uniform_11",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_distance_uniform_29",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_distance_uniform_47",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_distance_adaptive_11",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_distance_adaptive_29",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_distance_adaptive_47",
+    "resource": "Site71",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_fulfilment_conventional_0",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_fulfilment_same_pickup_0",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_fulfilment_standard_0",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_fulfilment_relocate_swap_0",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_fulfilment_uniform_11",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_fulfilment_uniform_29",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_fulfilment_uniform_47",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_fulfilment_adaptive_11",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_fulfilment_adaptive_29",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_fulfilment_adaptive_47",
+    "resource": "Site71",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_lateness_conventional_0",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_lateness_same_pickup_0",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_lateness_standard_0",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_lateness_relocate_swap_0",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site71_lateness_uniform_11",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_lateness_uniform_29",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_lateness_uniform_47",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site71_lateness_adaptive_11",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site71_lateness_adaptive_29",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site71_lateness_adaptive_47",
+    "resource": "Site71",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_equal_conventional_0",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_equal_same_pickup_0",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_equal_standard_0",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_equal_relocate_swap_0",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_equal_uniform_11",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_equal_uniform_29",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_equal_uniform_47",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_equal_adaptive_11",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_equal_adaptive_29",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_equal_adaptive_47",
+    "resource": "Site04",
+    "preference": "equal",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_distance_conventional_0",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_distance_same_pickup_0",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_distance_standard_0",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_distance_relocate_swap_0",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_distance_uniform_11",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_distance_uniform_29",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_distance_uniform_47",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_distance_adaptive_11",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_distance_adaptive_29",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_distance_adaptive_47",
+    "resource": "Site04",
+    "preference": "distance",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_fulfilment_conventional_0",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_fulfilment_same_pickup_0",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_fulfilment_standard_0",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_fulfilment_relocate_swap_0",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_fulfilment_uniform_11",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_fulfilment_uniform_29",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_fulfilment_uniform_47",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_fulfilment_adaptive_11",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_fulfilment_adaptive_29",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_fulfilment_adaptive_47",
+    "resource": "Site04",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_lateness_conventional_0",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "conventional",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_lateness_same_pickup_0",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "same_pickup",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_lateness_standard_0",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "standard",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_lateness_relocate_swap_0",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0
+  },
+  {
+    "trial_id": "Site04_lateness_uniform_11",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_lateness_uniform_29",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_lateness_uniform_47",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "uniform",
+    "seed": 47
+  },
+  {
+    "trial_id": "Site04_lateness_adaptive_11",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 11
+  },
+  {
+    "trial_id": "Site04_lateness_adaptive_29",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 29
+  },
+  {
+    "trial_id": "Site04_lateness_adaptive_47",
+    "resource": "Site04",
+    "preference": "lateness",
+    "method": "adaptive",
+    "seed": 47
+  }
+]

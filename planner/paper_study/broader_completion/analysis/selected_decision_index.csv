@@ -1,0 +1,25 @@
+resource,preference,method,trial_id,objective_score,assignments,handling_actions,extra_vehicle_used,directory
+50_2_current,equal,lns_adaptive (11),2998657ff1e9083e,0.534754941854028,52,220,False,selected_decisions\50_2_current_equal
+50_2_vehicle_A,equal,relocate_swap,762df9038fc0e052,0.505581587980118,52,220,True,selected_decisions\50_2_vehicle_A_equal
+50_2_vehicle_B,equal,relocate_swap,bf64d57a96bec302,0.5065006486214527,52,220,True,selected_decisions\50_2_vehicle_B_equal
+50_2_current,lateness,lns_uniform (11),f50f3736c8af3518,0.3290517506720592,52,220,False,selected_decisions\50_2_current_lateness
+50_2_vehicle_A,lateness,relocate_swap,4e512070b540df92,0.3145809072477858,52,220,True,selected_decisions\50_2_vehicle_A_lateness
+50_2_vehicle_B,lateness,same_pickup,50_2_vehicle_B_lateness_same_pickup,0.3134278811834909,52,220,True,selected_decisions\50_2_vehicle_B_lateness
+50_3_current,equal,relocate_swap,1396189f0aefb69f,0.5044334994644892,50,156,False,selected_decisions\50_3_current_equal
+50_3_vehicle_A,equal,lns_adaptive (11),cbbbd6ceb997813a,0.471874517332732,50,156,True,selected_decisions\50_3_vehicle_A_equal
+50_3_vehicle_B,equal,lns_adaptive (11),80f57700ad766476,0.4750494540937066,50,156,True,selected_decisions\50_3_vehicle_B_equal
+50_3_current,lateness,relocate_swap,93e3dbe36e85a7c2,0.3026600996786935,50,156,False,selected_decisions\50_3_current_lateness
+50_3_vehicle_A,lateness,lns_adaptive (11),f19fdad120c7257b,0.2831247103996392,50,156,True,selected_decisions\50_3_vehicle_A_lateness
+50_3_vehicle_B,lateness,lns_adaptive (11),1bce6ecd106ca323,0.285029672456224,50,156,True,selected_decisions\50_3_vehicle_B_lateness
+100_3_current,equal,relocate_swap,d88b82ada3322cd4,0.4066179501653161,100,364,False,selected_decisions\100_3_current_equal
+100_3_vehicle_A,equal,lns_uniform (11),40dd55ab89826178,0.3527688621163645,100,364,True,selected_decisions\100_3_vehicle_A_equal
+100_3_vehicle_B,equal,relocate_swap,97681393ca30e09b,0.3558150634981898,100,364,True,selected_decisions\100_3_vehicle_B_equal
+100_3_current,lateness,lns_adaptive (11),f900146b1ca1d4df,0.2984463941067061,100,364,False,selected_decisions\100_3_current_lateness
+100_3_vehicle_A,lateness,lns_adaptive (29),9d34a9fd88a5d4a9,0.2185256441422037,100,364,True,selected_decisions\100_3_vehicle_A_lateness
+100_3_vehicle_B,lateness,lns_uniform (29),dbd73819d5ed8d35,0.2202072123920186,100,364,True,selected_decisions\100_3_vehicle_B_lateness
+300_2_current,equal,lns_uniform (29),b4d3c7265a102227,0.4119035229665979,302,1126,False,selected_decisions\300_2_current_equal
+300_2_vehicle_A,equal,lns_adaptive (29),113d0112f1775cd5,0.4076675386594439,302,1126,True,selected_decisions\300_2_vehicle_A_equal
+300_2_vehicle_B,equal,lns_adaptive (47),0617bdcb66b0bd0e,0.4094614724091359,302,1126,True,selected_decisions\300_2_vehicle_B_equal
+300_2_current,lateness,lns_adaptive (47),61343199f23a9a7a,0.2462430393635935,302,1126,False,selected_decisions\300_2_current_lateness
+300_2_vehicle_A,lateness,lns_adaptive (11),12e63f101ff5f89d,0.2448453212452242,302,1126,True,selected_decisions\300_2_vehicle_A_lateness
+300_2_vehicle_B,lateness,relocate_swap,84d39e91b71d6a22,0.2517329498403582,302,1126,True,selected_decisions\300_2_vehicle_B_lateness

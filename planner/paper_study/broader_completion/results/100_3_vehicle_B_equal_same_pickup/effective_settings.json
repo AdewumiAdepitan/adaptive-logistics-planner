@@ -1,0 +1,35 @@
+{
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "normalization_scales": [
+    1526.6,
+    484.11216666666667,
+    240.0
+  ],
+  "driver_policy": {
+    "scenario": "Hypothetical company policy, not legal-compliance certification",
+    "shift_elapsed_limit_minutes": 480,
+    "maximum_duty_block_minutes": 240,
+    "minimum_break_minutes": 30,
+    "takeover_pretrip_minutes": 10.0,
+    "takeover": "Incoming-only duty at a facility; outgoing driver need not wait",
+    "minimum_rest_between_reused_shifts_minutes": 600.0,
+    "reuse": "Maximum matching of fixed shifts; same facility only, no repositioning",
+    "headcount_claim": "Minimum for these fixed shifts under these compatibility rules; not global minimum staffing",
+    "scope": "Routing updated for takeover/break delays; shift-to-person assignment performed afterward",
+    "remaining_assumptions": [
+      "Fresh reserve drivers prepositioned at shift starts",
+      "Initial drivers rested",
+      "No weekly history",
+      "No staffing cost objective",
+      "Vehicle may remain parked without its outgoing driver awaiting takeover"
+    ],
+    "break_reporting": "Each qualifying off-duty block split into first 30 required minutes and additional idle rest"
+  },
+  "model_version": "optional_waiting_dispatch_v4",
+  "decision_interval_minutes": 10,
+  "dock_approach_minutes": 30
+}

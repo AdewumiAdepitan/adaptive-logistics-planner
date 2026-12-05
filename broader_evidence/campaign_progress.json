@@ -1,0 +1,15 @@
+{
+  "completed_this_session": 408,
+  "requested_this_session": 408,
+  "failures": 0,
+  "elapsed_seconds": 3447.9963145,
+  "latest": {
+    "trial_id": "91004977e00ffc8b",
+    "status": "complete",
+    "returncode": 0,
+    "wall_seconds": 151.0174660000048,
+    "utc": "2026-12-04T23:32:09.635289+00:00",
+    "case": "300_5",
+    "method": "relocate_swap"
+  }
+}

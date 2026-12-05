@@ -1,0 +1,51 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:15:43.133452+00:00",
+  "request": {
+    "run_id": "fulfilment_adaptive_47_i60",
+    "preference": "fulfilment",
+    "weights": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "method": "adaptive",
+    "seed": 47,
+    "adaptive_iterations": 60
+  },
+  "summary": {
+    "run_id": "fulfilment_adaptive_47_i60",
+    "preference": "fulfilment",
+    "method": "adaptive",
+    "seed": 47,
+    "adaptive_iterations": 60,
+    "Total_distance_km": 776.7,
+    "Mean_fulfilment_minutes": 146.8953333333333,
+    "Mean_lateness_minutes": 3.7293333333333383,
+    "Objective_score": 0.7554751952090653,
+    "Late_orders": 3,
+    "Distinct_drivers": 16,
+    "Driver_shifts": 17,
+    "Runtime_seconds": 21.52228879998438,
+    "Outer_seconds": 21.670647999999346,
+    "complete_queue_rollout_calls": 3379,
+    "Operator_iteration_records": 2340,
+    "Dispatch_consistency_checks": 78,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "027f54f3ff804cb19098d3d7297f7759bc31d1a7c5c7531ed12b7dce0ef0af0e",
+    "dispatch_consistency.csv": "1d480ff113534999c0acfa14190dbd132db16050ce119d4928d77cf74bda1edb",
+    "driver_activity.csv": "83b2c1193107489eb996f5181ccb6ef5bc23c1d7c76ac2754ef7a7449213447b",
+    "driver_reuse_links.csv": "31cb552ffd85de6b6019314f39fe3e7b27bca603205a3bbcc373e2ce5a6295ee",
+    "driver_roster.csv": "4d0488c5e7310e82365ed0bd35f7ef2d1b9a5e50b4f32b7cb13cef7a50eebb3c",
+    "item_completions.csv": "6abc8ef82dda55402877db0cb885c562b7f4d779ae8b4f273771ebc0911d25e3",
+    "journeys.json": "14731bff7f76b4dd105efc2a453e84dacaad47656853ec3fbbae70c576cb6328",
+    "metrics.json": "d296a0a378f37d35fd6e0b2b7be69c8e38e6eea8e316136851ceaa41536ff94a",
+    "movements.csv": "bcda6bf0fb3c3b340b01f021737820040a6903ce9cbd203c4c319d3c426016c3",
+    "operator_log.csv": "96ac5b7f5efeaa50415e78ff43abb35c20dbcbe2372568852ac8a59cb440c1c8",
+    "order_results.csv": "d50820e1deaa764b43badc51e43985a9d095b568e2ce75e43a6b7e0a055a013c",
+    "request.json": "b7a5130eb1bb6337e4b8b5dde8364b96c23fbe2453914749841aafa6749f679f",
+    "schedule.csv": "7fcb766f446dec089a8486d6a359876305d9582e6d95a9b2ecccfca2814f8bc1"
+  }
+}

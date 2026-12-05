@@ -1,0 +1,26 @@
+{
+  "scenario_name": "Company proposed infrastructure comparison",
+  "data_directory": "inputs",
+  "method": "all",
+  "dispatch_policy": "optional_waiting",
+  "objective_preference": "fulfilment",
+  "extra_docks": {},
+  "extra_vehicles": {
+    "85a5e0d0db8746a8bb82de9c72fb4cfe": 1
+  },
+  "new_vehicle_available_minutes": 1.0,
+  "adaptive_seeds": [
+    11,
+    29,
+    47
+  ],
+  "normalization_scales": [
+    1019.4,
+    146.89933333333335,
+    240.0
+  ],
+  "search": {
+    "standard_passes": 50,
+    "adaptive_iterations": 30
+  }
+}

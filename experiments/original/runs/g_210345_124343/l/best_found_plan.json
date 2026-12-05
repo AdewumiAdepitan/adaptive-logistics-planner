@@ -1,0 +1,16 @@
+{
+  "Method": "Standard reversal",
+  "Baseline_objective": 0.36181631858617946,
+  "Fresh_after_objective": 0.36181631858617946,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 895.8999999999997,
+  "Mean_fulfilment_minutes": 135.89933333333335,
+  "Mean_lateness_minutes": 0.40900000000000547,
+  "Objective_score": 0.36181631858617946,
+  "Late_orders": 2,
+  "Distinct_drivers": 16,
+  "Driver_shifts": 18,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "s/k"
+}

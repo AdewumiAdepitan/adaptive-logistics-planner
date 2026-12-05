@@ -1,0 +1,13 @@
+{
+  "trial_id": "22be8d2528349a61",
+  "case": "100_3",
+  "profile": "current",
+  "preference": "equal",
+  "method": "reversal",
+  "seed": 0,
+  "budget": 64,
+  "lref": 480.0,
+  "cohorts": [
+    "scale_sensitivity"
+  ]
+}

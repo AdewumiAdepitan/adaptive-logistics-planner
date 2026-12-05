@@ -1,0 +1,7 @@
+car_num,capacity,operation_time,gps_id
+V_1,15.0,24,G_1
+V_2,15.0,24,G_2
+V_3,15.0,24,G_3
+V_4,15.0,24,G_4
+V_5,15.0,24,G_5
+RESOURCE_V_001,15.0,24,RESOURCE_V_001

@@ -1,0 +1,9 @@
+case,preference,method,seed,J_difference,arrival_blocked_visits_current,arrival_blocked_visits_dock
+50_2,equal,relocate_swap,0,0.0,0,0
+50_2,equal,lns_uniform,11,0.0,0,0
+50_2,equal,lns_adaptive,11,0.0,0,0
+50_2,lateness,reversal,0,0.0,0,0
+50_2,lateness,relocate_swap,0,0.0,0,0
+50_2,equal,reversal,0,0.0,0,0
+50_2,lateness,lns_adaptive,11,0.0,0,0
+50_2,lateness,lns_uniform,11,0.0,0,0

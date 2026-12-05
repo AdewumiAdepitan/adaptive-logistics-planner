@@ -1,0 +1,16 @@
+{
+  "Method": "Uniform LNS seed 11",
+  "Baseline_objective": 0.7171316186408093,
+  "Fresh_after_objective": 0.7171316186408093,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 717.2,
+  "Mean_fulfilment_minutes": 140.9273333333333,
+  "Mean_lateness_minutes": 0.9763333333333435,
+  "Objective_score": 0.7171316186408093,
+  "Late_orders": 3,
+  "Distinct_drivers": 17,
+  "Driver_shifts": 18,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "u11/k"
+}

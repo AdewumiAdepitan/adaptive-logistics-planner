@@ -1,0 +1,16 @@
+{
+  "scenario_name": "One vehicle at Site 01",
+  "data_directory": "../data",
+  "method": "both",
+  "dispatch_policy": "optional_waiting",
+  "objective_preference": "equal",
+  "extra_docks": {},
+  "extra_vehicles": {
+    "1": 1
+  },
+  "adaptive_seeds": [
+    11,
+    29,
+    47
+  ]
+}

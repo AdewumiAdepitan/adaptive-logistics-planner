@@ -1,0 +1,13 @@
+{
+  "trial_id": "44d0f852fbdc4022",
+  "case": "100_3",
+  "profile": "current",
+  "preference": "lateness",
+  "method": "conventional",
+  "seed": 0,
+  "budget": 0,
+  "lref": 240.0,
+  "cohorts": [
+    "primary"
+  ]
+}

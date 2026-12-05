@@ -1,0 +1,33 @@
+{
+  "request": {
+    "trial_id": "50_2_vehicle_A_lateness_same_pickup",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "same_pickup",
+    "seed": 0,
+    "scales": [
+      1019.4,
+      146.89933333333332,
+      240.0
+    ]
+  },
+  "summary": {
+    "Scenario": "Before",
+    "Method": "Same-pickup consolidation",
+    "Seed": null,
+    "Total_distance_km": 667.6,
+    "Mean_fulfilment_minutes": 132.54666666666668,
+    "Mean_lateness_minutes": 2.60099999999999,
+    "Objective_score": 0.31794068792257424,
+    "Late_orders": 4,
+    "Distinct_drivers": 17,
+    "Driver_shifts": 19,
+    "Runtime_seconds": 4.785196400000132,
+    "Intentional_wait_epochs": 0,
+    "Dispatch_checks": 0,
+    "Forecast_check": "Not applicable: direct dispatch rule",
+    "Reused_baseline_execution": false,
+    "Execution_folder": "p/b"
+  }
+}

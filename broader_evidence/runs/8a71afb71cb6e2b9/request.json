@@ -1,0 +1,13 @@
+{
+  "trial_id": "8a71afb71cb6e2b9",
+  "case": "50_2",
+  "profile": "dock_A",
+  "preference": "equal",
+  "method": "relocate_swap",
+  "seed": 0,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "dock_negative_control"
+  ]
+}

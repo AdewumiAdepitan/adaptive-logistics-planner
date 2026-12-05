@@ -1,0 +1,9 @@
+preference,resource,current_trial,fresh_trial,current_method,fresh_method,current_J,fresh_J,fresh_score_reduction_percent,retained_trial
+equal,Site71,current_equal_adaptive_11,Site71_equal_adaptive_47,Adaptive LNS seed 11,Adaptive LNS seed 47,0.5942546166742394,0.5548848717949199,6.625063360828948,Site71_equal_adaptive_47
+equal,Site04,current_equal_adaptive_11,Site04_equal_adaptive_47,Adaptive LNS seed 11,Adaptive LNS seed 47,0.5942546166742394,0.5550937492134052,6.589913879003416,Site04_equal_adaptive_47
+distance,Site71,current_distance_uniform_47,Site71_distance_adaptive_47,Uniform LNS seed 47,Adaptive LNS seed 47,0.6522688092789105,0.6071303942159866,6.920216699128215,Site71_distance_adaptive_47
+distance,Site04,current_distance_uniform_47,Site04_distance_adaptive_47,Uniform LNS seed 47,Adaptive LNS seed 47,0.6522688092789105,0.6074519145065911,6.870924093682317,Site04_distance_adaptive_47
+fulfilment,Site71,current_fulfilment_standard_0,Site71_fulfilment_relocate_swap_0,Matched reversal,Relocation/swap,0.7380016113700902,0.6934001826807527,6.043540827307358,Site71_fulfilment_relocate_swap_0
+fulfilment,Site04,current_fulfilment_standard_0,Site04_fulfilment_relocate_swap_0,Matched reversal,Relocation/swap,0.7380016113700902,0.6937237966055204,5.999690797743469,Site04_fulfilment_relocate_swap_0
+lateness,Site71,current_lateness_uniform_29,Site71_lateness_uniform_11,Uniform LNS seed 29,Uniform LNS seed 11,0.3639542325201223,0.3367918979988777,7.463118187461348,Site71_lateness_uniform_11
+lateness,Site04,current_lateness_uniform_29,Site04_lateness_uniform_11,Uniform LNS seed 29,Uniform LNS seed 11,0.3639542325201223,0.33691722444996886,7.428683514117023,Site04_lateness_uniform_11

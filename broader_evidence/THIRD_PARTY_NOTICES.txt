@@ -1,0 +1,19 @@
+HUAWEI XINGTIAN DELIVERY BENCHMARK
+Source: https://github.com/huawei-noah/xingtian
+Pinned revision: e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04
+Path: simulator/dpdp_competition
+Upstream copyright and MIT permission notice: HUAWEI_LICENSE
+
+Prepared demand, fleet, facility and directed-travel tables in this experiment
+derive from that benchmark. Each selected stream's manifest records raw file
+hashes, the pinned revision, transformations and prepared-file hashes. The
+network is shared, not collected from eight separate companies. Preserve the
+upstream notice when redistributing benchmark-derived records.
+
+The group's simulator has additional operating and driver policies and a
+different combined objective. It is not the official Huawei challenge simulator.
+No official challenge score, official best-known solution or company operating
+practice is claimed. Third-party Python libraries are not vendored.
+
+Original framework/search code uses the group's MIT notice in LICENSE. The
+article and this interpretive research report are separate written works.

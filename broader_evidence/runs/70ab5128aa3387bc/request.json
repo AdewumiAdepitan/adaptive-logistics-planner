@@ -1,0 +1,14 @@
+{
+  "trial_id": "70ab5128aa3387bc",
+  "case": "50_2",
+  "profile": "current",
+  "preference": "lateness",
+  "method": "reversal",
+  "seed": 0,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "primary",
+    "capacity"
+  ]
+}

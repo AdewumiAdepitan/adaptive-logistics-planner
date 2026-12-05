@@ -1,0 +1,50 @@
+{
+  "completed": true,
+  "completed_utc": "2026-12-02T00:19:35.894564+00:00",
+  "request": {
+    "run_id": "lateness_standard",
+    "preference": "lateness",
+    "weights": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30
+  },
+  "summary": {
+    "run_id": "lateness_standard",
+    "preference": "lateness",
+    "method": "standard",
+    "seed": null,
+    "adaptive_iterations": 30,
+    "Total_distance_km": 895.9,
+    "Mean_fulfilment_minutes": 135.89933333333332,
+    "Mean_lateness_minutes": 0.40900000000000775,
+    "Objective_score": 0.3618163185861795,
+    "Late_orders": 2,
+    "Distinct_drivers": 16,
+    "Driver_shifts": 18,
+    "Runtime_seconds": 6.063063699984923,
+    "Outer_seconds": 6.215788100002101,
+    "complete_queue_rollout_calls": 652,
+    "Operator_iteration_records": 0,
+    "Dispatch_consistency_checks": 42,
+    "Feasible": true
+  },
+  "output_sha256": {
+    "decision_log.csv": "9a1d3fbdd1a42282f0610d621a4f56bca1b97452953a992006ff5ba48b6ade71",
+    "dispatch_consistency.csv": "54d2227b859e05b032765d5ed5e3306cb11b4229ed96385458f944388d6e1ee5",
+    "driver_activity.csv": "6a54a0a97b58db91e67a3de3568a9b580813735b2790fef3d25c7f24cfdc3271",
+    "driver_reuse_links.csv": "6f47b5988cf999c62865a65eddcdebf2674daf0f7785a76519cbaff142fbca06",
+    "driver_roster.csv": "54a97fa5d6984776668739cbc79cd9ce38df99240aee19ab39844f5f99357b82",
+    "item_completions.csv": "1668c5d76850f55d0ebc3a40d9a5a7b6d4efe898ad176ca09d3dd9519dd105ed",
+    "journeys.json": "1aa051fe83e65f3b09f135d0313bafcf4bca2a5f792a6e68d6086349561b8bb1",
+    "metrics.json": "cc252ddf6c431231993cc139e919063ad901430afe91cca06d8abd5fbb2e6535",
+    "movements.csv": "2c561887f8127180acc2e9fba4974c9857ad1035ee4f5f478b000dc91bcc4149",
+    "order_results.csv": "a0435bf88e851794056f47713ae755c9ad1269173a196899dbeff82284db1fbf",
+    "request.json": "a768237108b9d7f31f73248b536516fb5b1c496c3698e8ed1c049a4fa0fd0b36",
+    "schedule.csv": "7381abc48d023c7849818fbc672a4c6a3f25baa0fde62da949bf3fb7db826b54"
+  }
+}

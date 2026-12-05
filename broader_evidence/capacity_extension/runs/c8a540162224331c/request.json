@@ -1,0 +1,13 @@
+{
+  "trial_id": "c8a540162224331c",
+  "case": "100_3",
+  "profile": "vehicle_B",
+  "preference": "lateness",
+  "method": "lns_uniform",
+  "seed": 11,
+  "budget": 64,
+  "lref": 240.0,
+  "cohorts": [
+    "extended_capacity"
+  ]
+}

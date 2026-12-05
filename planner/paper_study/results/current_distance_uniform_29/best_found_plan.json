@@ -1,0 +1,16 @@
+{
+  "Method": "Uniform LNS seed 29",
+  "Baseline_objective": 0.6802190348299377,
+  "Fresh_after_objective": 0.6802190348299377,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 763.5,
+  "Mean_fulfilment_minutes": 164.98699999999997,
+  "Mean_lateness_minutes": 7.453333333333335,
+  "Objective_score": 0.6802190348299377,
+  "Late_orders": 8,
+  "Distinct_drivers": 17,
+  "Driver_shifts": 17,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "u29/k"
+}

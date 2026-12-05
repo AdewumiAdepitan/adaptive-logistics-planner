@@ -1,0 +1,24 @@
+{
+  "scenario_name": "Unified main study: current_lateness_adaptive_29",
+  "data_directory": "inputs",
+  "method": "adaptive",
+  "dispatch_policy": "optional_waiting",
+  "objective_preference": "lateness",
+  "extra_docks": {},
+  "extra_vehicles": {},
+  "new_vehicle_available_minutes": 0,
+  "adaptive_seeds": [
+    29
+  ],
+  "normalization_scales": [
+    1019.4,
+    146.89933333333332,
+    240.0
+  ],
+  "search": {
+    "standard_passes": 50,
+    "adaptive_iterations": 30
+  },
+  "search_variant": "matched_v2",
+  "forecast_allowance": 64
+}

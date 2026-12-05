@@ -1,0 +1,2 @@
+Method,Baseline_objective,Fresh_after_objective,Fresh_improvement_percent,Selected_plan,Total_distance_km,Mean_fulfilment_minutes,Mean_lateness_minutes,Objective_score,Late_orders,Distinct_drivers,Driver_shifts,Retained_improvement_percent,Selected_execution_folder
+Matched reversal,0.37190468354274,0.37190468354274,0.0,Baseline only,904.2,137.14733333333334,3.1133333333333373,0.37190468354274,4,18,19,0.0,s/k

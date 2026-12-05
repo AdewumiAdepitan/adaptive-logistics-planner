@@ -1,0 +1,16 @@
+{
+  "Method": "Relocation/swap",
+  "Baseline_objective": 0.7536647610499058,
+  "Fresh_after_objective": 0.7536647610499058,
+  "Fresh_improvement_percent": 0.0,
+  "Selected_plan": "Baseline only",
+  "Total_distance_km": 856.1,
+  "Mean_fulfilment_minutes": 142.915,
+  "Mean_lateness_minutes": 2.372333333333338,
+  "Objective_score": 0.7536647610499058,
+  "Late_orders": 6,
+  "Distinct_drivers": 14,
+  "Driver_shifts": 17,
+  "Retained_improvement_percent": 0.0,
+  "Selected_execution_folder": "rs/k"
+}

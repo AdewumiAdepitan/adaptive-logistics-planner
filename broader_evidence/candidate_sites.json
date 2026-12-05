@@ -1,0 +1,32 @@
+{
+  "50": {
+    "training_case": "50_1",
+    "site_A": "2445d4bd004c457d95957d6ecf77f759",
+    "site_B": "f6faef4b36e743328800b961aced4a2c",
+    "rule": "Two highest endpoint-frequency sites in the separate first-replicate calibration stream; exact factory-ID tie break.",
+    "counts": {
+      "2445d4bd004c457d95957d6ecf77f759": 20,
+      "f6faef4b36e743328800b961aced4a2c": 20
+    }
+  },
+  "100": {
+    "training_case": "100_1",
+    "site_A": "2445d4bd004c457d95957d6ecf77f759",
+    "site_B": "f6faef4b36e743328800b961aced4a2c",
+    "rule": "Two highest endpoint-frequency sites in the separate first-replicate calibration stream; exact factory-ID tie break.",
+    "counts": {
+      "2445d4bd004c457d95957d6ecf77f759": 41,
+      "f6faef4b36e743328800b961aced4a2c": 34
+    }
+  },
+  "300": {
+    "training_case": "300_1",
+    "site_A": "f6faef4b36e743328800b961aced4a2c",
+    "site_B": "2445d4bd004c457d95957d6ecf77f759",
+    "rule": "Two highest endpoint-frequency sites in the separate first-replicate calibration stream; exact factory-ID tie break.",
+    "counts": {
+      "f6faef4b36e743328800b961aced4a2c": 111,
+      "2445d4bd004c457d95957d6ecf77f759": 99
+    }
+  }
+}

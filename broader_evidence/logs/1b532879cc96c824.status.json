@@ -1,0 +1,9 @@
+{
+  "trial_id": "1b532879cc96c824",
+  "status": "complete",
+  "returncode": 0,
+  "wall_seconds": 18.89096399999835,
+  "utc": "2026-12-04T22:46:41.892260+00:00",
+  "case": "50_2",
+  "method": "lns_adaptive"
+}

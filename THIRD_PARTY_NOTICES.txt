@@ -1,0 +1,18 @@
+HUAWEI XINGTIAN BENCHMARK
+Source: https://github.com/huawei-noah/xingtian
+Pinned revision: e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04
+Path: simulator/dpdp_competition
+Upstream copyright and MIT permission notice: third_party/huawei/LICENSE
+The pinned readme also marks the simulator as MIT. Both notices are retained.
+
+The included raw subset contains the 50_1 order instance, five-vehicle file,
+factory table and directed routes. Prepared six-table inputs are derived from
+these records: clock/handling units are converted, orders expanded into whole
+items, and starting sites generated using the recorded Random(0) rule.
+tools/prepare_example_data.py reproduces the prepared values for this instance.
+Preserve the upstream notice with redistribution of that material.
+
+The group's framework uses this benchmark as input; it is not the official
+Huawei simulator and its policy/objective differs from the upstream challenge.
+No external best-known solution or official challenge score is claimed.
+No third-party Python distributions are vendored; install them separately.

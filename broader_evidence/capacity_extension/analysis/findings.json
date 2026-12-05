@@ -1,0 +1,22 @@
+{
+  "new_runs": 64,
+  "all_unique_runs": 472,
+  "matched_capacity_candidate_runs": 192,
+  "all_new_runs_audited": true,
+  "positive_vehicle_comparisons": 15,
+  "vehicle_comparisons": 16,
+  "gain_range_pct": [
+    -2.229468289115168,
+    26.778929664644444
+  ],
+  "selected_method_counts": {
+    "lns_adaptive": 11,
+    "relocate_swap": 9,
+    "lns_uniform": 4
+  },
+  "original_candidate_set_results_preserved": true,
+  "new_pool_superset_check_passed": true,
+  "total_counted_forecasts": 1254082,
+  "extension_protocol_sha256": "a31d573a5439fbc8af0c1101340b8e214574ed1b588c218ff0a08464cb6d833b",
+  "outcome_interpretation": "Additional moves/control are established comparators, not new algorithms. This is a post-initial-analysis matched-resource extension, not independent confirmation or a claim of globally optimal investment."
+}

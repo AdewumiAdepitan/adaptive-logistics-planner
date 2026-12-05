@@ -1,0 +1,67 @@
+PROPOSED EXPERIMENTS - NOT YET EXECUTED
+Version: 1 December 2026, after read-only experimental-choice review.
+
+Purpose
+Strengthen evidence about search budgets and scale choices without presenting
+rescored fixed plans or iteration-log prefixes as new optimization results.
+This plan must be frozen with source/input hashes before collecting new results.
+Do not retroactively describe the original 30-iteration choice as tuned by it.
+
+A. Iteration-budget comparison on the existing current-resource case
+1. Freeze the exact six-table snapshot from g_175107_470230/e/inputs. Record its
+   hashes, current corrected engine hashes, policy constants, all dependencies,
+   machine/CPU/RAM/OS, thread settings and timer definition. Use a fresh output
+   folder and separate manifest; never overwrite historical runs.
+2. Hold optional_waiting, 50 standard passes, fixed job partition, original five
+   vehicles, references [1019.4,146.89933333333335,240] and all other search/driver
+   settings constant. Four original preference vectors remain separate.
+3. Run adaptive limits 10,30,60,120 with seeds 11,29,47 in every preference:
+   4 budgets x 3 seeds x 4 preferences = 48 complete fresh adaptive executions.
+   The new 30-budget executions are controls under the corrected source; old
+   results must not silently substitute for them. Run order should be rotated
+   across budgets to reduce warm-up/load order effects. No outcome-based stopping.
+4. For a defensible algorithm comparison, rerun conventional, same-pickup and
+   standard reversal under the same frozen source/settings (12 fresh executions).
+   Compare each budget with its matched 30-budget seed/preference and the standard
+   reference. Report physical measures, J, feasibility, runtime and variability.
+   Three seeds remain a limited descriptive sample; do not claim population-level
+   statistical superiority. If more seeds are used, freeze the larger list before
+   running and include all of them, not only favorable results.
+5. Record every iteration, dispatch check and total forecast effort including
+   standard initialization. Existing adaptive unique-forecast counts omit some
+   work; do not call them equal budgets. A matched wall-time or evaluator-call
+   comparison needs explicit instrumentation and reviewed stopping semantics.
+6. Do not infer that the maximum tested budget is optimal. Lower scores with more
+   budget are empirical outcomes; early different decisions can change the whole
+   dynamic trajectory, so longer runs need not dominate separate shorter runs.
+
+B. Lateness-scale reruns
+After A, freeze a separate protocol. Keep Dref/Wref fixed and rerun planning at
+prespecified Lref values bracketing 240, e.g. 60,120,240,480. Keep preferences and
+seeds explicit, report all physical measures, and distinguish numerical scale
+sensitivity from stakeholder elicitation. These example scale values are not
+asserted company preferences. The 30-budget choice must remain fixed or any new
+choice must be transparently justified using A and then independently validated.
+
+C. Stronger benchmarks and generalization
+1. Test more independent Huawei order streams using a frozen selection rule;
+   choose them before inspecting which method wins. Existing infrastructure
+   settings and seed repetitions are not independent demand datasets.
+2. An external algorithm must be adapted to exactly this objective, timing,
+   LIFO/splitting/commitment and driver assumptions, with documented effort and
+   source. Scores from the original Huawei evaluator are not directly comparable.
+3. For small cases, construct an exhaustive or exact reference whose representable
+   plans and scheduling rules are explicitly matched. An exact nested-queue bound
+   is not a global bound for a more general LIFO routing model. A static clairvoyant
+   optimum is also a different information setting from online dispatch.
+4. Company-practice claims require actual dispatch observations or company policy
+   evidence. The labels conventional and same-pickup alone provide no such evidence.
+5. To isolate adaptive operator learning, add a uniform-selection destroy/repair
+   control with the same neighborhoods, initialization, acceptance rule, seeds and
+   total effort. Current reversal versus adaptive comparisons also change allowed
+   assignments/grouping, so differences cannot be attributed to adaptive weights
+   alone. Report best-of-three selection separately from seed means and individual
+   executions; do not present it as matched single-run stochastic performance.
+
+No experiment in A-C is claimed completed by the current audit. The current added
+results consist only of read-only checks and clearly labelled fixed-plan rescoring.

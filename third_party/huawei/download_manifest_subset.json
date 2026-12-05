@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/huawei-noah/xingtian",
+  "commit": "e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04",
+  "downloaded_utc": "2026-11-07T03:39:31Z",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 1108,
+      "sha256": "0e22402cd7773414c9be2d5e382dcd47b831a05c25be346f9b7ec92ed3fb11e5",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/LICENSE"
+    },
+    {
+      "file": "benchmark/factory_info.csv",
+      "bytes": 8162,
+      "sha256": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/benchmark/factory_info.csv"
+    },
+    {
+      "file": "benchmark/instance_1/50_1.csv",
+      "bytes": 5828,
+      "sha256": "585c8060ddaaf6ae09ef473ea7524e17bcc2cf1393105f26e035a079026e3149",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/benchmark/instance_1/50_1.csv"
+    },
+    {
+      "file": "benchmark/instance_1/vehicle_info_5.csv",
+      "bytes": 115,
+      "sha256": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/benchmark/instance_1/vehicle_info_5.csv"
+    },
+    {
+      "file": "benchmark/route_info.csv",
+      "bytes": 2660760,
+      "sha256": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/benchmark/route_info.csv"
+    },
+    {
+      "file": "readme.md",
+      "bytes": 19573,
+      "sha256": "628b373b2c1977f10afc6131875dd73e63efaefd789c7a50a2d7904864cdcda2",
+      "url": "https://raw.githubusercontent.com/huawei-noah/xingtian/e4ef3a1c92d19d1d08c3ef0e2156b6fecefdbe04/simulator/dpdp_competition/readme.md"
+    }
+  ]
+}

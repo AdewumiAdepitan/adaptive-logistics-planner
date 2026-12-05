@@ -1,0 +1,69 @@
+{
+  "role": "Training pilot only, excluded from evaluation evidence",
+  "runs": [
+    {
+      "case": "50_1",
+      "allowance": 64,
+      "seconds": 8.12900150000496,
+      "decisions": 63,
+      "forecast_calls": 1425,
+      "completed_trials": 616,
+      "weight_updates": 123,
+      "allowance_stops": 11,
+      "metrics": {
+        "Total_distance_km": 744.1,
+        "Mean_fulfilment_minutes": 151.43133333333333,
+        "Mean_lateness_minutes": 5.273666666666674,
+        "Objective_score": 0.5942546166742394
+      }
+    },
+    {
+      "case": "50_1",
+      "allowance": 128,
+      "seconds": 15.300609600002645,
+      "decisions": 70,
+      "forecast_calls": 2772,
+      "completed_trials": 930,
+      "weight_updates": 186,
+      "allowance_stops": 9,
+      "metrics": {
+        "Total_distance_km": 755.6,
+        "Mean_fulfilment_minutes": 167.3793333333333,
+        "Mean_lateness_minutes": 8.210000000000003,
+        "Objective_score": 0.6382812864823829
+      }
+    },
+    {
+      "case": "100_1",
+      "allowance": 128,
+      "seconds": 35.72134519999963,
+      "decisions": 62,
+      "forecast_calls": 5126,
+      "completed_trials": 630,
+      "weight_updates": 126,
+      "allowance_stops": 34,
+      "metrics": {
+        "Total_distance_km": 1000.9,
+        "Mean_fulfilment_minutes": 216.77799999999996,
+        "Mean_lateness_minutes": 25.84533333333332,
+        "Objective_score": 0.4037045097113719
+      }
+    },
+    {
+      "case": "300_1",
+      "allowance": 128,
+      "seconds": 276.84369960000186,
+      "decisions": 135,
+      "forecast_calls": 14406,
+      "completed_trials": 1111,
+      "weight_updates": 222,
+      "allowance_stops": 93,
+      "metrics": {
+        "Total_distance_km": 2858.0,
+        "Mean_fulfilment_minutes": 138.90599999999998,
+        "Mean_lateness_minutes": 1.1901666666666666,
+        "Objective_score": 0.39425784131647484
+      }
+    }
+  ]
+}

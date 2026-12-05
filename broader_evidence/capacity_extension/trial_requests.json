@@ -1,0 +1,834 @@
+[
+  {
+    "trial_id": "00d36c33f16d37c5",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "0232d3661b62d565",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "024e251086e17262",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "05355ed7da2efc3b",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "09e4b44287c20014",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "0a024376e33c3483",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "0e82ff9e5c552157",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "11f1df02977bfa39",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "21861cadf444f604",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "24bdea852b0d00f0",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "2ad76c510cc3c600",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "38770b8da5251b4d",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "3a64271c3962aee7",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "4091c2930f31011e",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "40dd55ab89826178",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "43b99c7223882023",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "45f772fa9944643a",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "4e512070b540df92",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "50174bb80f37c71b",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "60593bd6fb4c8bd6",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "65e69ae398aa9ab0",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "7082a569d567f15d",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "762df9038fc0e052",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "769c17f47ac8e80f",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "790108b4f33e27dd",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "7a756204d95bb681",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "7fac44690fca0968",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "84d39e91b71d6a22",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "852cb58f0a3475ad",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "8924689aabeb20f8",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "8e4189ec340e12c2",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "8f29a36748a62210",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "8f7082262e95a1c2",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "94c366fd913c31f9",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "9546be1a5e2485ad",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "97681393ca30e09b",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "9d4d37156fd40843",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "a984bf3b807f68b0",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "b0eb703d42b933af",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "ba8428351adb0d94",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "bb4bd8a99d5a90cf",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "bf64d57a96bec302",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "c18b2db823549ae8",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "c19089ec4a71de58",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "c577847ad8dc4540",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "c8a540162224331c",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "cd22f392b1a78b04",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "d5987fe919142671",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "d5f0fbb6995171dd",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "d6ac7a6e1cee16a9",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "d6f8d680c7482cac",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "da29496b0553dba3",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "dbd73819d5ed8d35",
+    "case": "100_3",
+    "profile": "vehicle_B",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "dc91ddf5148d2e87",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "e006a0462fe8cc80",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "e3236e6eda2a3b54",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "e63e1c18f18f086d",
+    "case": "50_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "e9e34c735a57dca9",
+    "case": "300_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "f699ef88dc72248c",
+    "case": "50_2",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 47,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "f6e0582c380dd41e",
+    "case": "50_3",
+    "profile": "vehicle_B",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "f9b9d17a84425c5d",
+    "case": "100_3",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "relocate_swap",
+    "seed": 0,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "fca80b014d4646e2",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "fd4043b19826e6bb",
+    "case": "50_2",
+    "profile": "vehicle_A",
+    "preference": "lateness",
+    "method": "lns_uniform",
+    "seed": 29,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  },
+  {
+    "trial_id": "fdb4c030a14a987c",
+    "case": "300_2",
+    "profile": "vehicle_A",
+    "preference": "equal",
+    "method": "lns_uniform",
+    "seed": 11,
+    "budget": 64,
+    "lref": 240.0,
+    "cohorts": [
+      "extended_capacity"
+    ]
+  }
+]

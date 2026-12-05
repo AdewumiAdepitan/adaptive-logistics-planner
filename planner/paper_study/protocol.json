@@ -1,0 +1,120 @@
+{
+  "frozen_utc": "2026-12-05T02:06:39.432564+00:00",
+  "version": "unified-main-study-1.0",
+  "purpose": "Replace the original four-method main results with a complete matched six-method rerun. Earlier runs remain archived, not pooled with these outcomes.",
+  "retrospective_status": "Designed after the earlier method comparisons; this rerun is not independent confirmatory evidence.",
+  "case": "Original 50_1: same 50 orders,95 items,154 network facilities,5 initial vehicles.",
+  "methods": [
+    "conventional",
+    "same_pickup",
+    "standard",
+    "relocate_swap",
+    "uniform",
+    "adaptive"
+  ],
+  "priorities": {
+    "equal": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "distance": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "fulfilment": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "lateness": [
+      0.2,
+      0.2,
+      0.6
+    ]
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "search_variant": "matched_v2",
+  "forecast_allowance": 64,
+  "search": {
+    "standard_passes": 50,
+    "adaptive_iterations": 30
+  },
+  "allowance_scope": "Construction plus improvement for the four search methods; direct reference dispatch has no search. Cache hits free. Two continuation consistency forecasts per search decision are outside the selection allowance. Actual total calls and runtime can differ.",
+  "normalization_scales": [
+    1019.4,
+    146.89933333333332,
+    240.0
+  ],
+  "normalization_origin": "One conventional replay of the original case under fixed driver rules; not company historical records. Lref240 is an assumed numerical scale.",
+  "resource_proposals": {
+    "current": {},
+    "Site71": {
+      "85a5e0d0db8746a8bb82de9c72fb4cfe": 1
+    },
+    "Site04": {
+      "5e2e9efa5ade4984bb18af66028bc0c8": 1
+    }
+  },
+  "new_vehicle_available_minutes": 1,
+  "extra_vehicle_id": "RESOURCE_V_001",
+  "resources_are_independent": true,
+  "trial_count": 120,
+  "failures": "All failures retained; no replacements with favorable seeds.",
+  "selection": "Lowest objective within a preference and resource; within1e-9 prefer deterministic method, then fixed method order, then smaller seed. Retain current plan if no entered proposal improves it.",
+  "numerical_environment": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5"
+  },
+  "frozen_files": {
+    "source/company_workflow.py": "9935cd5737bea4194740d3c145de84cb808b837813234d40483335bcf2e0ca56",
+    "source/dispatch_v3.py": "055e586f3c8e5d7a19e3a24c76deae283e0b1147e439ec3615f0ae39cbc06249",
+    "source/dispatch_v4.py": "d517e74d66fcc7d54c88725c639d3af6efe0b379baa3a27903bfc48dbbddc5ed",
+    "source/engine/adaptive_search.py": "9dcd02fede8ebfc92fda551bd9b4f3f69ee4926b04d02d7ada1bcb83b16260bf",
+    "source/engine/driver_shift_scenario.py": "e18a7b4b7ddc14b377e1c921415db9e3274e34d661bf3dc2bdf3bc268aa19175",
+    "source/engine/driver_shift_scenario_v2.py": "e0ce1e797c2135a05de3e4730f799aa8a04fdd33c20dbd139e2dcb7eb7a3a777",
+    "source/engine/notebook_helpers.py": "a831058c2d829e8597b4f1cc733c75ea75f7fd7c83c619e8bd498f81d896faf9",
+    "source/engine/standard_reversal_search_v2.py": "abe2a34458ad768f05c39abda38ac74590e8af999c5fbc623c73a33eda9eb121",
+    "source/matched_search.py": "5e020fdeb2e3b180e202975321063ce91591eead28183fbc8b9c8b86936e5a7e",
+    "source/model_settings.json": "5a8825fdd79e34a2b514afb37e6d9d9f2ac8ddcb00e2f0d26e87fce969802326",
+    "source/planner.py": "2adfb5f7a61bab08f9bec35910749f5ebde29d032b2c01b890b187c9b2bd9270",
+    "source/reproduce_paper.py": "181adaa46768ae37cc08ca67b098728dbed49f542aeeccc2f604d0da497f1330",
+    "source/requirements-core.txt": "902406fefbf5df44d070b0ee84673588208755f7fe7921cf411be7da44266a8f",
+    "source/requirements.txt": "2c4ec0143ce8f095973837b7cdf19685115e07824e0694cdf8761f6e6bd0fa60",
+    "source/routing_engine.py": "e8a74909d61cba36a995eda485f0a1e3ea01f972f1626439dfa7a339600d0fe5",
+    "source/test_matched_controls.py": "cff076de4da8e02cf07ecbe5aa6b6cfc8b0be3809b139a3f685d49127b4245aa",
+    "source/test_matched_search.py": "b9a68af2d798402e8e6108cfffe4060a6f570770b6839b42251429006da6d65b",
+    "source/tests/test_company_workflow.py": "74a4253789e53f1fbcad0aa48425fa24bd149abfc7863998d0bd766bddda2e2c",
+    "source/tests/test_dispatch_policies.py": "fc524d1db75ac781bf1d0add3c1bd09094ae0dade899e9948bde2c8b3fd2357f",
+    "source/tests/test_inputs.py": "064ef73b24b0a93585a14c34d855fe68ae9c5b60dde1d369311e4591bc8ccfa3",
+    "source/tests/test_policy_boundaries.py": "05e1a680a7e78b627b34428696b485aded2cc5bfbe4ec4cbc85512187d920d23",
+    "source/tests/test_preferences.py": "11ec8e1bacc16ec4e6b20a7ecb4719e101f71d66e462d39eeda09060ce6e44a3",
+    "source/tests/test_schedule_integrity.py": "5bee979da00123e96a63e1937e0b677d5fa2a6b13f1abbf387b73c9d9dd5008a",
+    "source/tests/test_service_binding.py": "08cd055ce4f931c04f2ed3faba01809e6b4d29133e0d54950a706967390dd600",
+    "inputs/current/factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "inputs/current/initial_vehicle_states.csv": "62c9e6dd2b9d554a1e15a3112c8d51fc6129fb93c147c9ead54a3eb87f87cc35",
+    "inputs/current/items.csv": "772e037061d0d2f7df8c020764a7f124ddaa8fc7aac9d2533c866bd9d2110443",
+    "inputs/current/orders.csv": "c9097c3da6ce58076264f96b0e12309c1116a4f92f9394f2ea9de1c737b3c565",
+    "inputs/current/travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "inputs/current/vehicles.csv": "48b5d211ec606d25f37280f8c115c21ec2de1a7680c905bdc6fcf02ee9c15430",
+    "inputs/Site04/factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "inputs/Site04/initial_vehicle_states.csv": "8d16f2dd00d8164a4d403694cf69745cf2e29a361a4b2f398b4b239cb571398d",
+    "inputs/Site04/items.csv": "772e037061d0d2f7df8c020764a7f124ddaa8fc7aac9d2533c866bd9d2110443",
+    "inputs/Site04/orders.csv": "c9097c3da6ce58076264f96b0e12309c1116a4f92f9394f2ea9de1c737b3c565",
+    "inputs/Site04/travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "inputs/Site04/vehicles.csv": "9e434ea686c4be8060c423a6cc44a6ca16ef567740e3da24a8ae471234ce33ab",
+    "inputs/Site71/factories.csv": "ed0f987404c09c0bf562212478784f29e29ce41f52cebbb277e1e219dd9a81e4",
+    "inputs/Site71/initial_vehicle_states.csv": "e617363dc7343c1c4b14e89bdd4b93f16ed0ac300300642382e70979a636cecf",
+    "inputs/Site71/items.csv": "772e037061d0d2f7df8c020764a7f124ddaa8fc7aac9d2533c866bd9d2110443",
+    "inputs/Site71/orders.csv": "c9097c3da6ce58076264f96b0e12309c1116a4f92f9394f2ea9de1c737b3c565",
+    "inputs/Site71/travel.csv": "26e6cc70cf96c2a73e0ce3fdd9d002715a0719c92802544aa810b669772a3550",
+    "inputs/Site71/vehicles.csv": "9e434ea686c4be8060c423a6cc44a6ca16ef567740e3da24a8ae471234ce33ab"
+  },
+  "requests_sha256": "61bfb2e94f9df825a3e5114fd8c60765badd0f21b1c709171659eb9d5fb76ad1"
+}

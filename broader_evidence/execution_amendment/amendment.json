@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-04T22:55:10.851482+00:00",
+  "type": "execution concurrency only",
+  "reason": "Training and early execution runtime: large cases dominate a long batch. No comparative outcomes inspected for this change.",
+  "original_workers": 4,
+  "extra_workers": 4,
+  "maximum_concurrent_workers": 8,
+  "unchanged": "All408 requests, numerical source, prepared inputs, seed schedules, candidate sets, priorities, scales and per-decision allowances.",
+  "interpretation": "Actual elapsed times span four/eight-worker phases and are descriptive only. Forecast counts are the optimization-effort measure.",
+  "already_complete": 79,
+  "frozen_worker_sha256": "7d186875365abc05e67ccd60450c62b3d24f6696e0c6a221fc0c798f7da54759",
+  "wrapper_sha256": "7c5670794be12bb1808864d5c99b8426c1d71b8005f70c6c1e5e21f00678ce5d",
+  "protocol_sha256": "f618e5001c5e4d030389b611a165a16c616a5bbeca0872e3045c77432e8e558a",
+  "outer_wrapper_watchdog_seconds": 1350,
+  "timeout_interpretation": "The extra queue has a1350sec outer watchdog for idempotent waits. Every actual numerical run must still finish within the frozen1200sec limit, checked during analysis; longer runs are protocol deviations, not successful primary trials.",
+  "watchdog_clarification_utc": "2026-12-04T22:56:32.187132+00:00"
+}
